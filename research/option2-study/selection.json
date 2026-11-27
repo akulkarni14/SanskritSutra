@@ -1,0 +1,5 @@
+{
+  "selected": "large_inbatch-seed43",
+  "criterion": "dev MRR@10",
+  "value": 0.23490823412698414
+}

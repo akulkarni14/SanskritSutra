@@ -1,0 +1,3048 @@
+{
+  "timestamp": "2026-11-15T08:18:21.745623+00:00",
+  "version": "attributed-translation-rrf-v1",
+  "selection": {
+    "selected": "translation_dense",
+    "weights": [
+      0,
+      1,
+      0
+    ],
+    "rrf_k": 60,
+    "candidate_depth": 100,
+    "criterion": "dev MRR@10 only; ties use declared configuration order",
+    "question_sha256": "707ae9b9c9b501f5fab919d449cee33f4c49ae43210cfaa748ea75986bff920d",
+    "judgment_sha256": "943a9a32116217e42dcf4dff10d2ce9cd85a4663716631d34d5e3d4d93b9d752"
+  },
+  "candidate_count": 11694,
+  "model_fingerprint": "0c51b1d6a96a4f851b94d6f7a70b2b42b072e35d5fb00d822f406963cac58ce7",
+  "dev": {
+    "sanskrit_dense": {
+      "metrics": {
+        "recall@5": 0.12222222222222223,
+        "recall@10": 0.12222222222222223,
+        "mrr@10": 0.16666666666666666,
+        "ndcg@10": 0.12111780318665079
+      },
+      "queries": [
+        {
+          "id": "sem-01",
+          "split": "dev",
+          "query": "Why can losing control of anger make a person destroy what they value?",
+          "retrieved": [
+            "itihasa-test-10518",
+            "itihasa-test-4589",
+            "itihasa-test-4991",
+            "itihasa-test-3599",
+            "itihasa-test-955",
+            "itihasa-test-9529",
+            "itihasa-test-84",
+            "itihasa-test-4794",
+            "itihasa-test-8141",
+            "itihasa-test-2218"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-8996",
+            "itihasa-test-9400"
+          ]
+        },
+        {
+          "id": "sem-02",
+          "split": "dev",
+          "query": "What should a ruler do to protect people who cannot defend themselves?",
+          "retrieved": [
+            "itihasa-test-1776",
+            "itihasa-test-10249",
+            "itihasa-test-3180",
+            "itihasa-test-8900",
+            "itihasa-test-8177",
+            "itihasa-test-1786",
+            "itihasa-test-414",
+            "itihasa-test-5224",
+            "itihasa-test-11055",
+            "itihasa-test-5548"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-11296",
+            "itihasa-test-11298",
+            "itihasa-test-11300",
+            "itihasa-test-11313"
+          ]
+        },
+        {
+          "id": "sem-03",
+          "split": "dev",
+          "query": "How can a person distinguish a dependable friend from someone seeking an advantage?",
+          "retrieved": [
+            "itihasa-test-11324",
+            "itihasa-test-9616",
+            "itihasa-test-8928",
+            "itihasa-test-8650",
+            "itihasa-test-11045",
+            "itihasa-test-8911",
+            "itihasa-test-93",
+            "itihasa-test-6597",
+            "itihasa-test-9229",
+            "itihasa-test-4979"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-1000",
+            "itihasa-test-11326",
+            "itihasa-test-8115",
+            "itihasa-test-8116",
+            "itihasa-test-8901"
+          ]
+        },
+        {
+          "id": "sem-04",
+          "split": "dev",
+          "query": "Why is it dangerous to make decisions without listening to experienced advisers?",
+          "retrieved": [
+            "itihasa-test-4969",
+            "itihasa-test-11045",
+            "itihasa-test-11076",
+            "itihasa-test-2364",
+            "itihasa-test-7037",
+            "itihasa-test-5430",
+            "itihasa-test-3119",
+            "itihasa-test-3388",
+            "itihasa-test-4569",
+            "itihasa-test-9181"
+          ],
+          "metrics": {
+            "recall@5": 0.3333333333333333,
+            "recall@10": 0.3333333333333333,
+            "mrr@10": 0.5,
+            "ndcg@10": 0.2960819109658652
+          },
+          "missed": [
+            "itihasa-test-1738",
+            "itihasa-test-2924"
+          ]
+        },
+        {
+          "id": "sem-05",
+          "split": "dev",
+          "query": "What makes giving to someone in need worthwhile beyond receiving something in return?",
+          "retrieved": [
+            "itihasa-test-10398",
+            "itihasa-test-11112",
+            "itihasa-test-7035",
+            "itihasa-test-7043",
+            "itihasa-test-10509",
+            "itihasa-test-11113",
+            "itihasa-test-8732",
+            "itihasa-test-5259",
+            "itihasa-test-3540",
+            "itihasa-test-4880"
+          ],
+          "metrics": {
+            "recall@5": 0.4,
+            "recall@10": 0.4,
+            "mrr@10": 0.5,
+            "ndcg@10": 0.43062490815403953
+          },
+          "missed": [
+            "itihasa-test-11063",
+            "itihasa-test-4388",
+            "itihasa-test-8199"
+          ]
+        },
+        {
+          "id": "sem-06",
+          "split": "dev",
+          "query": "How should someone respond when grief over a death makes ordinary life feel impossible?",
+          "retrieved": [
+            "itihasa-test-4974",
+            "itihasa-test-9539",
+            "itihasa-test-11670",
+            "itihasa-test-1698",
+            "itihasa-test-5805",
+            "itihasa-test-8964",
+            "itihasa-test-622",
+            "itihasa-test-8966",
+            "itihasa-test-11067",
+            "itihasa-test-5031"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-1081",
+            "itihasa-test-8644",
+            "itihasa-test-9534",
+            "itihasa-test-9538"
+          ]
+        }
+      ],
+      "excluded": []
+    },
+    "translation_dense": {
+      "metrics": {
+        "recall@5": 0.6861111111111112,
+        "recall@10": 0.6861111111111112,
+        "mrr@10": 0.7083333333333334,
+        "ndcg@10": 0.5594430783471904
+      },
+      "queries": [
+        {
+          "id": "sem-01",
+          "split": "dev",
+          "query": "Why can losing control of anger make a person destroy what they value?",
+          "retrieved": [
+            "itihasa-test-8996",
+            "itihasa-test-10323",
+            "itihasa-test-10322",
+            "itihasa-test-8113",
+            "itihasa-test-4589",
+            "itihasa-test-2372",
+            "itihasa-test-10518",
+            "itihasa-test-10334",
+            "itihasa-test-3864",
+            "itihasa-test-7637"
+          ],
+          "metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.27541155237618664
+          },
+          "missed": [
+            "itihasa-test-9400"
+          ]
+        },
+        {
+          "id": "sem-02",
+          "split": "dev",
+          "query": "What should a ruler do to protect people who cannot defend themselves?",
+          "retrieved": [
+            "itihasa-test-11300",
+            "itihasa-test-11313",
+            "itihasa-test-8015",
+            "itihasa-test-11298",
+            "itihasa-test-11296",
+            "itihasa-test-6261",
+            "itihasa-test-11456",
+            "itihasa-test-4456",
+            "itihasa-test-310",
+            "itihasa-test-11312"
+          ],
+          "metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.9751957567060058
+          },
+          "missed": []
+        },
+        {
+          "id": "sem-03",
+          "split": "dev",
+          "query": "How can a person distinguish a dependable friend from someone seeking an advantage?",
+          "retrieved": [
+            "itihasa-test-8927",
+            "itihasa-test-1000",
+            "itihasa-test-8116",
+            "itihasa-test-8115",
+            "itihasa-test-11324",
+            "itihasa-test-8912",
+            "itihasa-test-8911",
+            "itihasa-test-243",
+            "itihasa-test-8975",
+            "itihasa-test-8928"
+          ],
+          "metrics": {
+            "recall@5": 0.6,
+            "recall@10": 0.6,
+            "mrr@10": 0.5,
+            "ndcg@10": 0.4896391724340102
+          },
+          "missed": [
+            "itihasa-test-11326",
+            "itihasa-test-8901"
+          ]
+        },
+        {
+          "id": "sem-04",
+          "split": "dev",
+          "query": "Why is it dangerous to make decisions without listening to experienced advisers?",
+          "retrieved": [
+            "itihasa-test-3490",
+            "itihasa-test-1737",
+            "itihasa-test-1115",
+            "itihasa-test-2924",
+            "itihasa-test-1738",
+            "itihasa-test-9044",
+            "itihasa-test-8904",
+            "itihasa-test-11413",
+            "itihasa-test-10720",
+            "itihasa-test-5005"
+          ],
+          "metrics": {
+            "recall@5": 0.6666666666666666,
+            "recall@10": 0.6666666666666666,
+            "mrr@10": 0.25,
+            "ndcg@10": 0.38364913903790027
+          },
+          "missed": [
+            "itihasa-test-11045"
+          ]
+        },
+        {
+          "id": "sem-05",
+          "split": "dev",
+          "query": "What makes giving to someone in need worthwhile beyond receiving something in return?",
+          "retrieved": [
+            "itihasa-test-11564",
+            "itihasa-test-11063",
+            "itihasa-test-4388",
+            "itihasa-test-6739",
+            "itihasa-test-11112",
+            "itihasa-test-11115",
+            "itihasa-test-3493",
+            "itihasa-test-1305",
+            "itihasa-test-7110",
+            "itihasa-test-9081"
+          ],
+          "metrics": {
+            "recall@5": 0.6,
+            "recall@10": 0.6,
+            "mrr@10": 0.5,
+            "ndcg@10": 0.3067182175993625
+          },
+          "missed": [
+            "itihasa-test-7035",
+            "itihasa-test-8199"
+          ]
+        },
+        {
+          "id": "sem-06",
+          "split": "dev",
+          "query": "How should someone respond when grief over a death makes ordinary life feel impossible?",
+          "retrieved": [
+            "itihasa-test-9534",
+            "itihasa-test-9538",
+            "itihasa-test-1081",
+            "itihasa-test-3530",
+            "itihasa-test-2905",
+            "itihasa-test-5728",
+            "itihasa-test-9528",
+            "itihasa-test-9548",
+            "itihasa-test-2363",
+            "itihasa-test-8953"
+          ],
+          "metrics": {
+            "recall@5": 0.75,
+            "recall@10": 0.75,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.9260446319296772
+          },
+          "missed": [
+            "itihasa-test-8644"
+          ]
+        }
+      ],
+      "excluded": []
+    },
+    "translation_lexical": {
+      "metrics": {
+        "recall@5": 0.26666666666666666,
+        "recall@10": 0.26666666666666666,
+        "mrr@10": 0.3611111111111111,
+        "ndcg@10": 0.21693730100498207
+      },
+      "queries": [
+        {
+          "id": "sem-01",
+          "split": "dev",
+          "query": "Why can losing control of anger make a person destroy what they value?",
+          "retrieved": [
+            "itihasa-test-9400",
+            "itihasa-test-10398",
+            "itihasa-test-3516",
+            "itihasa-test-11028",
+            "itihasa-test-10314",
+            "itihasa-test-11348",
+            "itihasa-test-2674",
+            "itihasa-test-5337",
+            "itihasa-test-3476",
+            "itihasa-test-521"
+          ],
+          "metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.8262346571285599
+          },
+          "missed": [
+            "itihasa-test-8996"
+          ]
+        },
+        {
+          "id": "sem-02",
+          "split": "dev",
+          "query": "What should a ruler do to protect people who cannot defend themselves?",
+          "retrieved": [
+            "itihasa-test-7374",
+            "itihasa-test-10346",
+            "itihasa-test-9530",
+            "itihasa-test-10774",
+            "itihasa-test-6743",
+            "itihasa-test-7632",
+            "itihasa-test-2688",
+            "itihasa-test-1722",
+            "itihasa-test-2486",
+            "itihasa-test-6858"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-11296",
+            "itihasa-test-11298",
+            "itihasa-test-11300",
+            "itihasa-test-11313"
+          ]
+        },
+        {
+          "id": "sem-03",
+          "split": "dev",
+          "query": "How can a person distinguish a dependable friend from someone seeking an advantage?",
+          "retrieved": [
+            "itihasa-test-1578",
+            "itihasa-test-8901",
+            "itihasa-test-8912",
+            "itihasa-test-11326",
+            "itihasa-test-4002",
+            "itihasa-test-3124",
+            "itihasa-test-11070",
+            "itihasa-test-1088",
+            "itihasa-test-2370",
+            "itihasa-test-2368"
+          ],
+          "metrics": {
+            "recall@5": 0.4,
+            "recall@10": 0.4,
+            "mrr@10": 0.5,
+            "ndcg@10": 0.2145327032398032
+          },
+          "missed": [
+            "itihasa-test-1000",
+            "itihasa-test-8115",
+            "itihasa-test-8116"
+          ]
+        },
+        {
+          "id": "sem-04",
+          "split": "dev",
+          "query": "Why is it dangerous to make decisions without listening to experienced advisers?",
+          "retrieved": [
+            "itihasa-test-10720",
+            "itihasa-test-6816",
+            "itihasa-test-11625",
+            "itihasa-test-6027",
+            "itihasa-test-7502",
+            "itihasa-test-5745",
+            "itihasa-test-10837",
+            "itihasa-test-2476",
+            "itihasa-test-4961",
+            "itihasa-test-9017"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-11045",
+            "itihasa-test-1738",
+            "itihasa-test-2924"
+          ]
+        },
+        {
+          "id": "sem-05",
+          "split": "dev",
+          "query": "What makes giving to someone in need worthwhile beyond receiving something in return?",
+          "retrieved": [
+            "itihasa-test-439",
+            "itihasa-test-6096",
+            "itihasa-test-8199",
+            "itihasa-test-7647",
+            "itihasa-test-10635",
+            "itihasa-test-10769",
+            "itihasa-test-6135",
+            "itihasa-test-2677",
+            "itihasa-test-10770",
+            "itihasa-test-9674"
+          ],
+          "metrics": {
+            "recall@5": 0.2,
+            "recall@10": 0.2,
+            "mrr@10": 0.3333333333333333,
+            "ndcg@10": 0.10104155414609708
+          },
+          "missed": [
+            "itihasa-test-11063",
+            "itihasa-test-11112",
+            "itihasa-test-4388",
+            "itihasa-test-7035"
+          ]
+        },
+        {
+          "id": "sem-06",
+          "split": "dev",
+          "query": "How should someone respond when grief over a death makes ordinary life feel impossible?",
+          "retrieved": [
+            "itihasa-test-5871",
+            "itihasa-test-3530",
+            "itihasa-test-8644",
+            "itihasa-test-1081",
+            "itihasa-test-434",
+            "itihasa-test-2900",
+            "itihasa-test-3172",
+            "itihasa-test-7557",
+            "itihasa-test-7748",
+            "itihasa-test-6710"
+          ],
+          "metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "mrr@10": 0.3333333333333333,
+            "ndcg@10": 0.15981489151543202
+          },
+          "missed": [
+            "itihasa-test-9534",
+            "itihasa-test-9538"
+          ]
+        }
+      ],
+      "excluded": []
+    },
+    "translation_hybrid": {
+      "metrics": {
+        "recall@5": 0.19166666666666665,
+        "recall@10": 0.46388888888888885,
+        "mrr@10": 0.3726851851851852,
+        "ndcg@10": 0.2644099629676478
+      },
+      "queries": [
+        {
+          "id": "sem-01",
+          "split": "dev",
+          "query": "Why can losing control of anger make a person destroy what they value?",
+          "retrieved": [
+            "itihasa-test-3476",
+            "itihasa-test-7637",
+            "itihasa-test-9519",
+            "itihasa-test-10522",
+            "itihasa-test-3518",
+            "itihasa-test-11038",
+            "itihasa-test-4406",
+            "itihasa-test-10816",
+            "itihasa-test-3999",
+            "itihasa-test-8995"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-8996",
+            "itihasa-test-9400"
+          ]
+        },
+        {
+          "id": "sem-02",
+          "split": "dev",
+          "query": "What should a ruler do to protect people who cannot defend themselves?",
+          "retrieved": [
+            "itihasa-test-11313",
+            "itihasa-test-11312",
+            "itihasa-test-6244",
+            "itihasa-test-8015",
+            "itihasa-test-8718",
+            "itihasa-test-8894",
+            "itihasa-test-8902",
+            "itihasa-test-7343",
+            "itihasa-test-11212",
+            "itihasa-test-11300"
+          ],
+          "metrics": {
+            "recall@5": 0.25,
+            "recall@10": 0.5,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.40932828293118956
+          },
+          "missed": [
+            "itihasa-test-11296",
+            "itihasa-test-11298"
+          ]
+        },
+        {
+          "id": "sem-03",
+          "split": "dev",
+          "query": "How can a person distinguish a dependable friend from someone seeking an advantage?",
+          "retrieved": [
+            "itihasa-test-8912",
+            "itihasa-test-8901",
+            "itihasa-test-1000",
+            "itihasa-test-1250",
+            "itihasa-test-997",
+            "itihasa-test-11326",
+            "itihasa-test-3519",
+            "itihasa-test-8116",
+            "itihasa-test-5892",
+            "itihasa-test-4885"
+          ],
+          "metrics": {
+            "recall@5": 0.4,
+            "recall@10": 0.8,
+            "mrr@10": 0.5,
+            "ndcg@10": 0.3642753782865278
+          },
+          "missed": [
+            "itihasa-test-8115"
+          ]
+        },
+        {
+          "id": "sem-04",
+          "split": "dev",
+          "query": "Why is it dangerous to make decisions without listening to experienced advisers?",
+          "retrieved": [
+            "itihasa-test-10720",
+            "itihasa-test-11416",
+            "itihasa-test-5091",
+            "itihasa-test-3490",
+            "itihasa-test-1737",
+            "itihasa-test-6816",
+            "itihasa-test-1115",
+            "itihasa-test-11625",
+            "itihasa-test-2924",
+            "itihasa-test-6027"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.3333333333333333,
+            "mrr@10": 0.1111111111111111,
+            "ndcg@10": 0.14126697285982898
+          },
+          "missed": [
+            "itihasa-test-11045",
+            "itihasa-test-1738"
+          ]
+        },
+        {
+          "id": "sem-05",
+          "split": "dev",
+          "query": "What makes giving to someone in need worthwhile beyond receiving something in return?",
+          "retrieved": [
+            "itihasa-test-439",
+            "itihasa-test-3493",
+            "itihasa-test-11115",
+            "itihasa-test-9530",
+            "itihasa-test-11110",
+            "itihasa-test-7415",
+            "itihasa-test-11564",
+            "itihasa-test-11063",
+            "itihasa-test-6096",
+            "itihasa-test-4388"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.4,
+            "mrr@10": 0.125,
+            "ndcg@10": 0.12216524145813616
+          },
+          "missed": [
+            "itihasa-test-11112",
+            "itihasa-test-7035",
+            "itihasa-test-8199"
+          ]
+        },
+        {
+          "id": "sem-06",
+          "split": "dev",
+          "query": "How should someone respond when grief over a death makes ordinary life feel impossible?",
+          "retrieved": [
+            "itihasa-test-3530",
+            "itihasa-test-1081",
+            "itihasa-test-9538",
+            "itihasa-test-2905",
+            "itihasa-test-5871",
+            "itihasa-test-9534",
+            "itihasa-test-4738",
+            "itihasa-test-572",
+            "itihasa-test-1029",
+            "itihasa-test-8953"
+          ],
+          "metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.75,
+            "mrr@10": 0.5,
+            "ndcg@10": 0.5494239022702043
+          },
+          "missed": [
+            "itihasa-test-8644"
+          ]
+        }
+      ],
+      "excluded": []
+    },
+    "bilingual_hybrid": {
+      "metrics": {
+        "recall@5": 0.24722222222222223,
+        "recall@10": 0.32222222222222224,
+        "mrr@10": 0.6111111111111112,
+        "ndcg@10": 0.23531836463443412
+      },
+      "queries": [
+        {
+          "id": "sem-01",
+          "split": "dev",
+          "query": "Why can losing control of anger make a person destroy what they value?",
+          "retrieved": [
+            "itihasa-test-4589",
+            "itihasa-test-10518",
+            "itihasa-test-3476",
+            "itihasa-test-10816",
+            "itihasa-test-7637",
+            "itihasa-test-10072",
+            "itihasa-test-2126",
+            "itihasa-test-9519",
+            "itihasa-test-10522",
+            "itihasa-test-10597"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-8996",
+            "itihasa-test-9400"
+          ]
+        },
+        {
+          "id": "sem-02",
+          "split": "dev",
+          "query": "What should a ruler do to protect people who cannot defend themselves?",
+          "retrieved": [
+            "itihasa-test-11313",
+            "itihasa-test-11312",
+            "itihasa-test-8111",
+            "itihasa-test-8900",
+            "itihasa-test-6244",
+            "itihasa-test-8015",
+            "itihasa-test-8718",
+            "itihasa-test-8939",
+            "itihasa-test-8894",
+            "itihasa-test-908"
+          ],
+          "metrics": {
+            "recall@5": 0.25,
+            "recall@10": 0.25,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.21922102252603518
+          },
+          "missed": [
+            "itihasa-test-11296",
+            "itihasa-test-11298",
+            "itihasa-test-11300"
+          ]
+        },
+        {
+          "id": "sem-03",
+          "split": "dev",
+          "query": "How can a person distinguish a dependable friend from someone seeking an advantage?",
+          "retrieved": [
+            "itihasa-test-8901",
+            "itihasa-test-11324",
+            "itihasa-test-8912",
+            "itihasa-test-8928",
+            "itihasa-test-8911",
+            "itihasa-test-243",
+            "itihasa-test-1000",
+            "itihasa-test-8650",
+            "itihasa-test-1250",
+            "itihasa-test-997"
+          ],
+          "metrics": {
+            "recall@5": 0.2,
+            "recall@10": 0.4,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.26944414438959224
+          },
+          "missed": [
+            "itihasa-test-11326",
+            "itihasa-test-8115",
+            "itihasa-test-8116"
+          ]
+        },
+        {
+          "id": "sem-04",
+          "split": "dev",
+          "query": "Why is it dangerous to make decisions without listening to experienced advisers?",
+          "retrieved": [
+            "itihasa-test-10720",
+            "itihasa-test-1115",
+            "itihasa-test-11045",
+            "itihasa-test-1737",
+            "itihasa-test-3388",
+            "itihasa-test-11416",
+            "itihasa-test-1116",
+            "itihasa-test-4945",
+            "itihasa-test-1736",
+            "itihasa-test-5091"
+          ],
+          "metrics": {
+            "recall@5": 0.3333333333333333,
+            "recall@10": 0.3333333333333333,
+            "mrr@10": 0.3333333333333333,
+            "ndcg@10": 0.23463936301137822
+          },
+          "missed": [
+            "itihasa-test-1738",
+            "itihasa-test-2924"
+          ]
+        },
+        {
+          "id": "sem-05",
+          "split": "dev",
+          "query": "What makes giving to someone in need worthwhile beyond receiving something in return?",
+          "retrieved": [
+            "itihasa-test-11112",
+            "itihasa-test-7415",
+            "itihasa-test-439",
+            "itihasa-test-8664",
+            "itihasa-test-3493",
+            "itihasa-test-8115",
+            "itihasa-test-11115",
+            "itihasa-test-11113",
+            "itihasa-test-5353",
+            "itihasa-test-9081"
+          ],
+          "metrics": {
+            "recall@5": 0.2,
+            "recall@10": 0.2,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.20208310829219417
+          },
+          "missed": [
+            "itihasa-test-11063",
+            "itihasa-test-4388",
+            "itihasa-test-7035",
+            "itihasa-test-8199"
+          ]
+        },
+        {
+          "id": "sem-06",
+          "split": "dev",
+          "query": "How should someone respond when grief over a death makes ordinary life feel impossible?",
+          "retrieved": [
+            "itihasa-test-2905",
+            "itihasa-test-4738",
+            "itihasa-test-9534",
+            "itihasa-test-3530",
+            "itihasa-test-1081",
+            "itihasa-test-5881",
+            "itihasa-test-9539",
+            "itihasa-test-9538",
+            "itihasa-test-8964",
+            "itihasa-test-5871"
+          ],
+          "metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.75,
+            "mrr@10": 0.3333333333333333,
+            "ndcg@10": 0.4865225495874049
+          },
+          "missed": [
+            "itihasa-test-8644"
+          ]
+        }
+      ],
+      "excluded": []
+    },
+    "translation_weighted": {
+      "metrics": {
+        "recall@5": 0.28888888888888886,
+        "recall@10": 0.6416666666666667,
+        "mrr@10": 0.621031746031746,
+        "ndcg@10": 0.36535013042941394
+      },
+      "queries": [
+        {
+          "id": "sem-01",
+          "split": "dev",
+          "query": "Why can losing control of anger make a person destroy what they value?",
+          "retrieved": [
+            "itihasa-test-4589",
+            "itihasa-test-10518",
+            "itihasa-test-7637",
+            "itihasa-test-10522",
+            "itihasa-test-10072",
+            "itihasa-test-3476",
+            "itihasa-test-8996",
+            "itihasa-test-10323",
+            "itihasa-test-10322",
+            "itihasa-test-2150"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.5,
+            "mrr@10": 0.14285714285714285,
+            "ndcg@10": 0.09180385079206221
+          },
+          "missed": [
+            "itihasa-test-9400"
+          ]
+        },
+        {
+          "id": "sem-02",
+          "split": "dev",
+          "query": "What should a ruler do to protect people who cannot defend themselves?",
+          "retrieved": [
+            "itihasa-test-11313",
+            "itihasa-test-11312",
+            "itihasa-test-8015",
+            "itihasa-test-11300",
+            "itihasa-test-8718",
+            "itihasa-test-6244",
+            "itihasa-test-8900",
+            "itihasa-test-11298",
+            "itihasa-test-11296",
+            "itihasa-test-6261"
+          ],
+          "metrics": {
+            "recall@5": 0.5,
+            "recall@10": 1.0,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.6376097251630461
+          },
+          "missed": []
+        },
+        {
+          "id": "sem-03",
+          "split": "dev",
+          "query": "How can a person distinguish a dependable friend from someone seeking an advantage?",
+          "retrieved": [
+            "itihasa-test-8901",
+            "itihasa-test-11324",
+            "itihasa-test-8912",
+            "itihasa-test-8911",
+            "itihasa-test-8928",
+            "itihasa-test-1000",
+            "itihasa-test-243",
+            "itihasa-test-1250",
+            "itihasa-test-8927",
+            "itihasa-test-8650"
+          ],
+          "metrics": {
+            "recall@5": 0.2,
+            "recall@10": 0.4,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.27406656385900247
+          },
+          "missed": [
+            "itihasa-test-11326",
+            "itihasa-test-8115",
+            "itihasa-test-8116"
+          ]
+        },
+        {
+          "id": "sem-04",
+          "split": "dev",
+          "query": "Why is it dangerous to make decisions without listening to experienced advisers?",
+          "retrieved": [
+            "itihasa-test-10720",
+            "itihasa-test-1115",
+            "itihasa-test-1737",
+            "itihasa-test-11045",
+            "itihasa-test-1116",
+            "itihasa-test-3490",
+            "itihasa-test-11416",
+            "itihasa-test-1736",
+            "itihasa-test-2924",
+            "itihasa-test-1738"
+          ],
+          "metrics": {
+            "recall@5": 0.3333333333333333,
+            "recall@10": 1.0,
+            "mrr@10": 0.25,
+            "ndcg@10": 0.4790262927928244
+          },
+          "missed": []
+        },
+        {
+          "id": "sem-05",
+          "split": "dev",
+          "query": "What makes giving to someone in need worthwhile beyond receiving something in return?",
+          "retrieved": [
+            "itihasa-test-11112",
+            "itihasa-test-3493",
+            "itihasa-test-8664",
+            "itihasa-test-439",
+            "itihasa-test-11115",
+            "itihasa-test-9081",
+            "itihasa-test-8115",
+            "itihasa-test-7415",
+            "itihasa-test-5353",
+            "itihasa-test-11564"
+          ],
+          "metrics": {
+            "recall@5": 0.2,
+            "recall@10": 0.2,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.20208310829219417
+          },
+          "missed": [
+            "itihasa-test-11063",
+            "itihasa-test-4388",
+            "itihasa-test-7035",
+            "itihasa-test-8199"
+          ]
+        },
+        {
+          "id": "sem-06",
+          "split": "dev",
+          "query": "How should someone respond when grief over a death makes ordinary life feel impossible?",
+          "retrieved": [
+            "itihasa-test-2905",
+            "itihasa-test-4738",
+            "itihasa-test-9534",
+            "itihasa-test-3530",
+            "itihasa-test-1081",
+            "itihasa-test-9538",
+            "itihasa-test-9539",
+            "itihasa-test-5877",
+            "itihasa-test-8964",
+            "itihasa-test-1029"
+          ],
+          "metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.75,
+            "mrr@10": 0.3333333333333333,
+            "ndcg@10": 0.5075112416773541
+          },
+          "missed": [
+            "itihasa-test-8644"
+          ]
+        }
+      ],
+      "excluded": []
+    }
+  },
+  "test": {
+    "sanskrit_dense": {
+      "metrics": {
+        "recall@5": 0.07916666666666666,
+        "recall@10": 0.07916666666666666,
+        "mrr@10": 0.1875,
+        "ndcg@10": 0.08748236779365721
+      },
+      "queries": [
+        {
+          "id": "sem-07",
+          "split": "test",
+          "query": "Why might a promise still bind someone when keeping it becomes personally costly?",
+          "retrieved": [
+            "itihasa-test-11113",
+            "itihasa-test-10398",
+            "itihasa-test-11112",
+            "itihasa-test-11672",
+            "itihasa-test-11350",
+            "itihasa-test-9149",
+            "itihasa-test-1783",
+            "itihasa-test-4841",
+            "itihasa-test-11087",
+            "itihasa-test-7035"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-2916"
+          ]
+        },
+        {
+          "id": "sem-08",
+          "split": "test",
+          "query": "What is the difference between outward religious observance and genuinely good conduct?",
+          "retrieved": [
+            "itihasa-test-11058",
+            "itihasa-test-8993",
+            "itihasa-test-10740",
+            "itihasa-test-9016",
+            "itihasa-test-10352",
+            "itihasa-test-6235",
+            "itihasa-test-9434",
+            "itihasa-test-4033",
+            "itihasa-test-728",
+            "itihasa-test-2597"
+          ],
+          "metrics": {
+            "recall@5": 0.2,
+            "recall@10": 0.2,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.6062493248765826
+          },
+          "missed": [
+            "itihasa-test-11050",
+            "itihasa-test-11059",
+            "itihasa-test-11067",
+            "itihasa-test-9046"
+          ]
+        },
+        {
+          "id": "sem-09",
+          "split": "test",
+          "query": "How can an appetite for possessions keep growing even after a person becomes rich?",
+          "retrieved": [
+            "itihasa-test-4490",
+            "itihasa-test-7483",
+            "itihasa-test-6180",
+            "itihasa-test-7001",
+            "itihasa-test-11113",
+            "itihasa-test-9427",
+            "itihasa-test-9930",
+            "itihasa-test-5819",
+            "itihasa-test-9474",
+            "itihasa-test-2874"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-7474",
+            "itihasa-test-8659"
+          ]
+        },
+        {
+          "id": "sem-10",
+          "split": "test",
+          "query": "When should a stronger person show mercy to an opponent who can no longer fight?",
+          "retrieved": [
+            "itihasa-test-8975",
+            "itihasa-test-9340",
+            "itihasa-test-10084",
+            "itihasa-test-4779",
+            "itihasa-test-3440",
+            "itihasa-test-5975",
+            "itihasa-test-2746",
+            "itihasa-test-11387",
+            "itihasa-test-2929",
+            "itihasa-test-1503"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-3391",
+            "itihasa-test-3439"
+          ]
+        },
+        {
+          "id": "sem-11",
+          "split": "test",
+          "query": "How can attachment to one's own family interfere with judging a dispute fairly?",
+          "retrieved": [
+            "itihasa-test-6346",
+            "itihasa-test-285",
+            "itihasa-test-4048",
+            "itihasa-test-486",
+            "itihasa-test-6054",
+            "itihasa-test-8027",
+            "itihasa-test-8962",
+            "itihasa-test-6103",
+            "itihasa-test-9537",
+            "itihasa-test-11419"
+          ],
+          "metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.27541155237618664
+          },
+          "missed": [
+            "itihasa-test-6074"
+          ]
+        },
+        {
+          "id": "sem-12",
+          "split": "test",
+          "query": "What obligations does a host have when an unfamiliar person arrives asking for shelter?",
+          "retrieved": [
+            "itihasa-test-2848",
+            "itihasa-test-585",
+            "itihasa-test-3064",
+            "itihasa-test-9181",
+            "itihasa-test-11045",
+            "itihasa-test-7889",
+            "itihasa-test-2834",
+            "itihasa-test-9681",
+            "itihasa-test-8928",
+            "itihasa-test-535"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-6583",
+            "itihasa-test-6790",
+            "itihasa-test-8670",
+            "itihasa-test-9207"
+          ]
+        },
+        {
+          "id": "sem-13",
+          "split": "test",
+          "query": "Why should people keep trying when success also depends on circumstances outside their control?",
+          "retrieved": [
+            "itihasa-test-4768",
+            "itihasa-test-7568",
+            "itihasa-test-1115",
+            "itihasa-test-6597",
+            "itihasa-test-5096",
+            "itihasa-test-5430",
+            "itihasa-test-10122",
+            "itihasa-test-3419",
+            "itihasa-test-3858",
+            "itihasa-test-1715"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-10365",
+            "itihasa-test-4134",
+            "itihasa-test-8616"
+          ]
+        },
+        {
+          "id": "sem-14",
+          "split": "test",
+          "query": "How can harsh words damage a relationship even when no physical injury occurs?",
+          "retrieved": [
+            "itihasa-test-8964",
+            "itihasa-test-5096",
+            "itihasa-test-8966",
+            "itihasa-test-554",
+            "itihasa-test-4959",
+            "itihasa-test-8660",
+            "itihasa-test-2126",
+            "itihasa-test-7153",
+            "itihasa-test-8885",
+            "itihasa-test-11067"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-11344",
+            "itihasa-test-243",
+            "itihasa-test-10324"
+          ]
+        },
+        {
+          "id": "sem-15",
+          "split": "test",
+          "query": "Why might restraint and patience be more useful than immediate revenge?",
+          "retrieved": [
+            "itihasa-test-9529",
+            "itihasa-test-3489",
+            "itihasa-test-8964",
+            "itihasa-test-197",
+            "itihasa-test-179",
+            "itihasa-test-8942",
+            "itihasa-test-4964",
+            "itihasa-test-7568",
+            "itihasa-test-955",
+            "itihasa-test-8660"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-10319",
+            "itihasa-test-4589"
+          ]
+        },
+        {
+          "id": "sem-16",
+          "split": "test",
+          "query": "What responsibilities do children have toward parents who cared for them?",
+          "retrieved": [
+            "itihasa-test-4673",
+            "itihasa-test-1843",
+            "itihasa-test-6054",
+            "itihasa-test-1800",
+            "itihasa-test-7560",
+            "itihasa-test-6103",
+            "itihasa-test-5901",
+            "itihasa-test-5911",
+            "itihasa-test-1846",
+            "itihasa-test-5220"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-2580",
+            "itihasa-test-2373"
+          ]
+        },
+        {
+          "id": "sem-17",
+          "split": "test",
+          "query": "How can gambling harm a household rather than only the person placing the wager?",
+          "retrieved": [
+            "itihasa-test-7875",
+            "itihasa-test-11068",
+            "itihasa-test-182",
+            "itihasa-test-6180",
+            "itihasa-test-9279",
+            "itihasa-test-8911",
+            "itihasa-test-8973",
+            "itihasa-test-11113",
+            "itihasa-test-7035",
+            "itihasa-test-6739"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-10446",
+            "itihasa-test-4357",
+            "itihasa-test-4135"
+          ]
+        },
+        {
+          "id": "sem-18",
+          "split": "test",
+          "query": "Why does learning require humility rather than merely confidence in one's own knowledge?",
+          "retrieved": [
+            "itihasa-test-810",
+            "itihasa-test-3115",
+            "itihasa-test-11076",
+            "itihasa-test-8498",
+            "itihasa-test-241",
+            "itihasa-test-8222",
+            "itihasa-test-3171",
+            "itihasa-test-9068",
+            "itihasa-test-3979",
+            "itihasa-test-7488"
+          ],
+          "metrics": {
+            "recall@5": 0.25,
+            "recall@10": 0.25,
+            "mrr@10": 0.25,
+            "ndcg@10": 0.16812753627111746
+          },
+          "missed": [
+            "itihasa-test-9552",
+            "itihasa-test-11045",
+            "itihasa-test-11024"
+          ]
+        }
+      ],
+      "excluded": []
+    },
+    "translation_dense": {
+      "metrics": {
+        "recall@5": 0.6222222222222222,
+        "recall@10": 0.6222222222222222,
+        "mrr@10": 0.625,
+        "ndcg@10": 0.4839058831586047
+      },
+      "queries": [
+        {
+          "id": "sem-07",
+          "split": "test",
+          "query": "Why might a promise still bind someone when keeping it becomes personally costly?",
+          "retrieved": [
+            "itihasa-test-11564",
+            "itihasa-test-11565",
+            "itihasa-test-7558",
+            "itihasa-test-6739",
+            "itihasa-test-9541",
+            "itihasa-test-5975",
+            "itihasa-test-10410",
+            "itihasa-test-4793",
+            "itihasa-test-11020",
+            "itihasa-test-4388"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-2916"
+          ]
+        },
+        {
+          "id": "sem-08",
+          "split": "test",
+          "query": "What is the difference between outward religious observance and genuinely good conduct?",
+          "retrieved": [
+            "itihasa-test-11050",
+            "itihasa-test-9046",
+            "itihasa-test-11059",
+            "itihasa-test-11067",
+            "itihasa-test-6814",
+            "itihasa-test-11061",
+            "itihasa-test-11054",
+            "itihasa-test-6220",
+            "itihasa-test-11039",
+            "itihasa-test-11042"
+          ],
+          "metrics": {
+            "recall@5": 0.8,
+            "recall@10": 0.8,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.5176573656780945
+          },
+          "missed": [
+            "itihasa-test-11058"
+          ]
+        },
+        {
+          "id": "sem-09",
+          "split": "test",
+          "query": "How can an appetite for possessions keep growing even after a person becomes rich?",
+          "retrieved": [
+            "itihasa-test-9415",
+            "itihasa-test-8659",
+            "itihasa-test-9412",
+            "itihasa-test-11126",
+            "itihasa-test-9426",
+            "itihasa-test-8658",
+            "itihasa-test-8666",
+            "itihasa-test-9541",
+            "itihasa-test-2177",
+            "itihasa-test-4788"
+          ],
+          "metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "mrr@10": 0.5,
+            "ndcg@10": 0.52129602861432
+          },
+          "missed": [
+            "itihasa-test-7474"
+          ]
+        },
+        {
+          "id": "sem-10",
+          "split": "test",
+          "query": "When should a stronger person show mercy to an opponent who can no longer fight?",
+          "retrieved": [
+            "itihasa-test-4885",
+            "itihasa-test-1300",
+            "itihasa-test-1250",
+            "itihasa-test-4335",
+            "itihasa-test-5414",
+            "itihasa-test-11286",
+            "itihasa-test-9586",
+            "itihasa-test-11282",
+            "itihasa-test-7417",
+            "itihasa-test-1433"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-3391",
+            "itihasa-test-3439"
+          ]
+        },
+        {
+          "id": "sem-11",
+          "split": "test",
+          "query": "How can attachment to one's own family interfere with judging a dispute fairly?",
+          "retrieved": [
+            "itihasa-test-8962",
+            "itihasa-test-6358",
+            "itihasa-test-11083",
+            "itihasa-test-2580",
+            "itihasa-test-11084",
+            "itihasa-test-11111",
+            "itihasa-test-11081",
+            "itihasa-test-7186",
+            "itihasa-test-11079",
+            "itihasa-test-11091"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-6346",
+            "itihasa-test-6074"
+          ]
+        },
+        {
+          "id": "sem-12",
+          "split": "test",
+          "query": "What obligations does a host have when an unfamiliar person arrives asking for shelter?",
+          "retrieved": [
+            "itihasa-test-6583",
+            "itihasa-test-8670",
+            "itihasa-test-9207",
+            "itihasa-test-10774",
+            "itihasa-test-6790",
+            "itihasa-test-2516",
+            "itihasa-test-6761",
+            "itihasa-test-586",
+            "itihasa-test-9184",
+            "itihasa-test-6767"
+          ],
+          "metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.7818965241846031
+          },
+          "missed": []
+        },
+        {
+          "id": "sem-13",
+          "split": "test",
+          "query": "Why should people keep trying when success also depends on circumstances outside their control?",
+          "retrieved": [
+            "itihasa-test-8616",
+            "itihasa-test-9128",
+            "itihasa-test-3502",
+            "itihasa-test-4134",
+            "itihasa-test-10365",
+            "itihasa-test-3493",
+            "itihasa-test-2359",
+            "itihasa-test-1250",
+            "itihasa-test-11020",
+            "itihasa-test-9399"
+          ],
+          "metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.8529278650606567
+          },
+          "missed": []
+        },
+        {
+          "id": "sem-14",
+          "split": "test",
+          "query": "How can harsh words damage a relationship even when no physical injury occurs?",
+          "retrieved": [
+            "itihasa-test-8694",
+            "itihasa-test-243",
+            "itihasa-test-11344",
+            "itihasa-test-4779",
+            "itihasa-test-3603",
+            "itihasa-test-6074",
+            "itihasa-test-4581",
+            "itihasa-test-10315",
+            "itihasa-test-1250",
+            "itihasa-test-4885"
+          ],
+          "metrics": {
+            "recall@5": 0.6666666666666666,
+            "recall@10": 0.6666666666666666,
+            "mrr@10": 0.5,
+            "ndcg@10": 0.5158474921363962
+          },
+          "missed": [
+            "itihasa-test-10324"
+          ]
+        },
+        {
+          "id": "sem-15",
+          "split": "test",
+          "query": "Why might restraint and patience be more useful than immediate revenge?",
+          "retrieved": [
+            "itihasa-test-10319",
+            "itihasa-test-3471",
+            "itihasa-test-3864",
+            "itihasa-test-6074",
+            "itihasa-test-4589",
+            "itihasa-test-3502",
+            "itihasa-test-1413",
+            "itihasa-test-10323",
+            "itihasa-test-4885",
+            "itihasa-test-4907"
+          ],
+          "metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.8503449055347546
+          },
+          "missed": []
+        },
+        {
+          "id": "sem-16",
+          "split": "test",
+          "query": "What responsibilities do children have toward parents who cared for them?",
+          "retrieved": [
+            "itihasa-test-11083",
+            "itihasa-test-2373",
+            "itihasa-test-7572",
+            "itihasa-test-2580",
+            "itihasa-test-11081",
+            "itihasa-test-11084",
+            "itihasa-test-11300",
+            "itihasa-test-8962",
+            "itihasa-test-7565",
+            "itihasa-test-11079"
+          ],
+          "metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "mrr@10": 0.5,
+            "ndcg@10": 0.5296052411645183
+          },
+          "missed": []
+        },
+        {
+          "id": "sem-17",
+          "split": "test",
+          "query": "How can gambling harm a household rather than only the person placing the wager?",
+          "retrieved": [
+            "itihasa-test-4135",
+            "itihasa-test-5487",
+            "itihasa-test-4357",
+            "itihasa-test-11334",
+            "itihasa-test-10446",
+            "itihasa-test-9421",
+            "itihasa-test-11113",
+            "itihasa-test-10419",
+            "itihasa-test-7068",
+            "itihasa-test-9003"
+          ],
+          "metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.6787875892666938
+          },
+          "missed": []
+        },
+        {
+          "id": "sem-18",
+          "split": "test",
+          "query": "Why does learning require humility rather than merely confidence in one's own knowledge?",
+          "retrieved": [
+            "itihasa-test-9552",
+            "itihasa-test-3157",
+            "itihasa-test-10320",
+            "itihasa-test-8498",
+            "itihasa-test-9068",
+            "itihasa-test-6852",
+            "itihasa-test-6857",
+            "itihasa-test-3153",
+            "itihasa-test-11406",
+            "itihasa-test-8636"
+          ],
+          "metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.5585075862632192
+          },
+          "missed": [
+            "itihasa-test-11045",
+            "itihasa-test-11024"
+          ]
+        }
+      ],
+      "excluded": []
+    },
+    "translation_lexical": {
+      "metrics": {
+        "recall@5": 0.15277777777777776,
+        "recall@10": 0.16944444444444443,
+        "mrr@10": 0.19722222222222222,
+        "ndcg@10": 0.11378761651997893
+      },
+      "queries": [
+        {
+          "id": "sem-07",
+          "split": "test",
+          "query": "Why might a promise still bind someone when keeping it becomes personally costly?",
+          "retrieved": [
+            "itihasa-test-9852",
+            "itihasa-test-7066",
+            "itihasa-test-4748",
+            "itihasa-test-10918",
+            "itihasa-test-4011",
+            "itihasa-test-8956",
+            "itihasa-test-3078",
+            "itihasa-test-1559",
+            "itihasa-test-7024",
+            "itihasa-test-119"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-2916"
+          ]
+        },
+        {
+          "id": "sem-08",
+          "split": "test",
+          "query": "What is the difference between outward religious observance and genuinely good conduct?",
+          "retrieved": [
+            "itihasa-test-10522",
+            "itihasa-test-7782",
+            "itihasa-test-7778",
+            "itihasa-test-11082",
+            "itihasa-test-6059",
+            "itihasa-test-11050",
+            "itihasa-test-7056",
+            "itihasa-test-9275",
+            "itihasa-test-6959",
+            "itihasa-test-10525"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.2,
+            "mrr@10": 0.16666666666666666,
+            "ndcg@10": 0.07198345556680832
+          },
+          "missed": [
+            "itihasa-test-11058",
+            "itihasa-test-11059",
+            "itihasa-test-11067",
+            "itihasa-test-9046"
+          ]
+        },
+        {
+          "id": "sem-09",
+          "split": "test",
+          "query": "How can an appetite for possessions keep growing even after a person becomes rich?",
+          "retrieved": [
+            "itihasa-test-11070",
+            "itihasa-test-5262",
+            "itihasa-test-2594",
+            "itihasa-test-8147",
+            "itihasa-test-7474",
+            "itihasa-test-5867",
+            "itihasa-test-1975",
+            "itihasa-test-7337",
+            "itihasa-test-5656",
+            "itihasa-test-523"
+          ],
+          "metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "mrr@10": 0.2,
+            "ndcg@10": 0.10654373218155079
+          },
+          "missed": [
+            "itihasa-test-8659"
+          ]
+        },
+        {
+          "id": "sem-10",
+          "split": "test",
+          "query": "When should a stronger person show mercy to an opponent who can no longer fight?",
+          "retrieved": [
+            "itihasa-test-3391",
+            "itihasa-test-4002",
+            "itihasa-test-8922",
+            "itihasa-test-3439",
+            "itihasa-test-11021",
+            "itihasa-test-11346",
+            "itihasa-test-8998",
+            "itihasa-test-9586",
+            "itihasa-test-5870",
+            "itihasa-test-9506"
+          ],
+          "metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.944847956559586
+          },
+          "missed": []
+        },
+        {
+          "id": "sem-11",
+          "split": "test",
+          "query": "How can attachment to one's own family interfere with judging a dispute fairly?",
+          "retrieved": [
+            "itihasa-test-8650",
+            "itihasa-test-11080",
+            "itihasa-test-8138",
+            "itihasa-test-10776",
+            "itihasa-test-11091",
+            "itihasa-test-9857",
+            "itihasa-test-3697",
+            "itihasa-test-1579",
+            "itihasa-test-6361",
+            "itihasa-test-51"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-6346",
+            "itihasa-test-6074"
+          ]
+        },
+        {
+          "id": "sem-12",
+          "split": "test",
+          "query": "What obligations does a host have when an unfamiliar person arrives asking for shelter?",
+          "retrieved": [
+            "itihasa-test-11333",
+            "itihasa-test-10324",
+            "itihasa-test-3493",
+            "itihasa-test-9000",
+            "itihasa-test-8147",
+            "itihasa-test-11290",
+            "itihasa-test-7824",
+            "itihasa-test-2701",
+            "itihasa-test-4029",
+            "itihasa-test-6276"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-6583",
+            "itihasa-test-6790",
+            "itihasa-test-8670",
+            "itihasa-test-9207"
+          ]
+        },
+        {
+          "id": "sem-13",
+          "split": "test",
+          "query": "Why should people keep trying when success also depends on circumstances outside their control?",
+          "retrieved": [
+            "itihasa-test-7760",
+            "itihasa-test-8110",
+            "itihasa-test-10346",
+            "itihasa-test-9191",
+            "itihasa-test-2683",
+            "itihasa-test-9071",
+            "itihasa-test-2695",
+            "itihasa-test-5769",
+            "itihasa-test-10927",
+            "itihasa-test-4011"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-10365",
+            "itihasa-test-4134",
+            "itihasa-test-8616"
+          ]
+        },
+        {
+          "id": "sem-14",
+          "split": "test",
+          "query": "How can harsh words damage a relationship even when no physical injury occurs?",
+          "retrieved": [
+            "itihasa-test-10324",
+            "itihasa-test-3632",
+            "itihasa-test-2142",
+            "itihasa-test-5664",
+            "itihasa-test-1110",
+            "itihasa-test-1638",
+            "itihasa-test-1714",
+            "itihasa-test-6047",
+            "itihasa-test-9534",
+            "itihasa-test-8924"
+          ],
+          "metrics": {
+            "recall@5": 0.3333333333333333,
+            "recall@10": 0.3333333333333333,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.24207625393180188
+          },
+          "missed": [
+            "itihasa-test-11344",
+            "itihasa-test-243"
+          ]
+        },
+        {
+          "id": "sem-15",
+          "split": "test",
+          "query": "Why might restraint and patience be more useful than immediate revenge?",
+          "retrieved": [
+            "itihasa-test-11333",
+            "itihasa-test-4437",
+            "itihasa-test-2185",
+            "itihasa-test-3389",
+            "itihasa-test-9549",
+            "itihasa-test-7898",
+            "itihasa-test-2612",
+            "itihasa-test-509",
+            "itihasa-test-7788",
+            "itihasa-test-1413"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-10319",
+            "itihasa-test-4589"
+          ]
+        },
+        {
+          "id": "sem-16",
+          "split": "test",
+          "query": "What responsibilities do children have toward parents who cared for them?",
+          "retrieved": [
+            "itihasa-test-11582",
+            "itihasa-test-10741",
+            "itihasa-test-6082",
+            "itihasa-test-7572",
+            "itihasa-test-11111",
+            "itihasa-test-6448",
+            "itihasa-test-7616",
+            "itihasa-test-11333",
+            "itihasa-test-8925",
+            "itihasa-test-10235"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-2580",
+            "itihasa-test-2373"
+          ]
+        },
+        {
+          "id": "sem-17",
+          "split": "test",
+          "query": "How can gambling harm a household rather than only the person placing the wager?",
+          "retrieved": [
+            "itihasa-test-4343",
+            "itihasa-test-11024",
+            "itihasa-test-2916",
+            "itihasa-test-11021",
+            "itihasa-test-9021",
+            "itihasa-test-2630",
+            "itihasa-test-1881",
+            "itihasa-test-11076",
+            "itihasa-test-845",
+            "itihasa-test-11627"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-10446",
+            "itihasa-test-4357",
+            "itihasa-test-4135"
+          ]
+        },
+        {
+          "id": "sem-18",
+          "split": "test",
+          "query": "Why does learning require humility rather than merely confidence in one's own knowledge?",
+          "retrieved": [
+            "itihasa-test-8903",
+            "itihasa-test-4985",
+            "itihasa-test-5663",
+            "itihasa-test-3075",
+            "itihasa-test-5264",
+            "itihasa-test-10322",
+            "itihasa-test-5500",
+            "itihasa-test-8650",
+            "itihasa-test-4586",
+            "itihasa-test-3127"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-9552",
+            "itihasa-test-8498",
+            "itihasa-test-11045",
+            "itihasa-test-11024"
+          ]
+        }
+      ],
+      "excluded": []
+    },
+    "translation_hybrid": {
+      "metrics": {
+        "recall@5": 0.2388888888888889,
+        "recall@10": 0.4222222222222222,
+        "mrr@10": 0.5007936507936509,
+        "ndcg@10": 0.29662493179517124
+      },
+      "queries": [
+        {
+          "id": "sem-07",
+          "split": "test",
+          "query": "Why might a promise still bind someone when keeping it becomes personally costly?",
+          "retrieved": [
+            "itihasa-test-7066",
+            "itihasa-test-1559",
+            "itihasa-test-3502",
+            "itihasa-test-10410",
+            "itihasa-test-671",
+            "itihasa-test-11564",
+            "itihasa-test-9852",
+            "itihasa-test-11565",
+            "itihasa-test-4748",
+            "itihasa-test-7558"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-2916"
+          ]
+        },
+        {
+          "id": "sem-08",
+          "split": "test",
+          "query": "What is the difference between outward religious observance and genuinely good conduct?",
+          "retrieved": [
+            "itihasa-test-11050",
+            "itihasa-test-6220",
+            "itihasa-test-2924",
+            "itihasa-test-11044",
+            "itihasa-test-4843",
+            "itihasa-test-6032",
+            "itihasa-test-7044",
+            "itihasa-test-10522",
+            "itihasa-test-7782",
+            "itihasa-test-9046"
+          ],
+          "metrics": {
+            "recall@5": 0.2,
+            "recall@10": 0.4,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.2604982268924562
+          },
+          "missed": [
+            "itihasa-test-11058",
+            "itihasa-test-11059",
+            "itihasa-test-11067"
+          ]
+        },
+        {
+          "id": "sem-09",
+          "split": "test",
+          "query": "How can an appetite for possessions keep growing even after a person becomes rich?",
+          "retrieved": [
+            "itihasa-test-2594",
+            "itihasa-test-9549",
+            "itihasa-test-11080",
+            "itihasa-test-11070",
+            "itihasa-test-9415",
+            "itihasa-test-5262",
+            "itihasa-test-8659",
+            "itihasa-test-9412",
+            "itihasa-test-11126",
+            "itihasa-test-8147"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.5,
+            "mrr@10": 0.14285714285714285,
+            "ndcg@10": 0.27541155237618664
+          },
+          "missed": [
+            "itihasa-test-7474"
+          ]
+        },
+        {
+          "id": "sem-10",
+          "split": "test",
+          "query": "When should a stronger person show mercy to an opponent who can no longer fight?",
+          "retrieved": [
+            "itihasa-test-3391",
+            "itihasa-test-9586",
+            "itihasa-test-1250",
+            "itihasa-test-4002",
+            "itihasa-test-3439",
+            "itihasa-test-3527",
+            "itihasa-test-11286",
+            "itihasa-test-8930",
+            "itihasa-test-3448",
+            "itihasa-test-4885"
+          ],
+          "metrics": {
+            "recall@5": 1.0,
+            "recall@10": 1.0,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.9327783893101107
+          },
+          "missed": []
+        },
+        {
+          "id": "sem-11",
+          "split": "test",
+          "query": "How can attachment to one's own family interfere with judging a dispute fairly?",
+          "retrieved": [
+            "itihasa-test-8962",
+            "itihasa-test-11091",
+            "itihasa-test-11080",
+            "itihasa-test-6361",
+            "itihasa-test-8650",
+            "itihasa-test-10776",
+            "itihasa-test-9015",
+            "itihasa-test-9417",
+            "itihasa-test-4843",
+            "itihasa-test-6499"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-6346",
+            "itihasa-test-6074"
+          ]
+        },
+        {
+          "id": "sem-12",
+          "split": "test",
+          "query": "What obligations does a host have when an unfamiliar person arrives asking for shelter?",
+          "retrieved": [
+            "itihasa-test-6583",
+            "itihasa-test-863",
+            "itihasa-test-2209",
+            "itihasa-test-1681",
+            "itihasa-test-11231",
+            "itihasa-test-11333",
+            "itihasa-test-3909",
+            "itihasa-test-10324",
+            "itihasa-test-8670",
+            "itihasa-test-3493"
+          ],
+          "metrics": {
+            "recall@5": 0.25,
+            "recall@10": 0.5,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.3267967987125746
+          },
+          "missed": [
+            "itihasa-test-6790",
+            "itihasa-test-9207"
+          ]
+        },
+        {
+          "id": "sem-13",
+          "split": "test",
+          "query": "Why should people keep trying when success also depends on circumstances outside their control?",
+          "retrieved": [
+            "itihasa-test-8691",
+            "itihasa-test-3502",
+            "itihasa-test-5750",
+            "itihasa-test-11019",
+            "itihasa-test-7760",
+            "itihasa-test-8616",
+            "itihasa-test-8110",
+            "itihasa-test-9128",
+            "itihasa-test-10346",
+            "itihasa-test-4134"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.6666666666666666,
+            "mrr@10": 0.16666666666666666,
+            "ndcg@10": 0.30281242839865
+          },
+          "missed": [
+            "itihasa-test-10365"
+          ]
+        },
+        {
+          "id": "sem-14",
+          "split": "test",
+          "query": "How can harsh words damage a relationship even when no physical injury occurs?",
+          "retrieved": [
+            "itihasa-test-10324",
+            "itihasa-test-1110",
+            "itihasa-test-6047",
+            "itihasa-test-10323",
+            "itihasa-test-7645",
+            "itihasa-test-3406",
+            "itihasa-test-3472",
+            "itihasa-test-11602",
+            "itihasa-test-3449",
+            "itihasa-test-8694"
+          ],
+          "metrics": {
+            "recall@5": 0.3333333333333333,
+            "recall@10": 0.3333333333333333,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.24207625393180188
+          },
+          "missed": [
+            "itihasa-test-11344",
+            "itihasa-test-243"
+          ]
+        },
+        {
+          "id": "sem-15",
+          "split": "test",
+          "query": "Why might restraint and patience be more useful than immediate revenge?",
+          "retrieved": [
+            "itihasa-test-1413",
+            "itihasa-test-3389",
+            "itihasa-test-10420",
+            "itihasa-test-4980",
+            "itihasa-test-10319",
+            "itihasa-test-11333",
+            "itihasa-test-3471",
+            "itihasa-test-4437",
+            "itihasa-test-2185",
+            "itihasa-test-3864"
+          ],
+          "metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "mrr@10": 0.2,
+            "ndcg@10": 0.23719771276929622
+          },
+          "missed": [
+            "itihasa-test-4589"
+          ]
+        },
+        {
+          "id": "sem-16",
+          "split": "test",
+          "query": "What responsibilities do children have toward parents who cared for them?",
+          "retrieved": [
+            "itihasa-test-7572",
+            "itihasa-test-11111",
+            "itihasa-test-6082",
+            "itihasa-test-11582",
+            "itihasa-test-7568",
+            "itihasa-test-8217",
+            "itihasa-test-3520",
+            "itihasa-test-8229",
+            "itihasa-test-11528",
+            "itihasa-test-11083"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-2580",
+            "itihasa-test-2373"
+          ]
+        },
+        {
+          "id": "sem-17",
+          "split": "test",
+          "query": "How can gambling harm a household rather than only the person placing the wager?",
+          "retrieved": [
+            "itihasa-test-10446",
+            "itihasa-test-10419",
+            "itihasa-test-11334",
+            "itihasa-test-3449",
+            "itihasa-test-10123",
+            "itihasa-test-11286",
+            "itihasa-test-4135",
+            "itihasa-test-4343",
+            "itihasa-test-11024",
+            "itihasa-test-5487"
+          ],
+          "metrics": {
+            "recall@5": 0.3333333333333333,
+            "recall@10": 0.6666666666666666,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.6181093256538219
+          },
+          "missed": [
+            "itihasa-test-4357"
+          ]
+        },
+        {
+          "id": "sem-18",
+          "split": "test",
+          "query": "Why does learning require humility rather than merely confidence in one's own knowledge?",
+          "retrieved": [
+            "itihasa-test-8903",
+            "itihasa-test-9552",
+            "itihasa-test-6730",
+            "itihasa-test-3288",
+            "itihasa-test-3153",
+            "itihasa-test-3152",
+            "itihasa-test-11568",
+            "itihasa-test-8502",
+            "itihasa-test-11024",
+            "itihasa-test-6830"
+          ],
+          "metrics": {
+            "recall@5": 0.25,
+            "recall@10": 0.5,
+            "mrr@10": 0.5,
+            "ndcg@10": 0.3638184934971571
+          },
+          "missed": [
+            "itihasa-test-8498",
+            "itihasa-test-11045"
+          ]
+        }
+      ],
+      "excluded": []
+    },
+    "bilingual_hybrid": {
+      "metrics": {
+        "recall@5": 0.27222222222222225,
+        "recall@10": 0.3347222222222223,
+        "mrr@10": 0.4777777777777778,
+        "ndcg@10": 0.26384635889358005
+      },
+      "queries": [
+        {
+          "id": "sem-07",
+          "split": "test",
+          "query": "Why might a promise still bind someone when keeping it becomes personally costly?",
+          "retrieved": [
+            "itihasa-test-7066",
+            "itihasa-test-1559",
+            "itihasa-test-11112",
+            "itihasa-test-11565",
+            "itihasa-test-7035",
+            "itihasa-test-3502",
+            "itihasa-test-6739",
+            "itihasa-test-10410",
+            "itihasa-test-11020",
+            "itihasa-test-671"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-2916"
+          ]
+        },
+        {
+          "id": "sem-08",
+          "split": "test",
+          "query": "What is the difference between outward religious observance and genuinely good conduct?",
+          "retrieved": [
+            "itihasa-test-11050",
+            "itihasa-test-11058",
+            "itihasa-test-11067",
+            "itihasa-test-2597",
+            "itihasa-test-728",
+            "itihasa-test-10352",
+            "itihasa-test-9016",
+            "itihasa-test-10525",
+            "itihasa-test-11049",
+            "itihasa-test-6220"
+          ],
+          "metrics": {
+            "recall@5": 0.6,
+            "recall@10": 0.6,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.6856253995855359
+          },
+          "missed": [
+            "itihasa-test-11059",
+            "itihasa-test-9046"
+          ]
+        },
+        {
+          "id": "sem-09",
+          "split": "test",
+          "query": "How can an appetite for possessions keep growing even after a person becomes rich?",
+          "retrieved": [
+            "itihasa-test-11113",
+            "itihasa-test-9417",
+            "itihasa-test-2594",
+            "itihasa-test-4623",
+            "itihasa-test-8073",
+            "itihasa-test-9549",
+            "itihasa-test-8664",
+            "itihasa-test-9418",
+            "itihasa-test-11080",
+            "itihasa-test-11070"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-7474",
+            "itihasa-test-8659"
+          ]
+        },
+        {
+          "id": "sem-10",
+          "split": "test",
+          "query": "When should a stronger person show mercy to an opponent who can no longer fight?",
+          "retrieved": [
+            "itihasa-test-3391",
+            "itihasa-test-9586",
+            "itihasa-test-1250",
+            "itihasa-test-4002",
+            "itihasa-test-3440",
+            "itihasa-test-3439",
+            "itihasa-test-3387",
+            "itihasa-test-9528",
+            "itihasa-test-3527",
+            "itihasa-test-4779"
+          ],
+          "metrics": {
+            "recall@5": 0.5,
+            "recall@10": 1.0,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.9243382314975351
+          },
+          "missed": []
+        },
+        {
+          "id": "sem-11",
+          "split": "test",
+          "query": "How can attachment to one's own family interfere with judging a dispute fairly?",
+          "retrieved": [
+            "itihasa-test-8962",
+            "itihasa-test-8848",
+            "itihasa-test-11091",
+            "itihasa-test-11080",
+            "itihasa-test-6346",
+            "itihasa-test-11070",
+            "itihasa-test-6361",
+            "itihasa-test-11083",
+            "itihasa-test-8650",
+            "itihasa-test-10776"
+          ],
+          "metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "mrr@10": 0.2,
+            "ndcg@10": 0.10654373218155079
+          },
+          "missed": [
+            "itihasa-test-6074"
+          ]
+        },
+        {
+          "id": "sem-12",
+          "split": "test",
+          "query": "What obligations does a host have when an unfamiliar person arrives asking for shelter?",
+          "retrieved": [
+            "itihasa-test-6583",
+            "itihasa-test-863",
+            "itihasa-test-2209",
+            "itihasa-test-9088",
+            "itihasa-test-11416",
+            "itihasa-test-1681",
+            "itihasa-test-11231",
+            "itihasa-test-11333",
+            "itihasa-test-2848",
+            "itihasa-test-3909"
+          ],
+          "metrics": {
+            "recall@5": 0.25,
+            "recall@10": 0.25,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.17171904689021833
+          },
+          "missed": [
+            "itihasa-test-6790",
+            "itihasa-test-8670",
+            "itihasa-test-9207"
+          ]
+        },
+        {
+          "id": "sem-13",
+          "split": "test",
+          "query": "Why should people keep trying when success also depends on circumstances outside their control?",
+          "retrieved": [
+            "itihasa-test-3502",
+            "itihasa-test-8691",
+            "itihasa-test-5750",
+            "itihasa-test-11020",
+            "itihasa-test-8981",
+            "itihasa-test-8113",
+            "itihasa-test-11019",
+            "itihasa-test-1922",
+            "itihasa-test-3979",
+            "itihasa-test-3494"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-10365",
+            "itihasa-test-4134",
+            "itihasa-test-8616"
+          ]
+        },
+        {
+          "id": "sem-14",
+          "split": "test",
+          "query": "How can harsh words damage a relationship even when no physical injury occurs?",
+          "retrieved": [
+            "itihasa-test-10324",
+            "itihasa-test-8646",
+            "itihasa-test-4779",
+            "itihasa-test-8694",
+            "itihasa-test-1110",
+            "itihasa-test-4908",
+            "itihasa-test-6047",
+            "itihasa-test-3476",
+            "itihasa-test-8985",
+            "itihasa-test-580"
+          ],
+          "metrics": {
+            "recall@5": 0.3333333333333333,
+            "recall@10": 0.3333333333333333,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.24207625393180188
+          },
+          "missed": [
+            "itihasa-test-11344",
+            "itihasa-test-243"
+          ]
+        },
+        {
+          "id": "sem-15",
+          "split": "test",
+          "query": "Why might restraint and patience be more useful than immediate revenge?",
+          "retrieved": [
+            "itihasa-test-3489",
+            "itihasa-test-1413",
+            "itihasa-test-3389",
+            "itihasa-test-179",
+            "itihasa-test-4589",
+            "itihasa-test-8942",
+            "itihasa-test-4779",
+            "itihasa-test-10420",
+            "itihasa-test-3476",
+            "itihasa-test-10518"
+          ],
+          "metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "mrr@10": 0.2,
+            "ndcg@10": 0.23719771276929622
+          },
+          "missed": [
+            "itihasa-test-10319"
+          ]
+        },
+        {
+          "id": "sem-16",
+          "split": "test",
+          "query": "What responsibilities do children have toward parents who cared for them?",
+          "retrieved": [
+            "itihasa-test-7572",
+            "itihasa-test-11083",
+            "itihasa-test-11111",
+            "itihasa-test-2644",
+            "itihasa-test-7560",
+            "itihasa-test-6082",
+            "itihasa-test-11582",
+            "itihasa-test-8962",
+            "itihasa-test-7568",
+            "itihasa-test-8217"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-2580",
+            "itihasa-test-2373"
+          ]
+        },
+        {
+          "id": "sem-17",
+          "split": "test",
+          "query": "How can gambling harm a household rather than only the person placing the wager?",
+          "retrieved": [
+            "itihasa-test-11113",
+            "itihasa-test-11068",
+            "itihasa-test-10446",
+            "itihasa-test-10419",
+            "itihasa-test-8973",
+            "itihasa-test-11334",
+            "itihasa-test-11087",
+            "itihasa-test-3449",
+            "itihasa-test-7035",
+            "itihasa-test-9417"
+          ],
+          "metrics": {
+            "recall@5": 0.3333333333333333,
+            "recall@10": 0.3333333333333333,
+            "mrr@10": 0.3333333333333333,
+            "ndcg@10": 0.2781491965442198
+          },
+          "missed": [
+            "itihasa-test-4357",
+            "itihasa-test-4135"
+          ]
+        },
+        {
+          "id": "sem-18",
+          "split": "test",
+          "query": "Why does learning require humility rather than merely confidence in one's own knowledge?",
+          "retrieved": [
+            "itihasa-test-8498",
+            "itihasa-test-9068",
+            "itihasa-test-3115",
+            "itihasa-test-8903",
+            "itihasa-test-6830",
+            "itihasa-test-3171",
+            "itihasa-test-9552",
+            "itihasa-test-6730",
+            "itihasa-test-4985",
+            "itihasa-test-3979"
+          ],
+          "metrics": {
+            "recall@5": 0.25,
+            "recall@10": 0.5,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.5205067333228022
+          },
+          "missed": [
+            "itihasa-test-11045",
+            "itihasa-test-11024"
+          ]
+        }
+      ],
+      "excluded": []
+    },
+    "translation_weighted": {
+      "metrics": {
+        "recall@5": 0.3513888888888889,
+        "recall@10": 0.6777777777777777,
+        "mrr@10": 0.4884259259259259,
+        "ndcg@10": 0.4048945975658811
+      },
+      "queries": [
+        {
+          "id": "sem-07",
+          "split": "test",
+          "query": "Why might a promise still bind someone when keeping it becomes personally costly?",
+          "retrieved": [
+            "itihasa-test-7066",
+            "itihasa-test-11565",
+            "itihasa-test-1559",
+            "itihasa-test-6739",
+            "itihasa-test-11112",
+            "itihasa-test-10410",
+            "itihasa-test-11020",
+            "itihasa-test-3502",
+            "itihasa-test-11564",
+            "itihasa-test-7035"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.0,
+            "mrr@10": 0,
+            "ndcg@10": 0.0
+          },
+          "missed": [
+            "itihasa-test-2916"
+          ]
+        },
+        {
+          "id": "sem-08",
+          "split": "test",
+          "query": "What is the difference between outward religious observance and genuinely good conduct?",
+          "retrieved": [
+            "itihasa-test-11050",
+            "itihasa-test-11067",
+            "itihasa-test-11058",
+            "itihasa-test-2597",
+            "itihasa-test-9046",
+            "itihasa-test-728",
+            "itihasa-test-6220",
+            "itihasa-test-11044",
+            "itihasa-test-2370",
+            "itihasa-test-9045"
+          ],
+          "metrics": {
+            "recall@5": 0.8,
+            "recall@10": 0.8,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.7108844341837509
+          },
+          "missed": [
+            "itihasa-test-11059"
+          ]
+        },
+        {
+          "id": "sem-09",
+          "split": "test",
+          "query": "How can an appetite for possessions keep growing even after a person becomes rich?",
+          "retrieved": [
+            "itihasa-test-11113",
+            "itihasa-test-9417",
+            "itihasa-test-9415",
+            "itihasa-test-8659",
+            "itihasa-test-9412",
+            "itihasa-test-8664",
+            "itihasa-test-11126",
+            "itihasa-test-9426",
+            "itihasa-test-4623",
+            "itihasa-test-8658"
+          ],
+          "metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "mrr@10": 0.25,
+            "ndcg@10": 0.35583989829307827
+          },
+          "missed": [
+            "itihasa-test-7474"
+          ]
+        },
+        {
+          "id": "sem-10",
+          "split": "test",
+          "query": "When should a stronger person show mercy to an opponent who can no longer fight?",
+          "retrieved": [
+            "itihasa-test-9586",
+            "itihasa-test-1250",
+            "itihasa-test-3391",
+            "itihasa-test-11286",
+            "itihasa-test-3387",
+            "itihasa-test-4002",
+            "itihasa-test-3527",
+            "itihasa-test-4885",
+            "itihasa-test-3439",
+            "itihasa-test-1300"
+          ],
+          "metrics": {
+            "recall@5": 0.5,
+            "recall@10": 1.0,
+            "mrr@10": 0.3333333333333333,
+            "ndcg@10": 0.4960244669818938
+          },
+          "missed": []
+        },
+        {
+          "id": "sem-11",
+          "split": "test",
+          "query": "How can attachment to one's own family interfere with judging a dispute fairly?",
+          "retrieved": [
+            "itihasa-test-8962",
+            "itihasa-test-11091",
+            "itihasa-test-11080",
+            "itihasa-test-8848",
+            "itihasa-test-11083",
+            "itihasa-test-6346",
+            "itihasa-test-6359",
+            "itihasa-test-6361",
+            "itihasa-test-2373",
+            "itihasa-test-6358"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.5,
+            "mrr@10": 0.16666666666666666,
+            "ndcg@10": 0.09810357436897517
+          },
+          "missed": [
+            "itihasa-test-6074"
+          ]
+        },
+        {
+          "id": "sem-12",
+          "split": "test",
+          "query": "What obligations does a host have when an unfamiliar person arrives asking for shelter?",
+          "retrieved": [
+            "itihasa-test-6583",
+            "itihasa-test-8670",
+            "itihasa-test-9207",
+            "itihasa-test-9088",
+            "itihasa-test-10774",
+            "itihasa-test-6790",
+            "itihasa-test-2516",
+            "itihasa-test-6761",
+            "itihasa-test-586",
+            "itihasa-test-9184"
+          ],
+          "metrics": {
+            "recall@5": 0.75,
+            "recall@10": 1.0,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.7661092141461463
+          },
+          "missed": []
+        },
+        {
+          "id": "sem-13",
+          "split": "test",
+          "query": "Why should people keep trying when success also depends on circumstances outside their control?",
+          "retrieved": [
+            "itihasa-test-3502",
+            "itihasa-test-8691",
+            "itihasa-test-11020",
+            "itihasa-test-5750",
+            "itihasa-test-8981",
+            "itihasa-test-8616",
+            "itihasa-test-9128",
+            "itihasa-test-4134",
+            "itihasa-test-10365",
+            "itihasa-test-3493"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 1.0,
+            "mrr@10": 0.16666666666666666,
+            "ndcg@10": 0.45646838330896394
+          },
+          "missed": []
+        },
+        {
+          "id": "sem-14",
+          "split": "test",
+          "query": "How can harsh words damage a relationship even when no physical injury occurs?",
+          "retrieved": [
+            "itihasa-test-10324",
+            "itihasa-test-8694",
+            "itihasa-test-4779",
+            "itihasa-test-580",
+            "itihasa-test-8646",
+            "itihasa-test-10323",
+            "itihasa-test-3476",
+            "itihasa-test-7645",
+            "itihasa-test-4908",
+            "itihasa-test-8985"
+          ],
+          "metrics": {
+            "recall@5": 0.3333333333333333,
+            "recall@10": 0.3333333333333333,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.24207625393180188
+          },
+          "missed": [
+            "itihasa-test-11344",
+            "itihasa-test-243"
+          ]
+        },
+        {
+          "id": "sem-15",
+          "split": "test",
+          "query": "Why might restraint and patience be more useful than immediate revenge?",
+          "retrieved": [
+            "itihasa-test-1413",
+            "itihasa-test-3489",
+            "itihasa-test-4589",
+            "itihasa-test-3389",
+            "itihasa-test-4779",
+            "itihasa-test-10420",
+            "itihasa-test-8942",
+            "itihasa-test-3476",
+            "itihasa-test-10319",
+            "itihasa-test-3471"
+          ],
+          "metrics": {
+            "recall@5": 0.5,
+            "recall@10": 1.0,
+            "mrr@10": 0.3333333333333333,
+            "ndcg@10": 0.4911492931622974
+          },
+          "missed": []
+        },
+        {
+          "id": "sem-16",
+          "split": "test",
+          "query": "What responsibilities do children have toward parents who cared for them?",
+          "retrieved": [
+            "itihasa-test-7572",
+            "itihasa-test-11083",
+            "itihasa-test-8962",
+            "itihasa-test-2644",
+            "itihasa-test-8217",
+            "itihasa-test-3520",
+            "itihasa-test-11111",
+            "itihasa-test-7560",
+            "itihasa-test-2373",
+            "itihasa-test-7568"
+          ],
+          "metrics": {
+            "recall@5": 0.0,
+            "recall@10": 0.5,
+            "mrr@10": 0.1111111111111111,
+            "ndcg@10": 0.0829071384176138
+          },
+          "missed": [
+            "itihasa-test-2580"
+          ]
+        },
+        {
+          "id": "sem-17",
+          "split": "test",
+          "query": "How can gambling harm a household rather than only the person placing the wager?",
+          "retrieved": [
+            "itihasa-test-11113",
+            "itihasa-test-10446",
+            "itihasa-test-10419",
+            "itihasa-test-11334",
+            "itihasa-test-8973",
+            "itihasa-test-10123",
+            "itihasa-test-4135",
+            "itihasa-test-5487",
+            "itihasa-test-9417",
+            "itihasa-test-4357"
+          ],
+          "metrics": {
+            "recall@5": 0.3333333333333333,
+            "recall@10": 1.0,
+            "mrr@10": 0.5,
+            "ndcg@10": 0.5736024390078991
+          },
+          "missed": []
+        },
+        {
+          "id": "sem-18",
+          "split": "test",
+          "query": "Why does learning require humility rather than merely confidence in one's own knowledge?",
+          "retrieved": [
+            "itihasa-test-8498",
+            "itihasa-test-9068",
+            "itihasa-test-9552",
+            "itihasa-test-3115",
+            "itihasa-test-8903",
+            "itihasa-test-6730",
+            "itihasa-test-3153",
+            "itihasa-test-3288",
+            "itihasa-test-6830",
+            "itihasa-test-3979"
+          ],
+          "metrics": {
+            "recall@5": 0.5,
+            "recall@10": 0.5,
+            "mrr@10": 1.0,
+            "ndcg@10": 0.5855700749881525
+          },
+          "missed": [
+            "itihasa-test-11045",
+            "itihasa-test-11024"
+          ]
+        }
+      ],
+      "excluded": []
+    }
+  },
+  "unsupported": {
+    "excluded_from_relevance_metrics": [
+      "sem-19",
+      "sem-20"
+    ],
+    "note": "Retrievers always rank candidates; these are not calibrated abstention tests."
+  },
+  "limitations": [
+    "AI-authored questions and AI judgments, not independent human evaluation",
+    "Finite pooled judgments are incomplete; unjudged passages counted as nonrelevant for scoring",
+    "Pool combines compared systems and may favor them; no significance claim",
+    "Translation-assisted retrieval uses existing English metadata, not improved Sanskrit-only embeddings",
+    "Small thematic test set; generalization beyond these questions is unverified"
+  ]
+}

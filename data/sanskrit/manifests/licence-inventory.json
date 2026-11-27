@@ -1,0 +1,22 @@
+{
+  "sources": [
+    {
+      "source_id": "dcs",
+      "scope": "data/corpus.jsonl, derived Sanskrit excerpts, copied source annotations",
+      "licence_id": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Oliver Hellwig: Digital Corpus of Sanskrit (DCS), 2010–2024",
+      "evidence": "dcs-licence-evidence.md",
+      "redistribution": true,
+      "modifications": "Selected sentence records; JSONL packaging; generated Devanagari; separate lemma/search representation"
+    }
+  ],
+  "translations": [],
+  "code_licence": "MIT",
+  "downloaded_model": {
+    "id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "licence_id": "Apache-2.0",
+    "model_card": "https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "bundled": false
+  }
+}

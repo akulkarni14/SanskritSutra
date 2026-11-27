@@ -1,0 +1,102 @@
+{
+  "query": "tathā tvamapi rājendra labdhāsi vipulāṃ śriyanta| yathā cekṣvākurabhavat saputrajanabāndhavaḥ|| mucukundo'tha māndhātā maruttaśca mahīpatiḥ| kīrti puṇyāmavindanta yathā devāstapobalāt|| devarṣayaśca kātsnyena tathā tvamapi vetsyasi| dhārtarāṣṭrāstvadharmeṇa mohena ca vaśīkṛtāḥ| na cirād vai vinaikṣyanti daityā iva na saṃśayaḥ||",
+  "normalized_query": "तथा त्वमपि राजेन्द्र लब्धासि विपुलां श्रियन्त। यथा चेक्ष्वाकुरभवत् सपुत्रजनबान्धवः॥ मुचुकुन्दोऽथ मान्धाता मरुत्तश्च महीपतिः। कीर्ति पुण्यामविन्दन्त यथा देवास्तपोबलात्॥ देवर्षयश्च कात्स्न्येन तथा त्वमपि वेत्स्यसि। धार्तराष्ट्रास्त्वधर्मेण मोहेन च वशीकृताः। न चिराद् वै विनैक्ष्यन्ति दैत्या इव न संशयः॥",
+  "processing": {
+    "input_script": "iast",
+    "passage_mode": "chunked",
+    "query_windows": 1
+  },
+  "warning": "Experimental retrieval, not verified answers. Window scores may match only part of a passage. English text is attributed to M. N. Dutt; dataset line IDs are not verse references.",
+  "results": [
+    {
+      "id": "itihasa-test-9615",
+      "sanskrit": "तथा त्वमपि राजेन्द्र लब्धासि विपुलां श्रियन्त। यथा चेक्ष्वाकुरभवत् सपुत्रजनबान्धवः॥ मुचुकुन्दोऽथ मान्धाता मरुत्तश्च महीपतिः। कीर्ति पुण्यामविन्दन्त यथा देवास्तपोबलात्॥ देवर्षयश्च कात्स्न्येन तथा त्वमपि वेत्स्यसि। धार्तराष्ट्रास्त्वधर्मेण मोहेन च वशीकृताः। न चिराद् वै विनइक्ष्यन्ति दैत्या इव न संशयः॥",
+      "english": "So will you obtain by acquiring exceedingly great prosperity. As Ikshvaku with his sons, friends and followers, Muchukunda, Mandhata and king Maruta, as the celestials through their power of asceticism, as the celestials Rishis also have obtained fame, so will you also obtain great fame. The sons of Dhritarashtra, enslaved as they are by sin and ignorance, will certainly be destroyed like Daityas. as",
+      "source_split": "test",
+      "source_line": 9615,
+      "review_status": "upstream-alignment-not-independently-reviewed",
+      "score": 0.9925662875175476,
+      "matched_excerpt": {
+        "start": 0,
+        "end": 300,
+        "text": "तथा त्वमपि राजेन्द्र लब्धासि विपुलां श्रियन्त। यथा चेक्ष्वाकुरभवत् सपुत्रजनबान्धवः॥ मुचुकुन्दोऽथ मान्धाता मरुत्तश्च महीपतिः। कीर्ति पुण्यामविन्दन्त यथा देवास्तपोबलात्॥ देवर्षयश्च कात्स्न्येन तथा त्वमपि वेत्स्यसि। धार्तराष्ट्रास्त्वधर्मेण मोहेन च वशीकृताः। न चिराद् वै विनइक्ष्यन्ति दैत्या इव न संशयः॥",
+        "tokens": 113,
+        "passage_id": "itihasa-test-9615"
+      },
+      "source_url": "https://github.com/rahular/itihasa/blob/37df077a80c83dbba1598afbdb079674b9bf6daa/data/test.sn#L9615",
+      "licence": "Apache-2.0"
+    },
+    {
+      "id": "itihasa-test-859",
+      "sanskrit": "स्वबलं व्यथितं दृष्ट्वा तुमुलं लोमहर्षणम्। भ्रातृ॑श्च निहतान्दृष्ट्वा शक्रतुल्यपराक्रमान्॥ पितृव्यौ चापि संदृश्य समरे संनिपातितौ। युद्धोन्मत्तं च मत्तं च भ्रातरौ राक्षसोत्तमौ।२।। चुकोप च महातेजा ब्रह्मदत्तवरो युधि। अतिकायोऽद्रिसंकाशो देवदानवदर्पहा॥",
+      "english": "Seeing in sore straits his own mighty forces capable of making people's down stand on end, and seeing his brothers resembling Sakra in prowess, routed; and seeing also his uncles brought down in battle, as well as his brothersYuddhonmatta and Matta— foremost of Råkş asas, that crusher of the pride of deities and Dānavas-the exceedingly energetic Atikāya-resembling a hill, who had obtained from Brahmă a boon in battle, was fired with wrath.",
+      "source_split": "test",
+      "source_line": 859,
+      "review_status": "upstream-alignment-not-independently-reviewed",
+      "score": 0.919693112373352,
+      "matched_excerpt": {
+        "start": 0,
+        "end": 248,
+        "text": "स्वबलं व्यथितं दृष्ट्वा तुमुलं लोमहर्षणम्। भ्रातृ॑श्च निहतान्दृष्ट्वा शक्रतुल्यपराक्रमान्॥ पितृव्यौ चापि संदृश्य समरे संनिपातितौ। युद्धोन्मत्तं च मत्तं च भ्रातरौ राक्षसोत्तमौ।२।। चुकोप च महातेजा ब्रह्मदत्तवरो युधि। अतिकायोऽद्रिसंकाशो देवदानवदर्पहा॥",
+        "tokens": 103,
+        "passage_id": "itihasa-test-859"
+      },
+      "source_url": "https://github.com/rahular/itihasa/blob/37df077a80c83dbba1598afbdb079674b9bf6daa/data/test.sn#L859",
+      "licence": "Apache-2.0"
+    },
+    {
+      "id": "itihasa-test-7193",
+      "sanskrit": "विदितं भवतो वीर्यं माहात्म्यं वेद आगमे। कुरुष्वेह यथाशान्ति ब्रह्मा शरणमस्तु ते॥ तद् वै पारत्रिकं तात ब्राह्मणानामकुप्यताम्। अथवा तप्यसे पापे धर्ममेवानुपश्य वै॥",
+      "english": "You know the energy and the nobility of the Brahmana as laid down in the Veda and other scriptures. Act now in such a way that you may have tranquillity of heart and let Brahmanas be your refuge. If the Brahmanas do not be angry with you, you will, forsooth, enjoy happiness in heaven. If, again, you repent for sins, your sight will be clear and you will succeed in seeing righteousness.",
+      "source_split": "test",
+      "source_line": 7193,
+      "review_status": "upstream-alignment-not-independently-reviewed",
+      "score": 0.9030315279960632,
+      "matched_excerpt": {
+        "start": 0,
+        "end": 160,
+        "text": "विदितं भवतो वीर्यं माहात्म्यं वेद आगमे। कुरुष्वेह यथाशान्ति ब्रह्मा शरणमस्तु ते॥ तद् वै पारत्रिकं तात ब्राह्मणानामकुप्यताम्। अथवा तप्यसे पापे धर्ममेवानुपश्य वै॥",
+        "tokens": 57,
+        "passage_id": "itihasa-test-7193"
+      },
+      "source_url": "https://github.com/rahular/itihasa/blob/37df077a80c83dbba1598afbdb079674b9bf6daa/data/test.sn#L7193",
+      "licence": "Apache-2.0"
+    },
+    {
+      "id": "itihasa-test-309",
+      "sanskrit": "मङ्गलानि प्रयुञ्जाना मुदा परमया युताः। मूलं पुष्पं फलं सर्वमाश्रमं च महात्मनः॥ निवेदयित्वा धर्मज्ञास्ते तु प्राञ्जलयोऽब्रुवन्। धर्मपालो जनस्यास्य शरण्यश्च महायशाः॥ पूजनीयश्च मान्यश्च राजा दण्डधरो गुरुः। इन्द्रस्यैव चतुर्भागः प्रजा रक्षति राघवः॥ राजा तस्माद् वरान् भोगान् रम्यान् भुङ्क्ते नमस्कृतः।",
+      "english": "And, experiencing great delight, those highsouled ones, uttering benedictions, procured wild fruits, flowers and roots; and, having assigned an asylum (to Rāma), those persons cognizani of righteousness, said with joined hands, “Possessed of high fame, you, the protector of righteousness, are the refuge of these people. you should be honoured and worshipped, being their king, holding the rod, and their superior. O Rāghava, it is because he that governs his subjects, is a fourth part of Indra himself, that the king, being bowed down to by all, enjoys the choices things.",
+      "source_split": "test",
+      "source_line": 309,
+      "review_status": "upstream-alignment-not-independently-reviewed",
+      "score": 0.8861147165298462,
+      "matched_excerpt": {
+        "start": 0,
+        "end": 297,
+        "text": "मङ्गलानि प्रयुञ्जाना मुदा परमया युताः। मूलं पुष्पं फलं सर्वमाश्रमं च महात्मनः॥ निवेदयित्वा धर्मज्ञास्ते तु प्राञ्जलयोऽब्रुवन्। धर्मपालो जनस्यास्य शरण्यश्च महायशाः॥ पूजनीयश्च मान्यश्च राजा दण्डधरो गुरुः। इन्द्रस्यैव चतुर्भागः प्रजा रक्षति राघवः॥ राजा तस्माद् वरान् भोगान् रम्यान् भुङ्क्ते नमस्कृतः।",
+        "tokens": 115,
+        "passage_id": "itihasa-test-309"
+      },
+      "source_url": "https://github.com/rahular/itihasa/blob/37df077a80c83dbba1598afbdb079674b9bf6daa/data/test.sn#L309",
+      "licence": "Apache-2.0"
+    },
+    {
+      "id": "itihasa-test-2391",
+      "sanskrit": "तथाभिरामो भरतेन ताम्यता प्रसाद्यमानः शिरसा महीपतिः। न चैव चक्रे गमनाय सत्त्ववान् मतिं पितुस्तद् वचने प्रतिष्ठितः॥",
+      "english": "Although thus besought and propitiated by Bharata with bent head, that lord of the earth, Rāma, possessed of strength, established in the words of his father, did not decide for going.",
+      "source_split": "test",
+      "source_line": 2391,
+      "review_status": "upstream-alignment-not-independently-reviewed",
+      "score": 0.8835031390190125,
+      "matched_excerpt": {
+        "start": 0,
+        "end": 113,
+        "text": "तथाभिरामो भरतेन ताम्यता प्रसाद्यमानः शिरसा महीपतिः। न चैव चक्रे गमनाय सत्त्ववान् मतिं पितुस्तद् वचने प्रतिष्ठितः॥",
+        "tokens": 46,
+        "passage_id": "itihasa-test-2391"
+      },
+      "source_url": "https://github.com/rahular/itihasa/blob/37df077a80c83dbba1598afbdb079674b9bf6daa/data/test.sn#L2391",
+      "licence": "Apache-2.0"
+    }
+  ]
+}

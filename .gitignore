@@ -1,0 +1,16 @@
+.venv/
+.runtime/
+.cache/
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+node_modules/
+dist/
+*.tsbuildinfo
+playwright-report/
+test-results/
+storage/
+data/raw/
+*.log

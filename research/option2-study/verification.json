@@ -1,0 +1,6 @@
+{
+  "document_vectors_checked": 32,
+  "query_metrics_reproduced": 512,
+  "aggregate_reproduced": true,
+  "api_rankings_match": true
+}

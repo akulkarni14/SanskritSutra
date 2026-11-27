@@ -1,0 +1,15 @@
+[
+  {
+    "challenge_id": "source-ys-1-2",
+    "passage_id": "dcs-50186",
+    "prompt": "Which source reference belongs to this passage?",
+    "options": [
+      {"id": "ys-1-1", "label": "YS, 1.1.1"},
+      {"id": "ys-1-2", "label": "YS, 1.2.1"},
+      {"id": "ys-1-3", "label": "YS, 1.3.1"}
+    ],
+    "correct_option_id": "ys-1-2",
+    "explanation": "The DCS source record 50186 gives chapter YS, 1, sentence counter 2 and subcounter 1. The displayed reference preserves those source fields.",
+    "validation": "Answer checked against the pinned DCS source metadata; this is source identification, not an interpretation quiz."
+  }
+]

@@ -1,0 +1,833 @@
+{
+  "experiment_id": "033bb4ea520f4877b54422ab52f9ec36",
+  "timestamp": "2026-11-04T06:35:41.373557+00:00",
+  "software_version": "0.1.0",
+  "python": "3.10.11",
+  "dependencies": {
+    "numpy": "2.2.6",
+    "rank-bm25": "0.2.2",
+    "indic-transliteration": "2.3.82"
+  },
+  "corpus_version": "dcs-yoga-1.0",
+  "corpus_sha256": "af974d6156107f2915bc88e43d820a4e4fd03baab6b652013f4fbb28028d3227",
+  "corpus_manifest": {
+    "version": "dcs-yoga-1.0",
+    "record_count": 186,
+    "sha256": "af974d6156107f2915bc88e43d820a4e4fd03baab6b652013f4fbb28028d3227",
+    "upstream_revision": "8aeed5a1343d0e48b64eb32af8c00e8c6eb29359",
+    "files": [
+      {
+        "url": "https://raw.githubusercontent.com/OliverHellwig/sanskrit/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Yogas%C5%ABtra/Yogas%C5%ABtra-0000-YS%2C%201-263.conllu",
+        "sha256": "9beac9522d98597850bb201bd5ec39adb394c05d4e77d137bd2ffeae754466ff",
+        "record_count": 47
+      },
+      {
+        "url": "https://raw.githubusercontent.com/OliverHellwig/sanskrit/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Yogas%C5%ABtra/Yogas%C5%ABtra-0001-YS%2C%202-264.conllu",
+        "sha256": "13dd30c14b9c370c0314dd7fcc572924126847632bd2e5d012c281e22a4f1334",
+        "record_count": 55
+      },
+      {
+        "url": "https://raw.githubusercontent.com/OliverHellwig/sanskrit/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Yogas%C5%ABtra/Yogas%C5%ABtra-0002-YS%2C%203-265.conllu",
+        "sha256": "6214882a46736f719fb76c71395effa2ea017aa71159fb46ad950fec9344861e",
+        "record_count": 55
+      },
+      {
+        "url": "https://raw.githubusercontent.com/OliverHellwig/sanskrit/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Yogas%C5%ABtra/Yogas%C5%ABtra-0003-YS%2C%204-266.conllu",
+        "sha256": "11d0c49f27e89828a694073472d49cdbe64f5fa0b7bcfa16ebbc25d79cb79bfe",
+        "record_count": 29
+      }
+    ],
+    "completeness": "Only four selected DCS Yogasutra chapter files; no claim of critical edition completeness"
+  },
+  "dataset_version": "candidate-v1",
+  "dataset_sha256": "3488111141bdf0ef79ecfd80e6f4ea3755842abbca69674432133144c80cc4a5",
+  "split": "fixed diagnostic candidates; not held-out human benchmark",
+  "config": {
+    "method": "bm25",
+    "rrf_k": 60,
+    "bm25_k1": 1.5,
+    "bm25_b": 0.75
+  },
+  "model": null,
+  "model_revision": null,
+  "metrics": {
+    "recall@5": 0.78125,
+    "recall@10": 0.78125,
+    "mrr@10": 0.765625,
+    "ndcg@10": 0.769716554799108
+  },
+  "evaluated_questions": 32,
+  "human_reviewed_questions": 0,
+  "status": "diagnostic",
+  "warning": "Candidate annotations are not human-reviewed. These are diagnostic measurements, not a validated research benchmark.",
+  "excluded": [
+    {
+      "question_id": "candidate-033",
+      "reason": "No positive relevance judgments; unsupported-query diagnostic only"
+    },
+    {
+      "question_id": "candidate-034",
+      "reason": "No positive relevance judgments; unsupported-query diagnostic only"
+    }
+  ],
+  "failures": [],
+  "queries": [
+    {
+      "question_id": "candidate-001",
+      "query": "atha yogānuśāsanam",
+      "category": "direct-lookup",
+      "language": "sa-Latn",
+      "relevant": {
+        "dcs-50185": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [
+        "dcs-50185"
+      ],
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "missed": []
+    },
+    {
+      "question_id": "candidate-002",
+      "query": "अथ योगानुशासनम्",
+      "category": "devanagari",
+      "language": "sa-Deva",
+      "relevant": {
+        "dcs-50185": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [
+        "dcs-50185"
+      ],
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "missed": []
+    },
+    {
+      "question_id": "candidate-003",
+      "query": "yogaś cittavṛttinirodhaḥ",
+      "category": "direct-lookup",
+      "language": "sa-Latn",
+      "relevant": {
+        "dcs-50186": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [
+        "dcs-50186"
+      ],
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "missed": []
+    },
+    {
+      "question_id": "candidate-004",
+      "query": "योगश् चित्तवृत्तिनिरोधः",
+      "category": "devanagari",
+      "language": "sa-Deva",
+      "relevant": {
+        "dcs-50186": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [
+        "dcs-50186"
+      ],
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "missed": []
+    },
+    {
+      "question_id": "candidate-005",
+      "query": "tadā draṣṭuḥ svarūpe 'vasthānam",
+      "category": "direct-lookup",
+      "language": "sa-Latn",
+      "relevant": {
+        "dcs-50187": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [
+        "dcs-50187",
+        "dcs-50370",
+        "dcs-50375"
+      ],
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "missed": []
+    },
+    {
+      "question_id": "candidate-006",
+      "query": "तदा द्रष्टुः स्वरूपे ऽवस्थानम्",
+      "category": "devanagari",
+      "language": "sa-Deva",
+      "relevant": {
+        "dcs-50187": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [
+        "dcs-50187",
+        "dcs-50370",
+        "dcs-50375"
+      ],
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "missed": []
+    },
+    {
+      "question_id": "candidate-007",
+      "query": "vṛttisārūpyam itaratra",
+      "category": "direct-lookup",
+      "language": "sa-Latn",
+      "relevant": {
+        "dcs-50188": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [
+        "dcs-50188"
+      ],
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "missed": []
+    },
+    {
+      "question_id": "candidate-008",
+      "query": "वृत्तिसारूप्यम् इतरत्र",
+      "category": "devanagari",
+      "language": "sa-Deva",
+      "relevant": {
+        "dcs-50188": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [
+        "dcs-50188"
+      ],
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "missed": []
+    },
+    {
+      "question_id": "candidate-009",
+      "query": "vṛttayaḥ pañcatayyaḥ kliṣṭāḥ akliṣṭāḥ",
+      "category": "direct-lookup",
+      "language": "sa-Latn",
+      "relevant": {
+        "dcs-50189": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [
+        "dcs-50189"
+      ],
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "missed": []
+    },
+    {
+      "question_id": "candidate-010",
+      "query": "वृत्तयः पञ्चतय्यः क्लिष्टाः अक्लिष्टाः",
+      "category": "devanagari",
+      "language": "sa-Deva",
+      "relevant": {
+        "dcs-50189": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [
+        "dcs-50189"
+      ],
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "missed": []
+    },
+    {
+      "question_id": "candidate-011",
+      "query": "pramāṇaviparyayavikalpanidrāsmṛtayaḥ",
+      "category": "direct-lookup",
+      "language": "sa-Latn",
+      "relevant": {
+        "dcs-50190": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [
+        "dcs-50190"
+      ],
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "missed": []
+    },
+    {
+      "question_id": "candidate-012",
+      "query": "प्रमाणविपर्ययविकल्पनिद्रास्मृतयः",
+      "category": "devanagari",
+      "language": "sa-Deva",
+      "relevant": {
+        "dcs-50190": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [
+        "dcs-50190"
+      ],
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "missed": []
+    },
+    {
+      "question_id": "candidate-013",
+      "query": "pratyakṣānumānāgamāḥ pramāṇāni",
+      "category": "direct-lookup",
+      "language": "sa-Latn",
+      "relevant": {
+        "dcs-50191": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [
+        "dcs-50191"
+      ],
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "missed": []
+    },
+    {
+      "question_id": "candidate-014",
+      "query": "प्रत्यक्षानुमानागमाः प्रमाणानि",
+      "category": "devanagari",
+      "language": "sa-Deva",
+      "relevant": {
+        "dcs-50191": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [
+        "dcs-50191"
+      ],
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "missed": []
+    },
+    {
+      "question_id": "candidate-015",
+      "query": "viparyayo mithyājñānam atadrūpapratiṣṭham",
+      "category": "direct-lookup",
+      "language": "sa-Latn",
+      "relevant": {
+        "dcs-50192": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [
+        "dcs-50192"
+      ],
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "missed": []
+    },
+    {
+      "question_id": "candidate-016",
+      "query": "विपर्ययो मिथ्याज्ञानम् अतद्रूपप्रतिष्ठम्",
+      "category": "devanagari",
+      "language": "sa-Deva",
+      "relevant": {
+        "dcs-50192": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [
+        "dcs-50192"
+      ],
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "missed": []
+    },
+    {
+      "question_id": "candidate-017",
+      "query": "śabdajñānānupātī vastuśūnyo vikalpaḥ",
+      "category": "direct-lookup",
+      "language": "sa-Latn",
+      "relevant": {
+        "dcs-50193": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [
+        "dcs-50193"
+      ],
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "missed": []
+    },
+    {
+      "question_id": "candidate-018",
+      "query": "शब्दज्ञानानुपाती वस्तुशून्यो विकल्पः",
+      "category": "devanagari",
+      "language": "sa-Deva",
+      "relevant": {
+        "dcs-50193": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [
+        "dcs-50193"
+      ],
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "missed": []
+    },
+    {
+      "question_id": "candidate-019",
+      "query": "abhāvapratyayālambanā vṛttir nidrā",
+      "category": "direct-lookup",
+      "language": "sa-Latn",
+      "relevant": {
+        "dcs-50194": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [
+        "dcs-50194",
+        "dcs-50333",
+        "dcs-50190",
+        "dcs-50222"
+      ],
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "missed": []
+    },
+    {
+      "question_id": "candidate-020",
+      "query": "अभावप्रत्ययालम्बना वृत्तिर् निद्रा",
+      "category": "devanagari",
+      "language": "sa-Deva",
+      "relevant": {
+        "dcs-50194": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [
+        "dcs-50194",
+        "dcs-50333",
+        "dcs-50190",
+        "dcs-50222"
+      ],
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "missed": []
+    },
+    {
+      "question_id": "candidate-021",
+      "query": "yoga citta vṛtti nirodha",
+      "category": "differing-surface-forms",
+      "language": "sa-Latn",
+      "relevant": {
+        "dcs-50186": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [
+        "dcs-50186",
+        "dcs-50299",
+        "dcs-50235",
+        "dcs-50185",
+        "dcs-50362",
+        "dcs-50236",
+        "dcs-50196",
+        "dcs-50188",
+        "dcs-50246",
+        "dcs-50194"
+      ],
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "missed": []
+    },
+    {
+      "question_id": "candidate-022",
+      "query": "vṛtti sārūpya itaratra",
+      "category": "differing-surface-forms",
+      "language": "sa-Latn",
+      "relevant": {
+        "dcs-50188": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [
+        "dcs-50188",
+        "dcs-50186",
+        "dcs-50246",
+        "dcs-50194",
+        "dcs-50189",
+        "dcs-50333",
+        "dcs-50362",
+        "dcs-50250",
+        "dcs-50285"
+      ],
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "missed": []
+    },
+    {
+      "question_id": "candidate-023",
+      "query": "pramāṇa viparyaya vikalpa nidrā smṛti",
+      "category": "differing-surface-forms",
+      "language": "sa-Latn",
+      "relevant": {
+        "dcs-50190": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [
+        "dcs-50190",
+        "dcs-50194",
+        "dcs-50191",
+        "dcs-50192",
+        "dcs-50193",
+        "dcs-50222",
+        "dcs-50195",
+        "dcs-50204",
+        "dcs-50354"
+      ],
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "missed": []
+    },
+    {
+      "question_id": "candidate-024",
+      "query": "pratyakṣa anumāna āgama pramāṇa",
+      "category": "differing-surface-forms",
+      "language": "sa-Latn",
+      "relevant": {
+        "dcs-50191": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [
+        "dcs-50191",
+        "dcs-50190",
+        "dcs-50233"
+      ],
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 1.0,
+        "ndcg@10": 1.0
+      },
+      "missed": []
+    },
+    {
+      "question_id": "candidate-025",
+      "query": "What is the definition of yoga?",
+      "category": "english-paraphrase",
+      "language": "en",
+      "relevant": {
+        "dcs-50186": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [
+        "dcs-50185",
+        "dcs-50186",
+        "dcs-50236"
+      ],
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr@10": 0.5,
+        "ndcg@10": 0.6309297535714575
+      },
+      "missed": []
+    },
+    {
+      "question_id": "candidate-026",
+      "query": "Restraint of the activities of the mind",
+      "category": "english-paraphrase",
+      "language": "en",
+      "relevant": {
+        "dcs-50186": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [],
+      "metrics": {
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr@10": 0,
+        "ndcg@10": 0.0
+      },
+      "missed": [
+        "dcs-50186"
+      ]
+    },
+    {
+      "question_id": "candidate-027",
+      "query": "The seer abiding in its own nature",
+      "category": "english-paraphrase",
+      "language": "en",
+      "relevant": {
+        "dcs-50187": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [],
+      "metrics": {
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr@10": 0,
+        "ndcg@10": 0.0
+      },
+      "missed": [
+        "dcs-50187"
+      ]
+    },
+    {
+      "question_id": "candidate-028",
+      "query": "What are the five kinds of mental activity?",
+      "category": "multiple-passages",
+      "language": "en",
+      "relevant": {
+        "dcs-50189": 1,
+        "dcs-50190": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [],
+      "metrics": {
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr@10": 0,
+        "ndcg@10": 0.0
+      },
+      "missed": [
+        "dcs-50189",
+        "dcs-50190"
+      ]
+    },
+    {
+      "question_id": "candidate-029",
+      "query": "Perception inference and testimony",
+      "category": "english-paraphrase",
+      "language": "en",
+      "relevant": {
+        "dcs-50191": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [],
+      "metrics": {
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr@10": 0,
+        "ndcg@10": 0.0
+      },
+      "missed": [
+        "dcs-50191"
+      ]
+    },
+    {
+      "question_id": "candidate-030",
+      "query": "Mistaken knowledge not based on an object's actual form",
+      "category": "english-paraphrase",
+      "language": "en",
+      "relevant": {
+        "dcs-50192": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [
+        "dcs-50364",
+        "dcs-50266"
+      ],
+      "metrics": {
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr@10": 0,
+        "ndcg@10": 0.0
+      },
+      "missed": [
+        "dcs-50192"
+      ]
+    },
+    {
+      "question_id": "candidate-031",
+      "query": "Verbal knowledge without a corresponding object",
+      "category": "english-paraphrase",
+      "language": "en",
+      "relevant": {
+        "dcs-50193": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [
+        "dcs-50304",
+        "dcs-50192",
+        "dcs-50275",
+        "dcs-50361",
+        "dcs-50333",
+        "dcs-50311"
+      ],
+      "metrics": {
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr@10": 0,
+        "ndcg@10": 0.0
+      },
+      "missed": [
+        "dcs-50193"
+      ]
+    },
+    {
+      "question_id": "candidate-032",
+      "query": "Compare error and conceptual construction",
+      "category": "multiple-passages",
+      "language": "en",
+      "relevant": {
+        "dcs-50192": 1,
+        "dcs-50193": 1
+      },
+      "dataset_version": "candidate-v1",
+      "review_status": "unreviewed",
+      "annotation_notes": "Agent-created diagnostic candidate; source lookup mechanically checked, relevance awaits human review.",
+      "retrieved": [],
+      "metrics": {
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "mrr@10": 0,
+        "ndcg@10": 0.0
+      },
+      "missed": [
+        "dcs-50192",
+        "dcs-50193"
+      ]
+    }
+  ]
+}

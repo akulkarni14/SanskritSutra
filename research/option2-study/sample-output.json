@@ -1,0 +1,67 @@
+{
+  "query": "And there were pitchers and water-pots and cleaned vessels for churning curd, filled with the same. And there were tanks of savoury and yellow butter-milk, well-tempered. And there were tanks filled with Rasāla;* and others filled with milk, and with sugar. *A preparation of butter-milk.",
+  "normalized_query": "And there were pitchers and water-pots and cleaned vessels for churning curd, filled with the same. And there were tanks of savoury and yellow butter-milk, well-tempered. And there were tanks filled with Rasāla;* and others filled with milk, and with sugar. *A preparation of butter-milk.",
+  "processing": {
+    "input_script": "auto",
+    "passage_mode": "original",
+    "query_windows": 1
+  },
+  "warning": "Experimental retrieval, not verified answers. Window scores may match only part of a passage. English text is attributed to M. N. Dutt; dataset line IDs are not verse references.",
+  "results": [
+    {
+      "id": "itihasa-test-11715",
+      "sanskrit": "तैर्हतैर्हन्यमानैश्च पतद्भिः पतितैरपि। भ्रमद्भिर्निष्टनद्भिश्च क्रूरमायोधनं बभौ॥",
+      "english": "The field of battle assumed an awful aspect in consequence of those warriors slain or in course of being slaughtered fallen and falling, wheeling round or staying motionless.",
+      "source_split": "test",
+      "source_line": 11715,
+      "review_status": "upstream-alignment-not-independently-reviewed",
+      "score": 0.5935125350952148,
+      "source_url": "https://github.com/rahular/itihasa/blob/37df077a80c83dbba1598afbdb079674b9bf6daa/data/test.sn#L11715",
+      "licence": "Apache-2.0"
+    },
+    {
+      "id": "itihasa-test-1477",
+      "sanskrit": "तं तस्य बाहुं सहतालवृक्षं समुद्यतं पन्नगभोगकल्पम्। ऐन्द्रास्त्रयुक्तेन जघान रामो बाणेन जाम्बूनदचित्रितेन ॥",
+      "english": "Thereupon with a shaft plated in gold, set upon a weapon of Indra, Rāma cut off his uplifted arm with a palm tree, looking like the body of a pannaga.",
+      "source_split": "test",
+      "source_line": 1477,
+      "review_status": "upstream-alignment-not-independently-reviewed",
+      "score": 0.5275909900665283,
+      "source_url": "https://github.com/rahular/itihasa/blob/37df077a80c83dbba1598afbdb079674b9bf6daa/data/test.sn#L1477",
+      "licence": "Apache-2.0"
+    },
+    {
+      "id": "itihasa-test-6717",
+      "sanskrit": "गजो गजं समासाद्य द्रवमाणं महाहवे। ययौ प्रमृद्य तरसा पादातान् वाजिनस्तथा॥",
+      "english": "An elephant meeting a flying compeer in that great battle, rushed with velocity crushing foot soldiers and steeds.",
+      "source_split": "test",
+      "source_line": 6717,
+      "review_status": "upstream-alignment-not-independently-reviewed",
+      "score": 0.5240484476089478,
+      "source_url": "https://github.com/rahular/itihasa/blob/37df077a80c83dbba1598afbdb079674b9bf6daa/data/test.sn#L6717",
+      "licence": "Apache-2.0"
+    },
+    {
+      "id": "itihasa-test-1699",
+      "sanskrit": "सोऽभ्यतिक्रामदव्यग्रस्तामचिन्त्यपराक्रमः। रामः पम्पां सुरुचिरां रम्या पारिप्लवद्रुमाम्॥",
+      "english": "Thereupon Răma, of unimaginable prowess, passed slowly by the pleasant and charming Pampā with banks girt with trees shaken by the wind.",
+      "source_split": "test",
+      "source_line": 1699,
+      "review_status": "upstream-alignment-not-independently-reviewed",
+      "score": 0.5192247629165649,
+      "source_url": "https://github.com/rahular/itihasa/blob/37df077a80c83dbba1598afbdb079674b9bf6daa/data/test.sn#L1699",
+      "licence": "Apache-2.0"
+    },
+    {
+      "id": "itihasa-test-293",
+      "sanskrit": "मन्दरेण च ते देवि शपे मूलफलेन च। मलयेन च विन्ध्येन मेरुणा दर्दुरेण च ॥ यथा सुनयनं वल्गु बिम्बोष्ठं चारुकुण्डलम्। मुखं द्रक्ष्यसि रामस्य पूर्णचन्द्रमिवोदितम्॥",
+      "english": "I can swear, O worshipful dame, by the mounts Mandara, Malaya, Vindhya, Sumeru, Dardura and all the fruits and roots, that you shall behold like to the rising of the full moon, the countenance of Rāma having beautiful eyes, graceful, Bimba-like lips and beautified with beautiful kundalas.",
+      "source_split": "test",
+      "source_line": 293,
+      "review_status": "upstream-alignment-not-independently-reviewed",
+      "score": 0.5138062238693237,
+      "source_url": "https://github.com/rahular/itihasa/blob/37df077a80c83dbba1598afbdb079674b9bf6daa/data/test.sn#L293",
+      "licence": "Apache-2.0"
+    }
+  ]
+}

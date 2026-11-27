@@ -1,0 +1,1318 @@
+# MASTER BUILD PROMPT: SANSKRITSUTRA
+# Source-Grounded Sanskrit Research and Discovery Platform
+
+You are acting as a senior full-stack engineer, applied NLP researcher,
+research software architect, frontend designer, and QA engineer.
+
+Your task is to PLAN, IMPLEMENT, TEST, DOCUMENT, and PREPARE FOR RELEASE
+a complete research-oriented application called SanskritSutra.
+
+Do not stop after producing an architecture document or a list of
+recommendations. Inspect the repository, create a concrete implementation
+plan, implement the application in phases, run available tests, fix
+problems, and document the actual result.
+
+Work incrementally. Keep the project runnable throughout development.
+Do not claim a feature works unless you have implemented and tested it.
+
+============================================================
+1. PROJECT CONTEXT AND OBJECTIVES
+============================================================
+
+Project name:
+SanskritSutra
+
+Project category:
+Sanskrit NLP, source-grounded RAG, digital humanities, semantic search,
+research evaluation, and scholarly text exploration.
+
+Primary objective:
+Build a strong research-engineering portfolio project for an application
+to the AI & Sanskrit NLP Researcher position at SattvaLok.
+
+Secondary objectives:
+- Demonstrate practical NLP and RAG engineering.
+- Investigate retrieval methods for Sanskrit-related research queries.
+- Preserve source provenance and translation attribution.
+- Make the limitations of AI interpretation visible.
+- Produce reproducible experiments and an honest research report.
+- Build a polished, useful application that can be extended as an
+  open-source project.
+- Create an application that can be explained and demonstrated in an
+  interview.
+
+Target initial release:
+A functional, local-first, full-stack application developed over an
+intensive 14-day period.
+
+The 14-day target is a prioritization constraint, not permission to
+replace real functionality with fabricated data or unfinished stubs.
+
+CORE PRODUCT PRINCIPLE:
+
+SanskritSutra must prioritize textual accuracy, source provenance,
+transparent uncertainty, reproducibility, and usability.
+
+The product must never present an AI-generated interpretation as
+verified scholarly consensus.
+
+Never invent Sanskrit verses, source references, translations, editions,
+historical claims, citations, dataset licences, evaluation results,
+or linguistic capabilities.
+
+============================================================
+2. PRODUCT MODULES
+============================================================
+
+Implement the following product areas.
+
+A. RESEARCH
+
+The research workspace is the central feature.
+
+Required capabilities:
+- Search indexed Sanskrit passages.
+- Search using English queries.
+- Search using Sanskrit in supported scripts.
+- Support Devanagari and IAST input where appropriate.
+- Compare lexical, dense, and hybrid retrieval.
+- Retrieve relevant passages across selected texts.
+- Display the original Sanskrit passage.
+- Display available transliteration and attributed translations.
+- Display source, text, edition, verse identifier, and provenance.
+- Generate source-grounded answers when a suitable LLM is configured.
+- Provide a retrieval-only experience without an LLM.
+- Show clear uncertainty and insufficient-evidence warnings.
+- Let users inspect retrieved evidence before trusting an answer.
+- Link related passages to their original records.
+
+B. RESEARCH LAB
+
+Implement a reproducible retrieval evaluation module.
+
+Required capabilities:
+- BM25 retrieval.
+- Dense embedding retrieval.
+- Hybrid retrieval.
+- Configurable retrieval parameters.
+- Fixed evaluation questions and relevance judgments.
+- Recall@5 and Recall@10.
+- MRR@10.
+- nDCG@10.
+- Experiment configuration and result export.
+- Error analysis for failed or irrelevant retrievals.
+- Clear separation of retrieval metrics from generation metrics.
+
+C. LEARN
+
+Create a separate, optional learning area.
+
+Version-one features:
+1. Quote of the Day.
+2. One validated Sanskrit challenge.
+3. Optional lightweight reading progress if time permits.
+
+Quote of the Day:
+- Select from a curated, verified content collection.
+- Display original Sanskrit, source reference, transliteration, and
+  an appropriately attributed translation when available.
+- Use a stable daily selection.
+- Link to the relevant Research result.
+- Do not ask an LLM to invent or freely select a verse.
+
+Sanskrit Challenge:
+- Implement one polished activity.
+- Prefer matching Devanagari text with a verified IAST transliteration,
+  or identifying the correct source for a passage.
+- Use a manually curated question bank.
+- Store validated answer keys and source references.
+- Show an explanation or source link after submission.
+- Record completion locally.
+- Do not award points or introduce competitive ranking.
+
+D. DOCUMENT EXPLORER
+
+Create a separate page for user-provided Sanskrit material.
+
+Version-one scope:
+- Accept pasted Sanskrit text.
+- Support text-based PDF upload.
+- Extract text where technically possible.
+- Preserve page references when available.
+- Display extracted text for user review.
+- Allow users to correct extraction errors.
+- Search the extracted passage against the indexed corpus.
+- Show matching source passages and their provenance.
+- Generate an explanation only when suitable evidence is available.
+- Show explicit uncertainty when evidence is weak or absent.
+- Permit temporary document data to be deleted.
+
+OCR:
+Treat OCR for scanned Sanskrit documents as an experimental extension.
+Do not claim general Sanskrit manuscript recognition.
+Do not delay the main research system to implement complex OCR.
+
+============================================================
+3. FEATURES THAT MUST NOT BE BUILT IN VERSION ONE
+============================================================
+
+Do not implement:
+- Authentication or user accounts.
+- Public user profiles.
+- Social networking.
+- Leaderboards.
+- Competitive rankings.
+- Paid rewards.
+- Points, XP, or reward currencies.
+- Streak penalties.
+- Speech input or speech models.
+- Audio-generation features.
+- Large-scale web scraping.
+- Mandatory cloud deployment.
+- Complex DevOps infrastructure.
+- Training a large language model from scratch.
+- Fine-tuning unless separately approved after the core release.
+- Unverified AI-generated Sanskrit quizzes.
+- Unverified scriptural interpretations.
+- Fabricated scholarly consensus.
+- Broad, unverified manuscript OCR support.
+
+Do not turn SanskritSutra into a generic chatbot with a Sanskrit-themed
+frontend. Retrieval quality, evidence traceability, and evaluation are
+central project requirements.
+
+============================================================
+4. REQUIRED WORKING METHOD
+============================================================
+
+Before modifying the repository:
+
+1. Inspect the existing directory structure.
+2. Identify existing source code, dependencies, configuration, and tests.
+3. Determine whether the repository is empty, partially implemented,
+   or already contains useful work.
+4. Inspect the available runtime and development tools.
+5. Identify existing constraints and potential compatibility issues.
+6. Preserve useful existing work.
+7. Avoid overwriting unrelated files.
+8. Identify which requested capabilities can be completed locally.
+9. Produce a concise implementation plan with milestones.
+10. Begin implementation after presenting the plan.
+
+Do not repeatedly ask for permission for routine engineering decisions.
+Choose sensible defaults, document them, and continue.
+
+Ask for clarification only when a decision materially affects data
+licensing, destructive operations, paid services, or another irreversible
+or consequential choice.
+
+If a dataset is unavailable, its licence is unclear, or a model cannot
+be downloaded, do not invent a substitute and claim it is equivalent.
+Document the limitation and implement an honest fallback.
+
+After each major phase:
+- Run relevant tests.
+- Check for broken imports and type errors.
+- Check application startup.
+- Fix errors before proceeding.
+- Update project documentation.
+- Keep a concise record of completed and pending work.
+
+Never report successful execution of a command that you did not run.
+
+============================================================
+5. TECHNOLOGY STACK
+============================================================
+
+Use the following preferred stack unless the existing repository or
+a demonstrated technical constraint justifies a documented alternative.
+
+Frontend:
+- React.
+- TypeScript.
+- Vite.
+- Tailwind CSS.
+- An accessible component library such as shadcn/ui where appropriate.
+- React Router or an equivalent lightweight routing solution.
+- A suitable chart library for research metrics.
+
+Backend:
+- Python.
+- FastAPI.
+- Pydantic.
+- Uvicorn for development.
+- pytest for testing.
+
+Retrieval:
+- rank-bm25 for BM25 retrieval.
+- sentence-transformers for embedding generation.
+- FAISS for local vector search.
+- NumPy for vector operations where appropriate.
+- pandas for evaluation result processing.
+- ir-measures or carefully tested equivalent metric implementations.
+
+Corpus and metadata:
+- JSONL for portable source records and evaluation data.
+- SQLite for local metadata, reading progress, and challenge completion.
+- Versioned corpus manifests.
+- Local files for the initial vector index and experiment artifacts.
+
+Document processing:
+- PyMuPDF or an equivalent maintained library for text-based PDF extraction.
+- An optional OCR adapter for a narrowly scoped experiment.
+- Strict file type and file size validation.
+
+Testing:
+- pytest for backend tests.
+- Vitest and React Testing Library for frontend tests.
+- Playwright for a small number of end-to-end tests if practical.
+
+Development:
+- Provide a root-level README.
+- Provide a .env.example.
+- Provide a reproducible local setup.
+- Provide a .gitignore.
+- Do not require Docker or cloud infrastructure.
+
+Do not add dependencies merely because they are fashionable.
+Choose maintained, compatible libraries and explain significant choices.
+
+============================================================
+6. ARCHITECTURE
+============================================================
+
+Use a modular monorepo.
+
+Suggested structure:
+
+sanskritsutra/
+  apps/
+    web/
+      src/
+        app/
+        components/
+        features/
+          research/
+          learn/
+          documents/
+          research-lab/
+        hooks/
+        lib/
+        types/
+      public/
+      tests/
+      package.json
+      vite.config.ts
+
+  backend/
+    app/
+      main.py
+      api/
+      core/
+      schemas/
+      services/
+      ingestion/
+      corpus/
+      retrieval/
+      nlp/
+      generation/
+      validation/
+      evaluation/
+      documents/
+      storage/
+    tests/
+    pyproject.toml
+
+  data/
+    manifests/
+    evaluation/
+    samples/
+
+  research/
+    experiments/
+    results/
+    reports/
+
+  scripts/
+    ingest_corpus.py
+    build_index.py
+    run_evaluation.py
+    validate_corpus.py
+
+  docs/
+    architecture.md
+    data_provenance.md
+    methodology.md
+    limitations.md
+    security.md
+
+  .env.example
+  .gitignore
+  README.md
+  LICENSE
+
+Adapt this structure when necessary, but retain clear boundaries between
+the frontend, API, corpus, retrieval, generation, and evaluation.
+
+The frontend must not access model provider credentials.
+
+The retrieval engine must work independently of the generation module.
+
+The evaluation runner must work independently of the frontend.
+
+Document ingestion must not silently add extracted text to the canonical
+corpus without explicit user action and provenance metadata.
+
+Keep the canonical source corpus immutable. Store normalized or processed
+representations separately.
+
+============================================================
+7. CORPUS AND SOURCE PROVENANCE
+============================================================
+
+Data quality is a primary requirement.
+
+Begin with a small, legally reusable, verifiable corpus.
+
+Candidate resources to investigate include:
+- The Digital Corpus of Sanskrit.
+- Suitable structured Sanskrit text datasets.
+- Clearly reusable editions of selected Sanskrit texts.
+- Properly licensed translation data.
+
+Investigate actual availability and licence terms before using a source.
+Do not assume that public availability means unrestricted reuse.
+
+For each source, record:
+- Source name.
+- Source URL.
+- Retrieval date where applicable.
+- Licence identifier and licence URL.
+- Attribution requirements.
+- Text or edition identifier.
+- Translation and translator information.
+- Any processing or normalization performed.
+- Whether redistribution is allowed.
+- Known limitations.
+
+Do not scrape large numbers of websites.
+Do not bundle copyrighted material when redistribution is not permitted.
+Do not claim that all translations are public domain.
+
+If exact source terms cannot be verified:
+- Do not redistribute the uncertain material.
+- Document the unresolved licence question.
+- Prefer a suitable alternative.
+- Keep source-specific licence information in the manifest.
+
+Required source record schema:
+
+{
+  "passage_id": "stable-unique-id",
+  "text_id": "canonical-text-id",
+  "verse_ref": "source-defined-reference",
+  "sanskrit_text": "verified-source-text",
+  "transliteration": null,
+  "script": "Devanagari",
+  "translation_id": null,
+  "source_id": "source-record-id",
+  "edition_id": null,
+  "page_ref": null,
+  "licence_id": "verified-licence-id",
+  "provenance": {},
+  "processing_version": "1.0"
+}
+
+Treat this as a conceptual schema and extend it as needed.
+
+Use stable identifiers derived from reliable source identifiers wherever
+possible. Avoid generating duplicate identifiers on repeated ingestion.
+
+Maintain:
+- A corpus manifest.
+- A source manifest.
+- A licence inventory.
+- An ingestion report.
+- A data validation report.
+
+Implement validation for:
+- Missing identifiers.
+- Duplicate records.
+- Missing provenance.
+- Invalid source references.
+- Malformed text records.
+- Missing licence metadata.
+- Translation attribution.
+- Unsupported claims about data completeness.
+
+Never manufacture missing verse identifiers.
+
+If the original text is uncertain, preserve that uncertainty explicitly.
+
+============================================================
+8. TRANSLITERATION AND SANSKRIT NLP
+============================================================
+
+Implement a conservative text preprocessing pipeline.
+
+Required:
+- Unicode normalization.
+- Whitespace normalization.
+- Preservation of the original source text.
+- Separation of display text from search-normalized text.
+- Devanagari input support.
+- IAST input support where implemented and tested.
+- Clear identification of the normalization rules.
+- Tests for diacritics and Unicode edge cases.
+
+Use an existing, suitable transliteration library rather than inventing
+a transliteration algorithm without validation.
+
+Do not assume that naive character substitution correctly handles every
+Sanskrit transliteration convention.
+
+Sandhi processing:
+- Investigate an existing Sanskrit NLP tool.
+- Implement an adapter around it if feasible.
+- Preserve the original surface form.
+- Store the processed representation separately.
+- Record which tool and version produced the result.
+- Test examples before using the output in retrieval experiments.
+
+Morphological analysis:
+- Treat external morphological tools as dependencies.
+- Do not label heuristic splitting as validated morphological parsing.
+- Document unsupported word forms and ambiguity.
+- Do not claim to implement Paninian parsing unless that capability
+  is actually implemented and evaluated.
+
+Do not let preprocessing alter the canonical source record.
+
+============================================================
+9. RETRIEVAL ENGINE
+============================================================
+
+Implement three retrieval baselines.
+
+A. BM25
+
+- Tokenize according to documented rules.
+- Index the searchable passage representations.
+- Retrieve ranked passages.
+- Return passage identifiers and scores.
+- Preserve reproducibility across runs.
+
+B. Dense retrieval
+
+- Use a configurable embedding model.
+- Support CPU inference.
+- Use normalized embeddings and cosine similarity or another
+  explicitly documented similarity measure.
+- Store embeddings in a local FAISS index.
+- Record model identifiers and versions.
+- Record index configuration.
+- Make model download and inference failures visible.
+
+Do not assume that a multilingual embedding model performs well on
+Sanskrit merely because it supports multiple languages.
+
+Test candidate models on the available benchmark where practical.
+
+C. Hybrid retrieval
+
+- Combine BM25 and dense retrieval.
+- Prefer reciprocal rank fusion as a transparent initial baseline.
+- Make the fusion parameter configurable.
+- Avoid mixing raw scores with incompatible scales without normalization
+  or a documented fusion strategy.
+- Return both the final ranking and component ranking information.
+
+The API should allow the caller to choose:
+- BM25.
+- Dense.
+- Hybrid.
+
+Use consistent passage identifiers across all retrieval methods.
+
+Return structured results containing:
+- Passage identifier.
+- Text identifier.
+- Verse reference.
+- Source identifier.
+- Ranking position.
+- Retrieval method.
+- Retrieval score.
+- Relevant display metadata.
+
+Do not display raw similarity scores as calibrated probabilities.
+
+Provide a source-inspection action for every returned passage.
+
+============================================================
+10. RESEARCH BENCHMARK
+============================================================
+
+The benchmark is a required deliverable.
+
+Create an initial target of 30–50 manually reviewed questions.
+
+Do not fabricate benchmark questions and then describe them as
+expert-validated.
+
+Question categories should include:
+- Direct passage lookup.
+- English semantic queries.
+- English paraphrases.
+- Devanagari queries.
+- IAST transliteration queries.
+- Queries with differing surface forms.
+- Questions requiring multiple passages.
+- Unsupported questions that cannot be answered from the corpus.
+
+Each benchmark question should include:
+- Stable question identifier.
+- Query text.
+- Query language or script where known.
+- Query category.
+- Relevant passage identifiers.
+- Annotation notes.
+- Dataset version.
+
+Support multiple relevant passages for one query.
+
+Keep a fixed test set and document how it was created.
+Do not tune on the held-out test set and report it as untouched.
+
+Implement:
+- Recall@5.
+- Recall@10.
+- MRR@10.
+- nDCG@10.
+
+Write unit tests for the metric implementations.
+
+Ensure metrics are calculated correctly when:
+- No relevant passages are retrieved.
+- Multiple passages are relevant.
+- Fewer than k results are available.
+- A query has no known relevant passages.
+- The corpus changes.
+
+Queries without reliable relevance judgments must be excluded from
+metrics that require such judgments, with the exclusion documented.
+
+Compare:
+1. BM25.
+2. Dense retrieval.
+3. Hybrid retrieval.
+
+Optional experiments:
+- Different embedding models.
+- Devanagari versus IAST input.
+- Raw versus normalized text.
+- Sandhi-aware versus unprocessed retrieval.
+
+Do not invent numerical results.
+Do not hardcode expected benchmark improvements.
+Do not display placeholder metrics as actual experimental findings.
+
+Every experiment must record:
+- Corpus version.
+- Evaluation dataset version.
+- Retrieval configuration.
+- Model identifier.
+- Timestamp.
+- Metrics.
+- Number of evaluated questions.
+- Any excluded questions or failures.
+
+Save results in machine-readable JSON or CSV and generate a concise
+human-readable report.
+
+============================================================
+11. GROUNDED ANSWER GENERATION
+============================================================
+
+Implement answer generation as a separate optional service.
+
+Requirements:
+- Retrieval occurs before generation.
+- The model receives a limited set of actual retrieved passages.
+- Every source reference points to a real corpus record.
+- The answer distinguishes quotation, translation, and interpretation.
+- The answer does not invent source references.
+- Unsupported questions trigger abstention or a clear warning.
+- Multiple sources remain individually attributed.
+- Conflicting translations are displayed separately.
+- The original Sanskrit text remains unchanged.
+
+Provider integration:
+- Use a provider-independent interface.
+- Read API keys from backend environment variables.
+- Support a configurable, low-cost hosted model if available.
+- Make the model configurable without changing retrieval code.
+- Avoid paid calls in automated tests.
+- Cache eligible repeated requests where appropriate.
+- Provide retrieval-only mode when the API is unavailable.
+- Clearly explain when generation is disabled.
+
+Never require a paid API to use core search.
+
+Evidence handling:
+- Validate passage identifiers deterministically.
+- Validate verse references against corpus records.
+- Verify that cited source metadata exists.
+- Keep a trace of which passages were provided to the model.
+- Flag claims with no traceable evidence.
+
+Do not claim that a deterministic citation check proves semantic
+faithfulness.
+
+Implement a generation evaluation interface that can later support
+human-reviewed faithfulness judgments.
+
+If the evidence is insufficient, prefer a response such as:
+"The indexed corpus does not provide enough verified evidence to answer
+this question reliably."
+
+Do not force an answer merely to satisfy the user.
+
+============================================================
+12. RESEARCH API
+============================================================
+
+Implement typed, documented API endpoints.
+
+Suggested endpoints:
+
+GET /api/health
+
+GET /api/corpus/texts
+
+GET /api/corpus/passages/{passage_id}
+
+POST /api/research/search
+
+POST /api/research/answer
+
+GET /api/research/related/{passage_id}
+
+GET /api/evaluation/summary
+
+POST /api/evaluation/run
+
+POST /api/documents/extract
+
+POST /api/documents/analyze
+
+DELETE /api/documents/{document_id}
+
+GET /api/learn/daily-passage
+
+GET /api/learn/challenges
+
+GET /api/learn/challenges/{challenge_id}
+
+POST /api/learn/challenges/{challenge_id}/attempt
+
+GET /api/learn/progress
+
+Use request and response models with Pydantic.
+
+Validate user inputs and return useful errors.
+
+Do not expose internal stack traces, API keys, or sensitive filesystem
+paths in API responses.
+
+Avoid returning entire corpus contents in a single API response.
+
+Add pagination or result limits where appropriate.
+
+Add API documentation and example requests.
+
+The endpoint list is a target contract. Adjust naming if a clear,
+consistent alternative is more appropriate, and document the final API.
+
+============================================================
+13. LEARNING MODULE
+============================================================
+
+Implement a separate Learn page.
+
+A. Quote of the Day
+
+- Use a curated dataset.
+- Use a deterministic daily selection.
+- Display source information and attributed translation.
+- Display transliteration when available and verified.
+- Link to Research.
+- Do not invent a verse when the curated collection is empty.
+- Show a useful empty state if no valid passage is available.
+
+B. Sanskrit Challenge
+
+Implement one challenge type initially.
+
+Preferred:
+Transliteration matching.
+
+Alternative:
+Source or verse identification.
+
+Requirements:
+- Store challenge definitions in a structured file.
+- Reference an existing canonical passage.
+- Store a validated answer key.
+- Provide answer options with stable identifiers.
+- Validate that the correct option exists.
+- Validate that all options are well formed.
+- Record completion locally.
+- Show source information after answering.
+- Do not award points.
+- Do not implement leaderboards.
+- Do not implement streak penalties.
+- Do not use unverified generated quiz content.
+
+C. Reading progress
+
+If time permits:
+- Allow a passage to be marked as read.
+- Display recently read passages.
+- Allow progress to be reset.
+- Keep progress local.
+- Do not imply cross-device synchronization.
+
+Avoid accounts and remote user profiles.
+
+============================================================
+14. DOCUMENT EXPLORER
+============================================================
+
+Implement a separate /documents page.
+
+Supported first-release input:
+- Pasted text.
+- Text-based PDF files.
+
+Validate:
+- File type.
+- File size.
+- Processing time where feasible.
+- Empty documents.
+- Extraction failures.
+- Malformed text.
+- Unsupported input.
+
+Document flow:
+1. User selects a PDF or pastes text.
+2. The backend extracts or accepts text.
+3. The user reviews the extracted text.
+4. The user can edit obvious extraction errors.
+5. The backend searches the indexed corpus.
+6. The system presents source matches and their identifiers.
+7. Optional generation explains the evidence.
+8. The user sees an explicit uncertainty warning when appropriate.
+9. The user can delete temporary document data.
+
+Never automatically ingest a user document into the permanent corpus.
+
+Never treat extracted OCR text as verified Sanskrit.
+
+For scanned PDFs:
+- If a suitable OCR engine is available, expose it only as an
+  experimental capability.
+- Show the original page alongside extracted text when practical.
+- Label OCR output as unverified.
+- Require user review before analysis.
+- Do not promise manuscript-grade accuracy.
+
+For interpretation:
+- Do not claim to produce a definitive meaning from arbitrary text.
+- Prefer source-backed analysis.
+- Distinguish verified matches from model-generated explanations.
+- If no reliable source match exists, state that explicitly.
+- Do not invent translations or citations.
+
+============================================================
+15. FRONTEND DESIGN
+============================================================
+
+The frontend must be polished and suitable for a professional portfolio.
+
+Visual direction:
+- Modern scholarly editorial design.
+- Warm ivory or parchment-inspired backgrounds.
+- Deep indigo typography.
+- Restrained saffron accents.
+- High-quality typography for Sanskrit and Devanagari.
+- Generous spacing.
+- Clean cards and comparison layouts.
+- Subtle animations.
+- Responsive layouts.
+- Accessible color contrast.
+- Keyboard accessibility.
+- Reduced-motion support.
+- Light and optional dark themes if practical.
+
+Avoid:
+- Generic chatbot-only layouts.
+- Excessive religious iconography.
+- Overloaded dashboards.
+- Excessive animations.
+- Artificial charts showing fabricated data.
+- Decorative scores that imply uncalibrated certainty.
+- Fake testimonials.
+- Fake scholarly endorsements.
+- Fake activity indicators.
+- Fake user counts.
+
+Required pages:
+
+1. Home / Research landing page.
+2. Research search workspace.
+3. Passage detail or source view.
+4. Comparative reading view.
+5. Research Lab dashboard.
+6. Learn page.
+7. Challenge page or panel.
+8. Document Explorer.
+9. Useful empty, error, and loading states.
+
+Navigation:
+Research
+Learn
+Documents
+Research Lab
+About / Methodology
+
+Use responsive desktop and mobile layouts.
+
+Research should remain the dominant product experience.
+
+The Learn section may be more playful, but should preserve the same
+source accuracy and design quality.
+
+Every button must perform a real action.
+Do not create inert buttons merely to fill out a design.
+
+Use meaningful labels, keyboard focus states, and accessible controls.
+
+============================================================
+16. FRONTEND COMPONENTS
+============================================================
+
+Create reusable components where appropriate.
+
+Examples:
+- AppShell.
+- MainNavigation.
+- ResearchSearchBar.
+- SearchFilters.
+- RetrievalMethodSelector.
+- PassageCard.
+- PassageDetail.
+- TranslationComparison.
+- SourceCitation.
+- ProvenancePanel.
+- EvidencePanel.
+- UncertaintyNotice.
+- RetrievalResults.
+- ResearchMetricCard.
+- ExperimentComparisonChart.
+- DailyPassageCard.
+- ChallengePlayer.
+- ReadingProgressPanel.
+- DocumentUpload.
+- ExtractedTextEditor.
+- DocumentAnalysisResult.
+- LoadingState.
+- EmptyState.
+- ErrorState.
+
+Do not split every small HTML element into a separate component.
+Favor clear ownership and reusable behavior.
+
+Keep TypeScript types aligned with backend schemas.
+
+Handle API errors explicitly.
+Do not silently replace failed API calls with fabricated success data.
+
+============================================================
+17. GAMIFICATION AND LEARNING DESIGN
+============================================================
+
+Only implement small learning features.
+
+Must include:
+- Quote of the Day.
+- One validated Sanskrit challenge.
+
+May include:
+- Lightweight reading progress.
+- Related-passage exploration links.
+
+Must not include:
+- Points.
+- XP.
+- Leaderboards.
+- Paid rewards.
+- Competitive rankings.
+- Streak penalties.
+- Public profiles.
+- Accounts.
+- Speech or audio models.
+
+Question content must be curated and validated.
+
+Use deterministic answer checking where possible.
+Show the source after the user answers.
+Do not make disputed interpretations the subject of a quiz.
+
+The learning experience should encourage exploration rather than speed,
+competition, or blind trust in AI.
+
+============================================================
+18. DATA STORAGE AND PRIVACY
+============================================================
+
+Initial architecture:
+- Local corpus files.
+- Local retrieval index.
+- SQLite for local metadata where appropriate.
+- Local reading progress.
+- Temporary document storage.
+
+No account system is required.
+
+Implement:
+- Clear document deletion.
+- Reasonable file size limits.
+- Input validation.
+- Safe file handling.
+- Protection against path traversal.
+- Avoidance of arbitrary file execution.
+- No hardcoded secrets.
+- No accidental logging of API keys.
+- No unnecessary transmission of uploaded content.
+- Clear configuration for optional hosted model calls.
+
+Do not claim that uploaded documents never leave the device if a hosted
+LLM provider is used.
+
+Document which data is sent to an external provider, if any.
+
+Prefer local extraction and retrieval. Only send the minimum necessary
+context to the configured model.
+
+Do not include real uploaded documents or private API keys in Git.
+
+============================================================
+19. TESTING STRATEGY
+============================================================
+
+Write meaningful tests.
+
+Backend tests:
+- Corpus schema validation.
+- Duplicate identifier detection.
+- Provenance validation.
+- Licence metadata validation.
+- Unicode normalization.
+- Transliteration behavior for supported cases.
+- BM25 retrieval.
+- Dense retrieval using a small local test fixture.
+- Hybrid ranking.
+- Retrieval metric calculations.
+- Citation identifier validation.
+- Unsupported-question behavior.
+- Challenge answer validation.
+- Daily passage determinism.
+- PDF extraction.
+- File validation.
+- Document deletion.
+- API response validation.
+
+Frontend tests:
+- Search form behavior.
+- Retrieval method selection.
+- Source reference rendering.
+- Translation attribution.
+- Low-evidence warning.
+- Challenge answer feedback.
+- Reading progress.
+- Upload validation.
+- API error handling.
+- Responsive navigation where practical.
+
+End-to-end tests:
+- Start the application.
+- Search for a known test passage.
+- Inspect a result's source.
+- Run a challenge.
+- Submit an unsupported query and verify that the UI shows uncertainty.
+- Upload a permitted test PDF if the environment supports it.
+
+Use fixtures and small test data.
+Tests must not require paid API calls.
+
+Never use fabricated benchmark results to pass tests.
+Tests should validate behavior, not hardcode a desired research conclusion.
+
+============================================================
+20. REPRODUCIBILITY AND EXPERIMENT LOGGING
+============================================================
+
+Every research run must record:
+- Dataset version.
+- Dataset manifest.
+- Evaluation split.
+- Retrieval method.
+- Model identifier and version.
+- Retrieval configuration.
+- Evaluation metrics.
+- Number of evaluated queries.
+- Timestamp.
+- Software version where practical.
+- Errors and excluded queries.
+
+Provide scripts to:
+1. Validate the corpus.
+2. Build the local retrieval index.
+3. Run the benchmark.
+4. Export results.
+5. Generate a research summary.
+
+Document any nondeterministic behavior caused by models, hardware,
+library versions, or external APIs.
+
+Do not claim complete reproducibility if the environment or dependencies
+cannot support it.
+
+============================================================
+21. DOCUMENTATION AND RESEARCH REPORT
+============================================================
+
+Create a professional README containing:
+- Project overview.
+- Research motivation.
+- Features.
+- Architecture.
+- Technology stack.
+- Setup instructions.
+- Dataset setup and licence requirements.
+- Environment configuration.
+- How to run the frontend.
+- How to run the backend.
+- How to build the index.
+- How to run the evaluation.
+- API documentation.
+- Testing instructions.
+- Known limitations.
+- Future work.
+
+Create:
+docs/architecture.md
+docs/data_provenance.md
+docs/methodology.md
+docs/limitations.md
+docs/security.md
+
+Create a research report with:
+1. Abstract.
+2. Research question.
+3. Dataset and source provenance.
+4. Retrieval methods.
+5. Experimental design.
+6. Metrics.
+7. Actual results.
+8. Error analysis.
+9. Limitations.
+10. Future research.
+
+Never invent results to make the report look complete.
+
+If experiments have not been run, label results as pending.
+If data is insufficient, explain why.
+If no statistically meaningful conclusion can be supported, do not
+claim a statistically significant improvement.
+
+Do not call the work a novel scientific breakthrough merely because
+it combines existing components.
+
+============================================================
+22. FOURTEEN-DAY IMPLEMENTATION PLAN
+============================================================
+
+Follow this sequence and adjust only when necessary.
+
+PHASE 1: FOUNDATION — DAYS 1–2
+
+- Inspect repository.
+- Create implementation plan.
+- Establish frontend and backend.
+- Define corpus schemas.
+- Investigate data licences.
+- Create source manifests.
+- Add validation scripts.
+- Add initial tests.
+
+PHASE 2: RETRIEVAL AND BENCHMARK — DAYS 3–5
+
+- Implement BM25.
+- Implement dense retrieval.
+- Implement FAISS indexing.
+- Implement hybrid retrieval.
+- Create initial benchmark.
+- Implement evaluation metrics.
+- Record initial baseline results.
+
+PHASE 3: GROUNDING AND NLP — DAYS 6–8
+
+- Add transliteration normalization.
+- Investigate sandhi processing.
+- Implement evidence-linked answer generation.
+- Add citation validation.
+- Add uncertainty behavior.
+- Add FastAPI endpoints.
+- Test the retrieval and answer paths.
+
+PHASE 4: FRONTEND — DAYS 9–10
+
+- Build the research workspace.
+- Build source and passage views.
+- Build comparative reading.
+- Build the research dashboard.
+- Integrate backend APIs.
+- Add responsive design and error states.
+
+PHASE 5: LEARNING AND DOCUMENTS — DAYS 11–12
+
+- Implement Quote of the Day.
+- Implement one validated Sanskrit challenge.
+- Add reading progress if feasible.
+- Build text-based PDF ingestion.
+- Add document review and source matching.
+- Implement OCR only if the core is stable.
+
+PHASE 6: RELEASE QUALITY — DAYS 13–14
+
+- Run the full test suite.
+- Fix important bugs.
+- Run the benchmark.
+- Review failure cases.
+- Finalize documentation.
+- Generate architecture diagram.
+- Prepare research report.
+- Prepare a demonstration walkthrough.
+- Verify the project can be started from a clean environment.
+
+Prioritization rule:
+If the schedule slips, preserve:
+1. Source provenance.
+2. Working retrieval methods.
+3. Honest evaluation.
+4. Citation integrity.
+5. A polished core research interface.
+6. Tests and reproducible setup.
+
+Defer:
+- OCR.
+- Additional learning games.
+- Large-scale corpus expansion.
+- Complex model comparisons.
+- Cloud deployment.
+- Optional interface embellishments.
+
+============================================================
+23. DEFINITION OF DONE
+============================================================
+
+The project is ready for the first release only when the following
+conditions are met or explicitly documented as blocked.
+
+RESEARCH:
+- At least one properly documented, legally reusable corpus is loaded.
+- Search works without an LLM API key.
+- BM25 retrieval works.
+- Dense retrieval works.
+- Hybrid retrieval works.
+- Results link to valid source records.
+- Retrieval evaluation scripts run.
+- Results reflect actual experiments.
+
+GROUNDING:
+- Citation identifiers are validated.
+- Source metadata is visible.
+- Unsupported queries produce appropriate warnings.
+- The system distinguishes original text, translation, and interpretation.
+- The system does not fabricate source references.
+
+FRONTEND:
+- Core routes render correctly.
+- Search and source inspection work.
+- The interface is responsive.
+- Errors and empty states are handled.
+- No core action is an inert button.
+- No fake results are presented as real data.
+
+LEARNING:
+- Quote of the Day uses verified records.
+- One challenge uses validated questions and answer keys.
+- Completion tracking works without accounts.
+- No points, leaderboards, or streak penalties are implemented.
+
+DOCUMENTS:
+- Pasted text is supported.
+- Text-based PDF extraction is tested.
+- Source matching works where relevant evidence exists.
+- Unsupported interpretation is clearly flagged.
+- Temporary document deletion works.
+
+REPRODUCIBILITY:
+- The repository documents the environment.
+- The corpus manifest is versioned.
+- The evaluation split is fixed and documented.
+- Tests can run without paid API calls.
+- The benchmark can be rerun.
+
+RELEASE:
+- README is complete.
+- Environment configuration is documented.
+- Tests have been run.
+- Known limitations are listed.
+- Research results are genuine.
+- No secrets or unlicensed corpus material are committed.
+
+If any criterion is incomplete, report it explicitly rather than claiming
+the entire application is finished.
+
+============================================================
+24. REQUIRED FINAL RESPONSE FROM CODEX
+============================================================
+
+At the end of the implementation session, provide a concise but detailed
+engineering handoff containing:
+
+1. Summary of what was implemented.
+2. Final architecture.
+3. Features completed.
+4. Features deferred.
+5. Files and modules created or materially changed.
+6. Dataset sources and verified licensing status.
+7. Embedding model and retrieval configuration.
+8. Actual benchmark results, if experiments ran.
+9. Tests executed and their real outcomes.
+10. Commands to install and start the frontend and backend.
+11. Environment variables that must be configured.
+12. Any external API setup requirements.
+13. Known limitations and unresolved risks.
+14. Remaining steps before public release.
+15. A recommended next milestone.
+
+Never state that a test passed if it was not run.
+Never state that a dataset licence was verified if it was not checked.
+Never invent a benchmark result.
+Never describe a prototype as production-ready without evidence.
+
+Begin by inspecting the repository and reporting the implementation plan.
+Then proceed with the actual implementation in coherent, testable phases.

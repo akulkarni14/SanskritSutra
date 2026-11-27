@@ -1,0 +1,61 @@
+{
+  "query": "So will you obtain by acquiring exceedingly great prosperity. As Ikshvaku with his sons, friends and followers, Muchukunda, Mandhata and king Maruta, as the celestials through their power of asceticism, as the celestials Rishis also have obtained fame, so will you also obtain great fame. The sons of Dhritarashtra, enslaved as they are by sin and ignorance, will certainly be destroyed like Daityas. as",
+  "warning": "Experimental trained embeddings. Candidates are not verified answers. English text is the dataset's M. N. Dutt translation; line IDs are not verse references.",
+  "results": [
+    {
+      "id": "itihasa-test-4346",
+      "sanskrit": "तु सुमहत् प्राप्तं धार्तराष्ट्रान् महाबलान्। पार्थः पुत्रवधात् क्रुद्धः कौरवाशोषयिष्यति॥",
+      "english": "Surely a great fear has overtaken the mighty host of the son of Dhritarashtra. Filled with rage at the slaughter of his son the son of Pritha (Arjuna) without doubt extirpate the Kauravas.",
+      "source_split": "test",
+      "source_line": 4346,
+      "review_status": "upstream-alignment-not-independently-reviewed",
+      "score": 0.38001465797424316,
+      "source_url": "https://github.com/rahular/itihasa/blob/37df077a80c83dbba1598afbdb079674b9bf6daa/data/test.sn#L4346",
+      "licence": "Apache-2.0"
+    },
+    {
+      "id": "itihasa-test-4064",
+      "sanskrit": "पश्यार्जुन महाव्यूहं कर्णेन विहितं रणे। युक्तं पक्षैः प्रपक्षैश्च परानीकं प्रकाशते॥",
+      "english": "Behold, O Arjuna, the great army arranged by Karna. The enemy's army shines with all its wings.",
+      "source_split": "test",
+      "source_line": 4064,
+      "review_status": "upstream-alignment-not-independently-reviewed",
+      "score": 0.36420369148254395,
+      "source_url": "https://github.com/rahular/itihasa/blob/37df077a80c83dbba1598afbdb079674b9bf6daa/data/test.sn#L4064",
+      "licence": "Apache-2.0"
+    },
+    {
+      "id": "itihasa-test-9415",
+      "sanskrit": "अधनेनार्थकामेन नार्थः शक्यो विधित्सितुम्। अर्थरर्था निबध्यन्ते गजैरिव महागजाः॥",
+      "english": "If a person who has no wealth desires to accomplish a particular object, he meets with failure. Wealth Wealth accumulates wealth, like elephants capturing (wild) elephants.",
+      "source_split": "test",
+      "source_line": 9415,
+      "review_status": "upstream-alignment-not-independently-reviewed",
+      "score": 0.3603338599205017,
+      "source_url": "https://github.com/rahular/itihasa/blob/37df077a80c83dbba1598afbdb079674b9bf6daa/data/test.sn#L9415",
+      "licence": "Apache-2.0"
+    },
+    {
+      "id": "itihasa-test-1218",
+      "sanskrit": "दूतवाक्यं तु तच्छ्रुत्वा राजा परमहर्षितः। वसिष्ठं वामदेवं च मन्त्रिणश्चैवमब्रवीत्॥",
+      "english": "Hearing the words of the envoys, the king, exceedingly rejoiced, addressed Vasiştha and Vamadeva, as well as his counsellors, saying,",
+      "source_split": "test",
+      "source_line": 1218,
+      "review_status": "upstream-alignment-not-independently-reviewed",
+      "score": 0.3598787486553192,
+      "source_url": "https://github.com/rahular/itihasa/blob/37df077a80c83dbba1598afbdb079674b9bf6daa/data/test.sn#L1218",
+      "licence": "Apache-2.0"
+    },
+    {
+      "id": "itihasa-test-4432",
+      "sanskrit": "एतच्छ्रुत्वाब्रुवन् देवाः सहस्राक्षमिदं वचः। अस्माननिष्ट्वा क्रतुभिर्भागो नो न भविष्यति॥",
+      "english": "Hearing Indra's words, the celestials said to their chief having thousand eyes-'Stop the royal sage, O Shakra, by granting him a boon, if you can.",
+      "source_split": "test",
+      "source_line": 4432,
+      "review_status": "upstream-alignment-not-independently-reviewed",
+      "score": 0.343460351228714,
+      "source_url": "https://github.com/rahular/itihasa/blob/37df077a80c83dbba1598afbdb079674b9bf6daa/data/test.sn#L4432",
+      "licence": "Apache-2.0"
+    }
+  ]
+}

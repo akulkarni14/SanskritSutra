@@ -1,0 +1,67 @@
+{
+  "query": "With numerous white umbrellas and pennons and white Chamaras and chariots and elephants and foot soldiers that great army, as is moved on like the waters of the Ganga looked as beautiful as the sky at a season when the clouds have been dispersed and the signs of autumn have been but partially developed.",
+  "normalized_query": "With numerous white umbrellas and pennons and white Chamaras and chariots and elephants and foot soldiers that great army, as is moved on like the waters of the Ganga looked as beautiful as the sky at a season when the clouds have been dispersed and the signs of autumn have been but partially developed.",
+  "processing": {
+    "input_script": "auto",
+    "passage_mode": "original",
+    "query_windows": 1
+  },
+  "warning": "Experimental retrieval, not verified answers. Window scores may match only part of a passage. English text is attributed to M. N. Dutt; dataset line IDs are not verse references.",
+  "results": [
+    {
+      "id": "itihasa-test-10472",
+      "sanskrit": "शरजालावृतं व्योम चक्रतुस्तौ महारथौ। मेघाविव तपापाये वीरौ समरदुर्मदौ॥",
+      "english": "Invincible in battle, those two heroic and great car-warrior covered the firmament with arrowy nets like the clouds (covering the sky) at the end of summer,",
+      "source_split": "test",
+      "source_line": 10472,
+      "review_status": "upstream-alignment-not-independently-reviewed",
+      "score": 0.6335121393203735,
+      "source_url": "https://github.com/rahular/itihasa/blob/37df077a80c83dbba1598afbdb079674b9bf6daa/data/test.sn#L10472",
+      "licence": "Apache-2.0"
+    },
+    {
+      "id": "itihasa-test-4320",
+      "sanskrit": "ततो व्युदस्तं तत सैन्यंसिन्धुसौवीरकौरवम्। प्रोत्सारितं महावेगैः कर्णपाण्ड्योः शरैः॥",
+      "english": "That host composed of the Sindhus, the Souviras and the Kauravas, afflicted and wounded with the terrible shafts of Bhima and",
+      "source_split": "test",
+      "source_line": 4320,
+      "review_status": "upstream-alignment-not-independently-reviewed",
+      "score": 0.6129205226898193,
+      "source_url": "https://github.com/rahular/itihasa/blob/37df077a80c83dbba1598afbdb079674b9bf6daa/data/test.sn#L4320",
+      "licence": "Apache-2.0"
+    },
+    {
+      "id": "itihasa-test-6249",
+      "sanskrit": "द्रोणगम्भीरपातालं कृतवर्ममहाह्रदम्। जलसंधमहाग्राहं कर्णचन्द्रोदयोद्धतम्॥",
+      "english": "Drona forms its fathomless cave, Kritavarman its minghty lake and Jalasandha its dreadful alligator and Karna, the rising of the moon that makes it swell with pride and energy.",
+      "source_split": "test",
+      "source_line": 6249,
+      "review_status": "upstream-alignment-not-independently-reviewed",
+      "score": 0.6026413440704346,
+      "source_url": "https://github.com/rahular/itihasa/blob/37df077a80c83dbba1598afbdb079674b9bf6daa/data/test.sn#L6249",
+      "licence": "Apache-2.0"
+    },
+    {
+      "id": "itihasa-test-7168",
+      "sanskrit": "स पाण्डवस्तूर्णमुदीर्णकोपः कृतागसं कर्णमुदीक्ष्य हर्षात्। मन्तर्दधे घोरशरौघवृष्ट्या॥",
+      "english": "Seeing the iniquitous Karna, Arjuna, excited with anger, in great pleasure, quickly made him, his horses and his charioteer invisible by a thick downpour of arrows.",
+      "source_split": "test",
+      "source_line": 7168,
+      "review_status": "upstream-alignment-not-independently-reviewed",
+      "score": 0.5864921808242798,
+      "source_url": "https://github.com/rahular/itihasa/blob/37df077a80c83dbba1598afbdb079674b9bf6daa/data/test.sn#L7168",
+      "licence": "Apache-2.0"
+    },
+    {
+      "id": "itihasa-test-423",
+      "sanskrit": "महान्ति कूटानि महीधराणां धाराविधौतान्यधिकं विभान्ति । मुक्ताकलापैरिव लम्बमानैः॥",
+      "english": "The high summits, of the mountains, being washed by showers and beautified by farstretching waterfalls resembling pearls, are appearing more graceful.",
+      "source_split": "test",
+      "source_line": 423,
+      "review_status": "upstream-alignment-not-independently-reviewed",
+      "score": 0.5795242786407471,
+      "source_url": "https://github.com/rahular/itihasa/blob/37df077a80c83dbba1598afbdb079674b9bf6daa/data/test.sn#L423",
+      "licence": "Apache-2.0"
+    }
+  ]
+}

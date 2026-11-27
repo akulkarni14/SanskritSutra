@@ -1,0 +1,38 @@
+{
+  "version": "itihasa-aligned-v1",
+  "seed": 42,
+  "files": {
+    "test": {
+      "count": 11694,
+      "sha256": "6343d1312530563e1708437d600c4359b88df7b4e6be8dc0e600af318bf2938e"
+    },
+    "dev": {
+      "count": 512,
+      "sha256": "27eb1eeb837eb1cf798a58efdce028ceb53f3f94d6509c2bc9aadc55e6b5d361"
+    },
+    "train": {
+      "count": 4096,
+      "sha256": "7ee5758cc840b9efa8d8f2f727fc1b6a6bcfa2c78edf2474ed14fab50049a0e2"
+    }
+  },
+  "audit": {
+    "test": {
+      "original": 11721,
+      "eligible": 11694,
+      "excluded": 27
+    },
+    "dev": {
+      "original": 6148,
+      "eligible": 6134,
+      "excluded": 14
+    },
+    "train": {
+      "original": 75161,
+      "eligible": 74828,
+      "excluded": 333
+    }
+  },
+  "task": "English translation to Sanskrit aligned-passage retrieval; proxy for natural-question search",
+  "normalization": "NFC + whitespace; Sanskrit remains Devanagari",
+  "split_policy": "upstream splits; exact dedup test > dev > train before sampling"
+}

@@ -1,0 +1,402 @@
+[
+  {
+    "query": "With numerous white umbrellas and pennons and white Chamaras and chariots and elephants and foot soldiers that great army, as is moved on like the waters of the Ganga looked as beautiful as the sky at a season when the clouds have been dispersed and the signs of autumn have been but partially developed.",
+    "expected": {
+      "id": "itihasa-test-7105",
+      "sanskrit": "श्वेतच्छत्रैः पताकाभिश्चामरैश्च सुपाण्डुरैः। स्थैर्नागैः पदातैश्च शुशुभेऽतीव संकुला॥ व्यपेताभ्रघने काले द्यौरिवाव्यक्तशारदी।",
+      "english": "With numerous white umbrellas and pennons and white Chamaras and chariots and elephants and foot soldiers that great army, as is moved on like the waters of the Ganga looked as beautiful as the sky at a season when the clouds have been dispersed and the signs of autumn have been but partially developed.",
+      "source_split": "test",
+      "source_line": 7105,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "top_retrieved": {
+      "id": "itihasa-test-10472",
+      "sanskrit": "शरजालावृतं व्योम चक्रतुस्तौ महारथौ। मेघाविव तपापाये वीरौ समरदुर्मदौ॥",
+      "english": "Invincible in battle, those two heroic and great car-warrior covered the firmament with arrowy nets like the clouds (covering the sky) at the end of summer,",
+      "source_split": "test",
+      "source_line": 10472,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "review_status": "unreviewed"
+  },
+  {
+    "query": "Although they had not seen each other, yet they conceived a love (for each other) produced by their repeatedly hearing each other's accomplishments. O son of Kunti, that mutual attachment began to grow very strong.",
+    "expected": {
+      "id": "itihasa-test-8881",
+      "sanskrit": "तयोरदृष्टः कामोऽभूच्छृण्वतोः सततं गुणान्। अन्योन्यं प्रति कौन्तेय स व्यवर्धत हृच्छयः॥",
+      "english": "Although they had not seen each other, yet they conceived a love (for each other) produced by their repeatedly hearing each other's accomplishments. O son of Kunti, that mutual attachment began to grow very strong.",
+      "source_split": "test",
+      "source_line": 8881,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "top_retrieved": {
+      "id": "itihasa-test-285",
+      "sanskrit": "न चास्य माता न पिता न चान्यः स्नेहाद् विशिष्टोऽस्ति मया समो वा। तावद्ध्यहं दूत जिजीविषेयं यावत् प्रवृत्तिं शृणुयां प्रियस्य॥",
+      "english": "His love for his mother, father or any other person is not greater than or equal to his love for me. O messenger, I shall keep my life so long I do not hear anything about my dear one.",
+      "source_split": "test",
+      "source_line": 285,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "review_status": "unreviewed"
+  },
+  {
+    "query": "And hurled it back at Ghatotkacha. The latter however had jumped down from his car. Meanwhile that highly resplendent weapon burning down the Rakshasa's car with its charioteer, horses and standard.",
+    "expected": {
+      "id": "itihasa-test-4297",
+      "sanskrit": "तामवप्लुत्य जग्राह कर्णो न्यस्य महद् धनुः। चिक्षेप चैनां तस्यैव स्यन्दनात् सोऽवपुप्लुवे॥ साश्वसूतध्वजं यानं भस्म कृत्वा महाप्रभा।",
+      "english": "And hurled it back at Ghatotkacha. The latter however had jumped down from his car. Meanwhile that highly resplendent weapon burning down the Rakshasa's car with its charioteer, horses and standard.",
+      "source_split": "test",
+      "source_line": 4297,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "top_retrieved": {
+      "id": "itihasa-test-70",
+      "sanskrit": "ततः शक्रधनुःप्रख्यं धनुर्विस्फारयन्स्वयम्। आससाद नरेन्द्रस्तं रावणं क्रोधमूर्छितः॥",
+      "english": "And then himself drawing his bow resembling the bow itself of Sakra, that foremost of sovereigns, beside himself with wrath, approached Rāvana.",
+      "source_split": "test",
+      "source_line": 70,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "review_status": "unreviewed"
+  },
+  {
+    "query": "Adored by them all and worshipping them in return according to due rites, the mightyarmed hero, accompanied by those princes, took rest like a ship-wrecked man tossed on the waves resting on reaching the shore.",
+    "expected": {
+      "id": "itihasa-test-3561",
+      "sanskrit": "तैः समेत्यार्चितस्तांश्च प्रत्याथ यथा विधि॥ विशश्चाम महाबाहुस्तीरं लब्वेव पारगः। एतस्मिन्नेव काले तु स राजा बभ्रुवाहनः॥",
+      "english": "Adored by them all and worshipping them in return according to due rites, the mightyarmed hero, accompanied by those princes, took rest like a ship-wrecked man tossed on the waves resting on reaching the shore.",
+      "source_split": "test",
+      "source_line": 3561,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "top_retrieved": {
+      "id": "itihasa-test-9805",
+      "sanskrit": "लोकाः संक्षुभिताः सर्वे व्याकुलं च चराचरम्। समुद्राणां च संक्षोभस्त्रिदशेश प्रकाशते।॥",
+      "english": "The Celestialss said: \"O lord of heaven, all created beings have become agitated; all the mobile and immobile creatures have become restless. The ocean are also in great agitation.",
+      "source_split": "test",
+      "source_line": 9805,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "review_status": "unreviewed"
+  },
+  {
+    "query": "As I am destitute of the power of procreation, I command you to raise illustrious offspring by some men equal or superior to me.",
+    "expected": {
+      "id": "itihasa-test-2646",
+      "sanskrit": "तस्मात् प्रहेष्याम्यद्य त्वां हीनः प्रजननात् स्वयम्। सदृशाच्छ्रेयसो वा त्वं विद्ध्यपत्यं यशस्विनि॥",
+      "english": "As I am destitute of the power of procreation, I command you to raise illustrious offspring by some men equal or superior to me.",
+      "source_split": "test",
+      "source_line": 2646,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "top_retrieved": {
+      "id": "itihasa-test-6354",
+      "sanskrit": "असंशयं तेऽपि ममैव पुत्रा दुर्योधनस्तु मम देहात् प्रसूतः। स्वं वै देहं परहेतोस्त्यजोत को नु ब्रूयात् समतामन्ववेक्ष्य॥",
+      "english": "There is no doubt they (the Pandavas) too are my sons, but Duryodhana has spring from my (own) body. Speaking partially how will you advise me to replace my own body for the sake of others?",
+      "source_split": "test",
+      "source_line": 6354,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "review_status": "unreviewed"
+  },
+  {
+    "query": "Those subjects whose king performs a horse-sacrifice with enough presents, are all freed from sins and sanctified by witnessing the ablutions at the end of the sacrifice.",
+    "expected": {
+      "id": "itihasa-test-9429",
+      "sanskrit": "तं चेन्न यजसे राजन् प्राप्तस्त्वं राज्यकिल्बिषम्। येषां राजाऽश्वमेधेन यजते दक्षिणावता॥",
+      "english": "Those subjects whose king performs a horse-sacrifice with enough presents, are all freed from sins and sanctified by witnessing the ablutions at the end of the sacrifice.",
+      "source_split": "test",
+      "source_line": 9429,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "top_retrieved": {
+      "id": "itihasa-test-1828",
+      "sanskrit": "सिद्धार्थाः खलु ते राम नरा ये त्वां पुरीं गतम्। राज्ये चैवाभिषिक्तं च द्रक्ष्यन्ते वसुधाधिपम्॥",
+      "english": "Blessed are those men, O Rama, who shall behold you installed in the city as the king of the world.",
+      "source_split": "test",
+      "source_line": 1828,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "review_status": "unreviewed"
+  },
+  {
+    "query": "They who could not formerly sleep at Varanavata on the softest and costliest bed are now asleep on the bare ground!",
+    "expected": {
+      "id": "itihasa-test-5133",
+      "sanskrit": "शयनेषु परार्येषु ये पुरा वारणावते। नाधिजग्मुस्तदा निद्रां तेऽद्य सुप्ता महीतले॥",
+      "english": "They who could not formerly sleep at Varanavata on the softest and costliest bed are now asleep on the bare ground!",
+      "source_split": "test",
+      "source_line": 5133,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "top_retrieved": {
+      "id": "itihasa-test-400",
+      "sanskrit": "निद्रा शनैः केशवमभ्युपैति दुतं नदी सागरमभ्युपैति। हृष्टा बलाका धनमभ्युपैति कान्ता सकामा प्रियमभ्युपैति ॥",
+      "english": "(In this part of the year) sleep is gradually overcoming the great God Nārāyaṇa, the river is flowing speedily towards the ocean, the delighted cranes are approaching the clouds and the damsels are proceeding towards their lovers.",
+      "source_split": "test",
+      "source_line": 400,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "review_status": "unreviewed"
+  },
+  {
+    "query": "Heroism, liberality, strength, patience, intellect, knowledge of lawn and means, prowess and energy all exist together in Hanuman. on",
+    "expected": {
+      "id": "itihasa-test-179",
+      "sanskrit": "शौर्य दाक्ष्यं बलं धैर्य प्राज्ञता नयसाधनम्। विक्रमश्च प्रभावश्च हनूमति कृतालयाः॥",
+      "english": "Heroism, liberality, strength, patience, intellect, knowledge of lawn and means, prowess and energy all exist together in Hanuman. on",
+      "source_split": "test",
+      "source_line": 179,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "top_retrieved": {
+      "id": "itihasa-test-7059",
+      "sanskrit": "यां विप्राः सर्वतः शान्ता विशुद्धा ज्ञाननिश्चयाः। गतिं गच्छन्ति संतुष्टास्तामाहुः परमां गतिम्॥",
+      "english": "That, indeed, is considered as the highest end which is acquired by Brahmanas gifted with wisdom, withdrawn from all acts, possessed of purity and the surety of knowledge.",
+      "source_split": "test",
+      "source_line": 7059,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "review_status": "unreviewed"
+  },
+  {
+    "query": "It is not proper that they who have injured Brahmanas and have for that, on account of Védic injunctions, forfeited all claim to the I arn respect of the world and to social intercourse with their fellowmen, should have any one who will continue the name of their family.",
+    "expected": {
+      "id": "itihasa-test-7186",
+      "sanskrit": "न हि नो ब्रह्मशप्तानां शेषं भवितुमर्हति। स्तुतीरलभमानानां संविदं वेदनिश्चितान्॥",
+      "english": "It is not proper that they who have injured Brahmanas and have for that, on account of Védic injunctions, forfeited all claim to the I arn respect of the world and to social intercourse with their fellowmen, should have any one who will continue the name of their family.",
+      "source_split": "test",
+      "source_line": 7186,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "top_retrieved": {
+      "id": "itihasa-test-6818",
+      "sanskrit": "न ज्ञातिभ्यो दया यस्य शुक्लदेहोऽविकल्मषः। हिंसा सा तपसस्तस्य नानाशित्वं तपः स्मृतम्॥",
+      "english": "He who has no feeling of kindness for his relatives even if his body be pure cannot be free from sin. That hard-heartedness of his mind is his great enemy to asceticism.",
+      "source_split": "test",
+      "source_line": 6818,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "review_status": "unreviewed"
+  },
+  {
+    "query": "As the various phenomena of the several seasons set in one after another according to the season that comes, so creatures come into being at the commencement of every cycle.",
+    "expected": {
+      "id": "itihasa-test-8755",
+      "sanskrit": "यथाव॒तुलिङ्गानि नानारूपाणि पर्यये। दृश्यन्ते तानि तान्येव तथा भावा युगादिषु॥",
+      "english": "As the various phenomena of the several seasons set in one after another according to the season that comes, so creatures come into being at the commencement of every cycle.",
+      "source_split": "test",
+      "source_line": 8755,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "top_retrieved": {
+      "id": "itihasa-test-3016",
+      "sanskrit": "विसृजञ्छरजालानि वर्षाणि मघवानिव। अवस्फूर्जन् दिशः सर्वास्तलनेमिस्वनेन च॥",
+      "english": "Showering torrents of arrows like Indra showering rain and causing the cardinal quarters to reverberate with the sound of his palms and rattle of his chariot-wheels.",
+      "source_split": "test",
+      "source_line": 3016,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "review_status": "unreviewed"
+  },
+  {
+    "query": "Therefore, o you of dreadful strength! summon your entire energy. Him find I not among all beings, who is your peer in prowess.",
+    "expected": {
+      "id": "itihasa-test-549",
+      "sanskrit": "तदेतत्सर्वमातिष्ठ वीर्य भीमपराक्रम। नहि ते सर्वभूतेषु दृश्यते सदृशो बली॥",
+      "english": "Therefore, o you of dreadful strength! summon your entire energy. Him find I not among all beings, who is your peer in prowess.",
+      "source_split": "test",
+      "source_line": 549,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "top_retrieved": {
+      "id": "itihasa-test-11681",
+      "sanskrit": "न तु त्वामर्जुनः शक्तः कुण्डलाभ्यां समन्वितम्। विजेतुं युधि यद्यस्य स्वयमिन्द्रः सखा भवेत्॥",
+      "english": "But arrayed in your ear-rings Arjuna, even with the assistance of Indra himself shall not be able to defeat you in battle.",
+      "source_split": "test",
+      "source_line": 11681,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "review_status": "unreviewed"
+  },
+  {
+    "query": "In the interval regaining his consciousness the diadem-decked and the high-souled Arjuna took his arrow Anjalika which was fatal as the rod of Death. Thereupon Krishna said to Partha-\"Cut-off with this arrow the head of your enemy before he gets upon his car.”",
+    "expected": {
+      "id": "itihasa-test-10086",
+      "sanskrit": "ततः किरीटी प्रतिलभ्य संज्ञा जग्राह बाणं यमदण्डकल्पम्॥ ततोऽर्जुनः प्राञ्जलिकं महात्मा ततोऽब्रवीद् वासुदेवोऽपि पार्थम्। छिन्थ्यस्य मूर्धानमरेः शरेण न यावदारोहति वै रथं वृषः॥",
+      "english": "In the interval regaining his consciousness the diadem-decked and the high-souled Arjuna took his arrow Anjalika which was fatal as the rod of Death. Thereupon Krishna said to Partha-\"Cut-off with this arrow the head of your enemy before he gets upon his car.”",
+      "source_split": "test",
+      "source_line": 10086,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "top_retrieved": {
+      "id": "itihasa-test-10069",
+      "sanskrit": "संजय उवाच एवमुक्तस्तदा कर्णो वासुदेवेन भारत। लज्जयावनतो भूत्वा नोत्तरं किञ्चिदुक्तवान्॥",
+      "english": "Sanjaya said Thus accosted by Krishna, O descendant of Bharata, Karna hung down his head in shame and made no reply.",
+      "source_split": "test",
+      "source_line": 10069,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "review_status": "unreviewed"
+  },
+  {
+    "query": "With great joy the struck their trumphets and shook their arms and garments. Then, O king, approaching Partha, all the warriors began to praise him; other powerful heroes danced embracing each other; and others sending loud shouts said-\"By good luck Karna has slain prostrate on earth wounded with arrows.\"",
+    "expected": {
+      "id": "itihasa-test-10108",
+      "sanskrit": "तूर्याणि संजघ्नुरतीव हृष्टा वासांसि चैवादुधुवर्भुजांश्च। संवर्धयन्तश्च नरेन्द्र योधाः पार्थं समाजग्मुरतीव हृष्टाः॥ नन्योन्यमाश्लिष्य नदन्त ऊचुः। दृष्ट्वा तु कर्ण भुवि वा विपन्नं कृतं रथात् सायकैरर्जुनस्य॥",
+      "english": "With great joy the struck their trumphets and shook their arms and garments. Then, O king, approaching Partha, all the warriors began to praise him; other powerful heroes danced embracing each other; and others sending loud shouts said-\"By good luck Karna has slain prostrate on earth wounded with arrows.\"",
+      "source_split": "test",
+      "source_line": 10108,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "top_retrieved": {
+      "id": "itihasa-test-8259",
+      "sanskrit": "तमाश्रमपदं प्राप्तमृर्भार्या समार्चयत्। स युद्धमदसम्मत्तो नाभ्यनन्दत् तथार्चनम्॥ प्रमथ्य चाश्रमात् तस्माद्धोमधेनोस्तथा बलात्। जहार वत्सं क्रोशन्त्या बभञ्ज च महादुमान्॥",
+      "english": "When he came to the hermitage, he was hospitably received by the Rishi's wife. But proud of prowess, he was not pleased with the reception. By force and in defiance of all resistance, he seized and carried off from the hermitage the chief cow whose milk supplied the sacred Ghee, not at all heeding the loud lowing of her calf. And he wantongly pulled down the trees of the forest.",
+      "source_split": "test",
+      "source_line": 8259,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "review_status": "unreviewed"
+  },
+  {
+    "query": "Thereupon, O mighty monarch, Jaya, Kritavarman of the Satva race and the Kamboja king the Shrutayusha-these put themselves on the way of Dhananjaya.",
+    "expected": {
+      "id": "itihasa-test-2743",
+      "sanskrit": "ततो जयो महाराज कृतवर्मा च सात्वतः। काम्बोजश्च श्रुतायुश्च धनञ्जयमवारयन्॥",
+      "english": "Thereupon, O mighty monarch, Jaya, Kritavarman of the Satva race and the Kamboja king the Shrutayusha-these put themselves on the way of Dhananjaya.",
+      "source_split": "test",
+      "source_line": 2743,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "top_retrieved": {
+      "id": "itihasa-test-7621",
+      "sanskrit": "वैशम्पायन उवाच धृतराष्ट्राभ्यनुज्ञातास्ततस्ते कुरुपाण्डवाः। अभ्ययुर्धातरः सर्वे गान्धारी सह केशवाः॥",
+      "english": "Vaishampayana said Ordered by Dhritarashtra, those foremost of Kuru's race, viz., the Pandava brothers, accompanied by Keshava, then went to see Gandhari.",
+      "source_split": "test",
+      "source_line": 7621,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "review_status": "unreviewed"
+  },
+  {
+    "query": "I have now become calm, O Sanjaya; relate to me how this slaughter of heroes is went onslaughter that owes its origin to my evil policy.",
+    "expected": {
+      "id": "itihasa-test-4312",
+      "sanskrit": "यथा ह्येष क्षयो वृत्तो ममापनयसम्भवः। वीराणां तन्ममाचक्ष्व स्थिरीभूतोऽस्मि संजय॥",
+      "english": "I have now become calm, O Sanjaya; relate to me how this slaughter of heroes is went onslaughter that owes its origin to my evil policy.",
+      "source_split": "test",
+      "source_line": 4312,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "top_retrieved": {
+      "id": "itihasa-test-5893",
+      "sanskrit": "संजय उवाच ते किरन्तः शरवातान् सर्वे यत्ताः प्रहारिणः। त्वरमाणा महाराज युयुधानमयोधयन्॥",
+      "english": "Sanjaya said Then, O mighty monarch, all those warriors accomplished in smiting down the foe and united together, began to fight with Yuyudhana quickly discharging numerous arrows.",
+      "source_split": "test",
+      "source_line": 5893,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "review_status": "unreviewed"
+  },
+  {
+    "query": "My warriors cannot withstand the impetus of that one having white horses harnessed to chariot, nor can they bear to twang of the I Gandiva, that resembles the rumbling of clouds in the rainy season.",
+    "expected": {
+      "id": "itihasa-test-3025",
+      "sanskrit": "न च वेगं सिताश्वस्य विसहिष्यन्ति मामकाः। गाण्डीवस्य च निर्घोषं प्रावृड्जलदनि:स्वनम्॥",
+      "english": "My warriors cannot withstand the impetus of that one having white horses harnessed to chariot, nor can they bear to twang of the I Gandiva, that resembles the rumbling of clouds in the rainy season.",
+      "source_split": "test",
+      "source_line": 3025,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "top_retrieved": {
+      "id": "itihasa-test-77",
+      "sanskrit": "त्रैलोक्ये नास्ति यो द्वन्द्वं मम दद्यानराधिप। शङ्के प्रसक्तो भोगेषु न शृणोषि बलं मम॥",
+      "english": "O king, there is none in this triune sphere that can combat with me. Having hitherto been sunk in lunacy, you have not heard of my strength.",
+      "source_split": "test",
+      "source_line": 77,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "review_status": "unreviewed"
+  },
+  {
+    "query": "Like the continual clouds of the rainy season, the infantry, cavalry, car-warriors and elephants, desirous of battle, began to issue from all the wings.",
+    "expected": {
+      "id": "itihasa-test-4062",
+      "sanskrit": "तस्य पक्षप्रपक्षेभ्यो निष्पतन्ति युयुत्सवः। पत्यश्वरतमातङ्गाः प्रावृषीव बलाहकाः॥",
+      "english": "Like the continual clouds of the rainy season, the infantry, cavalry, car-warriors and elephants, desirous of battle, began to issue from all the wings.",
+      "source_split": "test",
+      "source_line": 4062,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "top_retrieved": {
+      "id": "itihasa-test-10107",
+      "sanskrit": "तथैव कृष्णश्च दनंजयश्च हृष्टौ यमौ दध्मतुर्वारिजातौ। तं सोमकाः प्रेक्ष्य हतं शयानं सैन्यैः सार्ध सिंहनादान् प्रचक्रुः॥",
+      "english": "Likewise Krishna and Dhananjaya, overflowing with joy, blew their conchs. Seeing Karna slain and lying on the battle-field the Somakas were filled the joy and sent-up loud shouts with other soldiers.",
+      "source_split": "test",
+      "source_line": 10107,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "review_status": "unreviewed"
+  },
+  {
+    "query": "Having escaped from that fire, we are now resting under this tree. Having suffering great afflictions, where are we now to go?",
+    "expected": {
+      "id": "itihasa-test-5145",
+      "sanskrit": "तस्मान्मुक्तः वयं दाहादिमं वृक्षमुपाश्रिताः। कां दिशं प्रतिपत्स्यामः प्राप्ताः क्लेशमनुत्तमम्॥",
+      "english": "Having escaped from that fire, we are now resting under this tree. Having suffering great afflictions, where are we now to go?",
+      "source_split": "test",
+      "source_line": 5145,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "top_retrieved": {
+      "id": "itihasa-test-4404",
+      "sanskrit": "बृहदुक्थस्तपस्यैव पुत्रो भूमिमुपाश्रितः। अग्निहोत्रे हूयमाने पृथिव्यां सद्रिरिज्यते॥",
+      "english": "Brihaduktha, another son of Tapa belongs to the earth. He is worshipped in the world by virtuous who perform Agnihotra sacrifices.",
+      "source_split": "test",
+      "source_line": 4404,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "review_status": "unreviewed"
+  },
+  {
+    "query": "But that truthful and self-controlled monarch having no offspring, was much pained when he was far advanced in years.",
+    "expected": {
+      "id": "itihasa-test-2552",
+      "sanskrit": "क्षमावाननपत्यश्च सत्यवान् विजितेन्द्रियः। अतिक्रान्तेन वयसा संतापमुपजग्मिवान्॥",
+      "english": "But that truthful and self-controlled monarch having no offspring, was much pained when he was far advanced in years.",
+      "source_split": "test",
+      "source_line": 2552,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "top_retrieved": {
+      "id": "itihasa-test-9843",
+      "sanskrit": "न बुबोध च तं राजा मौनव्रतधरं मुनिम्। स तं क्रोधसमाविष्टो धर्षयामास ते पिता॥",
+      "english": "Knowing not that the Rishi was observing a vow of silence, your father, being angry, insulted him.",
+      "source_split": "test",
+      "source_line": 9843,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "review_status": "unreviewed"
+  },
+  {
+    "query": "Each then grasping a fearful bow of loud twang began to wound and cover the other with mighty shafts.",
+    "expected": {
+      "id": "itihasa-test-4230",
+      "sanskrit": "तौ प्रगृह्य महावेगे धनुषी भीमनिःस्वने॥ प्राच्छादयतामन्योन्यं तक्षमाणौ महेषुभिः।",
+      "english": "Each then grasping a fearful bow of loud twang began to wound and cover the other with mighty shafts.",
+      "source_split": "test",
+      "source_line": 4230,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "top_retrieved": {
+      "id": "itihasa-test-2256",
+      "sanskrit": "ततः क्रोधसमाविष्टः सुषेणो हरिपुंगवः। शिलां सुमहतीं गृह्य निशाचरमभिद्रवत्॥",
+      "english": "Thereupon that foremost of monkeys, Sușeņa, growing furious, taking up a gigantic crag, rushed at the night-ranger.",
+      "source_split": "test",
+      "source_line": 2256,
+      "review_status": "upstream-alignment-not-independently-reviewed"
+    },
+    "review_status": "unreviewed"
+  }
+]

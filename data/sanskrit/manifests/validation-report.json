@@ -1,0 +1,15 @@
+{
+  "status": "valid",
+  "records": 186,
+  "sha256": "af974d6156107f2915bc88e43d820a4e4fd03baab6b652013f4fbb28028d3227",
+  "version": "dcs-yoga-1.0",
+  "checks": [
+    "schema",
+    "identifiers",
+    "duplicates",
+    "source references",
+    "licence",
+    "hash",
+    "translation attribution"
+  ]
+}

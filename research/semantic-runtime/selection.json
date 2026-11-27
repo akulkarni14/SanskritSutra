@@ -1,0 +1,13 @@
+{
+  "selected": "translation_dense",
+  "weights": [
+    0,
+    1,
+    0
+  ],
+  "rrf_k": 60,
+  "candidate_depth": 100,
+  "criterion": "dev MRR@10 only; ties use declared configuration order",
+  "question_sha256": "707ae9b9c9b501f5fab919d449cee33f4c49ae43210cfaa748ea75986bff920d",
+  "judgment_sha256": "943a9a32116217e42dcf4dff10d2ce9cd85a4663716631d34d5e3d4d93b9d752"
+}

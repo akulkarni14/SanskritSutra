@@ -1,0 +1,11 @@
+{
+  "model\\config.json": "19f4b519b40bf3c1a28232f8764e8204c2e37fdf398aec5dec0efd7cb0fdaf70",
+  "model\\config_sentence_transformers.json": "f92d5c85627f82596f2aa23eb5b7c7462f21c71dce5dbec444c9ccd408360b35",
+  "model\\model.safetensors": "6beca38e69fd9565d7ffb2732ab8044af4a3409675a1f33f078b947b1921bc92",
+  "model\\modules.json": "318d49f1092cad125a35af58d9795bcddce84bf7e7240bd8d95b9b6858f9476b",
+  "model\\README.md": "90bc9c8da4ec9fad492fd04218f7f3eabaa4173c9e8eec9dc59b519a01751cbb",
+  "model\\sentence_bert_config.json": "5fee3fcdc4a727fad422f0fed0c867b0921eefa9051de221521956ed42eb4c19",
+  "model\\tokenizer.json": "cad551d5600a84242d0973327029452a1e3672ba6313c2a3c3d69c4310e12719",
+  "model\\tokenizer_config.json": "ae7d4799627ded6674d6d5dc34303f4a770e7aa4cccf6a90a59f329723f0df4a",
+  "model\\1_Pooling\\config.json": "bb80272f7adad76ce93073c25e18113ee66be1e91f60bcdd72aa41d05b28247e"
+}

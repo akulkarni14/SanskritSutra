@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Human generation faithfulness review",
+  "type": "object",
+  "required": ["trace_id", "provided_passage_ids", "cited_passage_ids", "query", "interpretation", "reviewer_id", "support_rating", "notes"],
+  "properties": {
+    "trace_id": {"type":"string"},
+    "provided_passage_ids": {"type":"array","items":{"type":"string"}},
+    "cited_passage_ids": {"type":"array","items":{"type":"string"}},
+    "query": {"type":"string"}, "interpretation":{"type":"string"},
+    "reviewer_id":{"type":"string","minLength":1},
+    "support_rating":{"enum":["supported","partially-supported","unsupported","cannot-assess"]},
+    "notes":{"type":"string"}
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,12 @@
+{
+  "checkpoint_reloaded": true,
+  "sample_document_vectors_checked": 32,
+  "queries_recomputed": 512,
+  "metrics_reproduced": {
+    "recall@5": 0.0546875,
+    "recall@10": 0.08203125,
+    "mrr@10": 0.036205667162698414,
+    "ndcg@10": 0.04690961028169265
+  },
+  "api_search_matches": true
+}

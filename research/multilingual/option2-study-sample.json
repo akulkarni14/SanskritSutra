@@ -1,0 +1,102 @@
+{
+  "query": "tathā tvamapi rājendra labdhāsi vipulāṃ śriyanta| yathā cekṣvākurabhavat saputrajanabāndhavaḥ|| mucukundo'tha māndhātā maruttaśca mahīpatiḥ| kīrti puṇyāmavindanta yathā devāstapobalāt|| devarṣayaśca kātsnyena tathā tvamapi vetsyasi| dhārtarāṣṭrāstvadharmeṇa mohena ca vaśīkṛtāḥ| na cirād vai vinaikṣyanti daityā iva na saṃśayaḥ||",
+  "normalized_query": "तथा त्वमपि राजेन्द्र लब्धासि विपुलां श्रियन्त। यथा चेक्ष्वाकुरभवत् सपुत्रजनबान्धवः॥ मुचुकुन्दोऽथ मान्धाता मरुत्तश्च महीपतिः। कीर्ति पुण्यामविन्दन्त यथा देवास्तपोबलात्॥ देवर्षयश्च कात्स्न्येन तथा त्वमपि वेत्स्यसि। धार्तराष्ट्रास्त्वधर्मेण मोहेन च वशीकृताः। न चिराद् वै विनैक्ष्यन्ति दैत्या इव न संशयः॥",
+  "processing": {
+    "input_script": "iast",
+    "passage_mode": "chunked",
+    "query_windows": 1
+  },
+  "warning": "Experimental retrieval, not verified answers. Window scores may match only part of a passage. English text is attributed to M. N. Dutt; dataset line IDs are not verse references.",
+  "results": [
+    {
+      "id": "itihasa-test-9615",
+      "sanskrit": "तथा त्वमपि राजेन्द्र लब्धासि विपुलां श्रियन्त। यथा चेक्ष्वाकुरभवत् सपुत्रजनबान्धवः॥ मुचुकुन्दोऽथ मान्धाता मरुत्तश्च महीपतिः। कीर्ति पुण्यामविन्दन्त यथा देवास्तपोबलात्॥ देवर्षयश्च कात्स्न्येन तथा त्वमपि वेत्स्यसि। धार्तराष्ट्रास्त्वधर्मेण मोहेन च वशीकृताः। न चिराद् वै विनइक्ष्यन्ति दैत्या इव न संशयः॥",
+      "english": "So will you obtain by acquiring exceedingly great prosperity. As Ikshvaku with his sons, friends and followers, Muchukunda, Mandhata and king Maruta, as the celestials through their power of asceticism, as the celestials Rishis also have obtained fame, so will you also obtain great fame. The sons of Dhritarashtra, enslaved as they are by sin and ignorance, will certainly be destroyed like Daityas. as",
+      "source_split": "test",
+      "source_line": 9615,
+      "review_status": "upstream-alignment-not-independently-reviewed",
+      "score": 0.9869822859764099,
+      "matched_excerpt": {
+        "start": 0,
+        "end": 300,
+        "text": "तथा त्वमपि राजेन्द्र लब्धासि विपुलां श्रियन्त। यथा चेक्ष्वाकुरभवत् सपुत्रजनबान्धवः॥ मुचुकुन्दोऽथ मान्धाता मरुत्तश्च महीपतिः। कीर्ति पुण्यामविन्दन्त यथा देवास्तपोबलात्॥ देवर्षयश्च कात्स्न्येन तथा त्वमपि वेत्स्यसि। धार्तराष्ट्रास्त्वधर्मेण मोहेन च वशीकृताः। न चिराद् वै विनइक्ष्यन्ति दैत्या इव न संशयः॥",
+        "tokens": 113,
+        "passage_id": "itihasa-test-9615"
+      },
+      "source_url": "https://github.com/rahular/itihasa/blob/37df077a80c83dbba1598afbdb079674b9bf6daa/data/test.sn#L9615",
+      "licence": "Apache-2.0"
+    },
+    {
+      "id": "itihasa-test-859",
+      "sanskrit": "स्वबलं व्यथितं दृष्ट्वा तुमुलं लोमहर्षणम्। भ्रातृ॑श्च निहतान्दृष्ट्वा शक्रतुल्यपराक्रमान्॥ पितृव्यौ चापि संदृश्य समरे संनिपातितौ। युद्धोन्मत्तं च मत्तं च भ्रातरौ राक्षसोत्तमौ।२।। चुकोप च महातेजा ब्रह्मदत्तवरो युधि। अतिकायोऽद्रिसंकाशो देवदानवदर्पहा॥",
+      "english": "Seeing in sore straits his own mighty forces capable of making people's down stand on end, and seeing his brothers resembling Sakra in prowess, routed; and seeing also his uncles brought down in battle, as well as his brothersYuddhonmatta and Matta— foremost of Råkş asas, that crusher of the pride of deities and Dānavas-the exceedingly energetic Atikāya-resembling a hill, who had obtained from Brahmă a boon in battle, was fired with wrath.",
+      "source_split": "test",
+      "source_line": 859,
+      "review_status": "upstream-alignment-not-independently-reviewed",
+      "score": 0.7837657928466797,
+      "matched_excerpt": {
+        "start": 0,
+        "end": 248,
+        "text": "स्वबलं व्यथितं दृष्ट्वा तुमुलं लोमहर्षणम्। भ्रातृ॑श्च निहतान्दृष्ट्वा शक्रतुल्यपराक्रमान्॥ पितृव्यौ चापि संदृश्य समरे संनिपातितौ। युद्धोन्मत्तं च मत्तं च भ्रातरौ राक्षसोत्तमौ।२।। चुकोप च महातेजा ब्रह्मदत्तवरो युधि। अतिकायोऽद्रिसंकाशो देवदानवदर्पहा॥",
+        "tokens": 103,
+        "passage_id": "itihasa-test-859"
+      },
+      "source_url": "https://github.com/rahular/itihasa/blob/37df077a80c83dbba1598afbdb079674b9bf6daa/data/test.sn#L859",
+      "licence": "Apache-2.0"
+    },
+    {
+      "id": "itihasa-test-7628",
+      "sanskrit": "उक्तास्यष्टादशाहानि पुत्रेण जयमिच्छता। शिवमाशास्व मे मातयुध्यमानस्य शत्रुभिः॥ सा तथा याच्यमाना त्वं काले काले जयैषिणा। उक्तवत्यसि गान्धारि यतो धर्मस्ततो जयः॥ न चाप्यतीतां गान्धारि वाचं ते वितथामहम्। स्मरामि भाषमाणायास्तथा प्राणिहिता ह्यसि॥",
+      "english": "Your son, seeking victory had requested you every day for the eighteen days of the battle, saying,-'O mother bless me who am fighting with my foes!' Solicited thus every day by your son desirous of victory, you always answered him saying,-'victory' is there where righteousness is.' I do not, O Gandhari, remember that your words, have ever been falsified! Those words, therefore, which you, requested by Duryodhana, said to him could not be false. You are always engaged in the well being of all creatures.",
+      "source_split": "test",
+      "source_line": 7628,
+      "review_status": "upstream-alignment-not-independently-reviewed",
+      "score": 0.7315155863761902,
+      "matched_excerpt": {
+        "start": 0,
+        "end": 239,
+        "text": "उक्तास्यष्टादशाहानि पुत्रेण जयमिच्छता। शिवमाशास्व मे मातयुध्यमानस्य शत्रुभिः॥ सा तथा याच्यमाना त्वं काले काले जयैषिणा। उक्तवत्यसि गान्धारि यतो धर्मस्ततो जयः॥ न चाप्यतीतां गान्धारि वाचं ते वितथामहम्। स्मरामि भाषमाणायास्तथा प्राणिहिता ह्यसि॥",
+        "tokens": 95,
+        "passage_id": "itihasa-test-7628"
+      },
+      "source_url": "https://github.com/rahular/itihasa/blob/37df077a80c83dbba1598afbdb079674b9bf6daa/data/test.sn#L7628",
+      "licence": "Apache-2.0"
+    },
+    {
+      "id": "itihasa-test-2122",
+      "sanskrit": "निर्मर्यादानिमाल्लोकान् करिष्याम्यद्य सायकैः॥ हतां मृतां वा सौमित्रे न दास्यन्ति ममेश्वराः। तथारूपां हि वैदेही न दास्यन्ति यदि प्रियाम्॥ नाशयामि जगत् सर्वं त्रैलोक्यं सचराचरम्। यावद् दर्शनमस्या वै तापयामि च सायकैः॥",
+      "english": "I shall dislodge the whole world by my arrows. If the celestials do not give me back my Vaidehī dead or carried away or as she was before, I shall destroy the whole world mobile or immobile and disturb all with my arrows until i see her.",
+      "source_split": "test",
+      "source_line": 2122,
+      "review_status": "upstream-alignment-not-independently-reviewed",
+      "score": 0.7265857458114624,
+      "matched_excerpt": {
+        "start": 0,
+        "end": 214,
+        "text": "निर्मर्यादानिमाल्लोकान् करिष्याम्यद्य सायकैः॥ हतां मृतां वा सौमित्रे न दास्यन्ति ममेश्वराः। तथारूपां हि वैदेही न दास्यन्ति यदि प्रियाम्॥ नाशयामि जगत् सर्वं त्रैलोक्यं सचराचरम्। यावद् दर्शनमस्या वै तापयामि च सायकैः॥",
+        "tokens": 81,
+        "passage_id": "itihasa-test-2122"
+      },
+      "source_url": "https://github.com/rahular/itihasa/blob/37df077a80c83dbba1598afbdb079674b9bf6daa/data/test.sn#L2122",
+      "licence": "Apache-2.0"
+    },
+    {
+      "id": "itihasa-test-3528",
+      "sanskrit": "अश्वत्थामा महाभागः कृतवर्मा च सात्वतः॥ कृपः शारद्वतश्चैव वक्तव्या वचनान्मम। अधर्मेण प्रवृत्तानां पाण्डवानामनेकशः॥ विश्वासं समयघ्नानां न यूयं गन्तुमर्हथ। वार्तिकांश्चाब्रवीद् राजा पुत्रस्ते सत्यविक्रमः॥ अधर्माद् भीमसेनेन निहतोऽहं यथा रणे।",
+      "english": "The highly blessed Ashvatthaman, and Kritavarman, of the Satwata race, and Sharadvat's son Kripa, should be told these words of mine, viz.-. You should never place any confidence upon the Pandavas, those violators of rules who have committed many unrighteous acts. After this, your royal and bearers in these words:-I have, in battle, been killed by Bhimasena most unfairly.",
+      "source_split": "test",
+      "source_line": 3528,
+      "review_status": "upstream-alignment-not-independently-reviewed",
+      "score": 0.7227953672409058,
+      "matched_excerpt": {
+        "start": 0,
+        "end": 237,
+        "text": "अश्वत्थामा महाभागः कृतवर्मा च सात्वतः॥ कृपः शारद्वतश्चैव वक्तव्या वचनान्मम। अधर्मेण प्रवृत्तानां पाण्डवानामनेकशः॥ विश्वासं समयघ्नानां न यूयं गन्तुमर्हथ। वार्तिकांश्चाब्रवीद् राजा पुत्रस्ते सत्यविक्रमः॥ अधर्माद् भीमसेनेन निहतोऽहं यथा रणे।",
+        "tokens": 95,
+        "passage_id": "itihasa-test-3528"
+      },
+      "source_url": "https://github.com/rahular/itihasa/blob/37df077a80c83dbba1598afbdb079674b9bf6daa/data/test.sn#L3528",
+      "licence": "Apache-2.0"
+    }
+  ]
+}

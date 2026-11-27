@@ -1,0 +1,57 @@
+{
+  "api_test_queries": [
+    {
+      "id": "sem-07",
+      "rankings_match": true
+    },
+    {
+      "id": "sem-08",
+      "rankings_match": true
+    },
+    {
+      "id": "sem-09",
+      "rankings_match": true
+    },
+    {
+      "id": "sem-10",
+      "rankings_match": true
+    },
+    {
+      "id": "sem-11",
+      "rankings_match": true
+    },
+    {
+      "id": "sem-12",
+      "rankings_match": true
+    },
+    {
+      "id": "sem-13",
+      "rankings_match": true
+    },
+    {
+      "id": "sem-14",
+      "rankings_match": true
+    },
+    {
+      "id": "sem-15",
+      "rankings_match": true
+    },
+    {
+      "id": "sem-16",
+      "rankings_match": true
+    },
+    {
+      "id": "sem-17",
+      "rankings_match": true
+    },
+    {
+      "id": "sem-18",
+      "rankings_match": true
+    }
+  ],
+  "saved_metrics_recomputed": true,
+  "translation_windows_checked": 11920,
+  "reloaded_vectors_checked": 32,
+  "candidate_count": 11694,
+  "note": "Original translation-query benchmark intentionally not used to claim improvement: indexing English translations would give exact-query leakage."
+}

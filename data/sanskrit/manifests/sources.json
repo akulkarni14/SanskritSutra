@@ -1,0 +1,15 @@
+{
+  "dcs": {
+    "name": "Digital Corpus of Sanskrit",
+    "source_url": "https://github.com/OliverHellwig/sanskrit/tree/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data",
+    "licence_id": "CC-BY-4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "licence_evidence_url": "https://raw.githubusercontent.com/OliverHellwig/sanskrit/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/readme.md",
+    "attribution": "Oliver Hellwig: Digital Corpus of Sanskrit (DCS), 2010–2024.",
+    "redistribution": "Allowed under CC BY 4.0 with attribution, licence link, and indication of changes.",
+    "retrieved_at": "2026-11-04T06:23:43.681553+00:00",
+    "edition": "DCS CoNLL-U export; underlying print edition not asserted",
+    "translation_licences": [],
+    "limitations": "No English translations in this selection. Generated Devanagari is a display derivative, not a separate verified edition."
+  }
+}

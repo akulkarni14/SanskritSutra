@@ -1,0 +1,27 @@
+{
+  "version": "semantic-author-v1",
+  "authorship": "AI-authored research questions, written before retrieving or reading candidate passages. Not independently human-authored or expert-validated.",
+  "judgment_policy": "AI review of a finite retrieval pool using the attributed English translations; Sanskrit alignment inherited from Itihasa, not independently philologically checked. Unjudged records are not known irrelevant. Freeze judgments before evaluating or selecting weights; select on dev only.",
+  "questions": [
+    {"id":"sem-01","split":"dev","query":"Why can losing control of anger make a person destroy what they value?"},
+    {"id":"sem-02","split":"dev","query":"What should a ruler do to protect people who cannot defend themselves?"},
+    {"id":"sem-03","split":"dev","query":"How can a person distinguish a dependable friend from someone seeking an advantage?"},
+    {"id":"sem-04","split":"dev","query":"Why is it dangerous to make decisions without listening to experienced advisers?"},
+    {"id":"sem-05","split":"dev","query":"What makes giving to someone in need worthwhile beyond receiving something in return?"},
+    {"id":"sem-06","split":"dev","query":"How should someone respond when grief over a death makes ordinary life feel impossible?"},
+    {"id":"sem-07","split":"test","query":"Why might a promise still bind someone when keeping it becomes personally costly?"},
+    {"id":"sem-08","split":"test","query":"What is the difference between outward religious observance and genuinely good conduct?"},
+    {"id":"sem-09","split":"test","query":"How can an appetite for possessions keep growing even after a person becomes rich?"},
+    {"id":"sem-10","split":"test","query":"When should a stronger person show mercy to an opponent who can no longer fight?"},
+    {"id":"sem-11","split":"test","query":"How can attachment to one's own family interfere with judging a dispute fairly?"},
+    {"id":"sem-12","split":"test","query":"What obligations does a host have when an unfamiliar person arrives asking for shelter?"},
+    {"id":"sem-13","split":"test","query":"Why should people keep trying when success also depends on circumstances outside their control?"},
+    {"id":"sem-14","split":"test","query":"How can harsh words damage a relationship even when no physical injury occurs?"},
+    {"id":"sem-15","split":"test","query":"Why might restraint and patience be more useful than immediate revenge?"},
+    {"id":"sem-16","split":"test","query":"What responsibilities do children have toward parents who cared for them?"},
+    {"id":"sem-17","split":"test","query":"How can gambling harm a household rather than only the person placing the wager?"},
+    {"id":"sem-18","split":"test","query":"Why does learning require humility rather than merely confidence in one's own knowledge?"},
+    {"id":"sem-19","split":"unsupported","query":"How should a transformer neural network choose its attention head count?"},
+    {"id":"sem-20","split":"unsupported","query":"Which antibiotic dosage treats a modern drug-resistant bacterial infection?"}
+  ]
+}

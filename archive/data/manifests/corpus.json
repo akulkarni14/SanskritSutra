@@ -1,0 +1,29 @@
+{
+  "version": "dcs-yoga-1.0",
+  "record_count": 186,
+  "sha256": "af974d6156107f2915bc88e43d820a4e4fd03baab6b652013f4fbb28028d3227",
+  "upstream_revision": "8aeed5a1343d0e48b64eb32af8c00e8c6eb29359",
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/OliverHellwig/sanskrit/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Yogas%C5%ABtra/Yogas%C5%ABtra-0000-YS%2C%201-263.conllu",
+      "sha256": "9beac9522d98597850bb201bd5ec39adb394c05d4e77d137bd2ffeae754466ff",
+      "record_count": 47
+    },
+    {
+      "url": "https://raw.githubusercontent.com/OliverHellwig/sanskrit/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Yogas%C5%ABtra/Yogas%C5%ABtra-0001-YS%2C%202-264.conllu",
+      "sha256": "13dd30c14b9c370c0314dd7fcc572924126847632bd2e5d012c281e22a4f1334",
+      "record_count": 55
+    },
+    {
+      "url": "https://raw.githubusercontent.com/OliverHellwig/sanskrit/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Yogas%C5%ABtra/Yogas%C5%ABtra-0002-YS%2C%203-265.conllu",
+      "sha256": "6214882a46736f719fb76c71395effa2ea017aa71159fb46ad950fec9344861e",
+      "record_count": 55
+    },
+    {
+      "url": "https://raw.githubusercontent.com/OliverHellwig/sanskrit/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Yogas%C5%ABtra/Yogas%C5%ABtra-0003-YS%2C%204-266.conllu",
+      "sha256": "11d0c49f27e89828a694073472d49cdbe64f5fa0b7bcfa16ebbc25d79cb79bfe",
+      "record_count": 29
+    }
+  ],
+  "completeness": "Only four selected DCS Yogasutra chapter files; no claim of critical edition completeness"
+}
