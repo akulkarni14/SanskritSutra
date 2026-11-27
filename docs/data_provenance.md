@@ -1,18 +1,7 @@
-# Option 2 data provenance
+# Data provenance
 
-Source: [Itihāsa](https://github.com/rahular/itihasa), revision
-37df077a80c83dbba1598afbdb079674b9bf6daa.
-The dataset contains aligned Sanskrit and English passages from the Rāmāyaṇa and Mahābhārata.
-The upstream English translation attribution is M. N. Dutt.
+The default Itihasa collection is the aligned Sanskrit–English data used by the trained retrieval experiment. Records retain source split, line identifier, dataset licence, and upstream information. A dataset line is not automatically a canonical verse reference.
 
-The original author's dataset card declares Apache-2.0; the GitHub repository does not contain a separate LICENSE.
-Exact licence evidence, pinned dataset-card revision, attribution and file checksums are recorded in
-[data/manifests/itihasa.json](../data/manifests/itihasa.json). Retain this distinction when redistributing.
+The DCS Yoga Sūtra companion collection under `data/sanskrit/` contains 186 records from four pinned CoNLL-U files. Its manifests record upstream revision, hashes, CC BY 4.0 licence, attribution, processing notes, and completeness limitations. Original IAST remains unchanged; Devanagari is a separate display derivative.
 
-The local download contains 93,030 aligned pairs. Scripts preserve upstream splits and remove exact cross-split
-duplicates before deterministic sampling. Prepared experiment manifests record counts and exclusions.
-Alignment quality and near-duplicate leakage still require review.
-
-Independent semantic questions are AI-authored, with provisional pooled relevance labels.
-They must not be described as expert-reviewed. Sanskrit and English source text retain upstream attribution.
-Project code is MIT. Model provenance and revision are recorded in each experiment.
+Pasted text and extracted PDF pages are temporary local data. Users review and edit extraction before matching. Documents are never silently added to either canonical collection.

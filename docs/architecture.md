@@ -1,19 +1,13 @@
-# Option 2 architecture
+# SanskritSutra architecture
 
-React/TypeScript/Vite → FastAPI → AssignmentDemo → local SentenceTransformer checkpoints and FAISS/vector indexes.
-Standalone Python training and evaluation scripts share normalization and metric functions with the API.
+SanskritSutra is a local-first monorepo with a React/Vite client and a FastAPI service.
 
-- embedding_assignment.py prepares aligned splits and evaluates rankings.
-- encoder_training.py trains selected transformer parameters.
-- research_extensions.py supports projection ablations and multiple seeds.
-- multilingual.py handles explicit IAST conversion and overlapping token windows.
-- semantic_search.py provides English translation indexes and weighted rank fusion.
-- option2_demo.py loads local checkpoints, searches, and validates explanation citations.
-- generation.py contains optional provider adapters; model credentials remain backend-only.
-- evaluation.py implements Recall@5/10, MRR@10 and graded nDCG@10.
-- schemas.py validates the assignment search contract.
-- errors.py defines index/checkpoint availability failures.
+## Runtime flow
 
-Immutable prepared data, checksummed manifests, local checkpoints, and JSON experiment artifacts are separate.
-The API starts without a checkpoint and returns an actionable unavailable response for search.
-Notebooks invoke the same scripts as the local CLI. Source packaging excludes local weights, secrets and unrelated files.
+1. The browser sends a typed query to `/api/research/search`.
+2. The API selects the Itihasa collection by default or the DCS Yoga Sūtra companion collection.
+3. BM25, local dense retrieval, or documented hybrid ranking returns source-linked records.
+4. The UI displays original text, attributed English where available, identifiers, and provenance.
+5. Optional `/api/research/answer` receives only retrieved evidence and calls local Ollama when enabled.
+
+`backend/app/option2_demo.py` retains Itihasa retrieval. `backend/app/research.py` owns the DCS companion corpus. `backend/app/generation.py` owns local generation. `backend/app/document_text.py` extracts selectable-text PDFs. `backend/app/local_store.py` stores temporary documents and local progress. The frontend never receives provider credentials.

@@ -1,12 +1,9 @@
-# Evaluation boundaries
+# Limitations
 
-- The primary benchmark uses aligned English translations as retrieval queries, not independent natural questions.
-- The separate conceptual benchmark is small and AI-authored; pooled relevance judgments lack expert validation.
-- Broader English–Sanskrit retrieval remains error-prone. IAST conversion and windowing do not resolve semantic errors.
-- Translation-assisted search requires attributed English translations and is evaluated separately.
-- Exact-duplicate filtering does not exclude every near-duplicate.
-- The local Mistral inference model is not fine-tuned; embedding training is the assignment's trained component.
-- Citation-ID checks cannot establish semantic faithfulness.
-- Source redistribution relies on the original author's dataset-card licence declaration; preserve the evidence in the manifest.
-
-See the individual research reports for actual configurations, results and failed queries.
+- Itihasa retrieval is bounded by aligned-data coverage and the local checkpoint.
+- DCS Yoga Sūtra is a selected corpus, not a complete critical edition.
+- Dataset line references are not automatically canonical verse numbers.
+- Multilingual model support does not prove broad Sanskrit competence.
+- Selectable-text PDFs are supported; scanned Sanskrit OCR is not included.
+- Local explanations may abstain or be unavailable and remain tentative.
+- Windows policies can block FAISS native binaries; normalized-vector NumPy ranking is available as a fallback.
