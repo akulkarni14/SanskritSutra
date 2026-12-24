@@ -3,8 +3,10 @@ export type Method = 'bm25' | 'dense' | 'hybrid';
 export type Metrics = Record<string, number>;
 export type SearchResult = {query: string; normalized_query?: string; results: {id: string; sanskrit: string; english: string; source_url: string; score: number; source_split: string; source_line: number; licence: string; component_ranks?: Record<string, number>; matched_excerpt?: {text: string; start: number; end: number; tokens: number}}[]; warning: string};
 
+const API_BASE = (import.meta.env.VITE_API_BASE_URL || '').replace(/\/$/, '');
+
 export async function request<T>(path: string, init?: RequestInit): Promise<T> {
-  const response = await fetch(`/api${path}`, init);
+  const response = await fetch(`${API_BASE}/api${path}`, init);
   if (!response.ok) {
     let detail = `Request failed (${response.status})`;
     try { detail = (await response.json()).detail || detail; } catch { /* retain HTTP status */ }

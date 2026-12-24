@@ -16,6 +16,7 @@ from .generation import GroundedOutput, INSUFFICIENT, configured_provider
 from .local_store import LocalStore
 from .research import ResearchCorpus, ResearchService
 from .option2_demo import AssignmentDemo
+from .itihasa_fallback import ItihasaLexicalFallback
 from .schemas import AssignmentSearchRequest, ChallengeAttempt, DocumentAnalysisRequest, ResearchSearchRequest
 from .config import ASSIGNMENT_RUN, ROOT
 
@@ -28,11 +29,15 @@ def _daily_identifier(identifiers: list[str]) -> str | None:
 
 def create_app() -> FastAPI:
     app = FastAPI(title="SanskritSutra", version=VERSION)
-    app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
+    configured_origins = setting("CORS_ORIGINS", "")
+    allowed_origins = [origin.strip() for origin in configured_origins.split(",") if origin.strip()]
+    allowed_origins.extend(["http://localhost:5173", "http://127.0.0.1:5173"])
+    app.add_middleware(CORSMiddleware, allow_origins=list(dict.fromkeys(allowed_origins)),
                        allow_methods=["GET", "POST", "DELETE"], allow_headers=["Content-Type"])
     corpus = ResearchCorpus()
     research = ResearchService(corpus)
     itihasa = AssignmentDemo(ASSIGNMENT_RUN)
+    itihasa_fallback = ItihasaLexicalFallback()
     store = LocalStore()
     daily = json.loads((DATA / "sanskrit" / "learn" / "daily.json").read_text(encoding="utf-8"))
     challenges = {item["challenge_id"]: item for item in json.loads((DATA / "sanskrit" / "learn" / "challenges.json").read_text(encoding="utf-8"))}
@@ -41,7 +46,7 @@ def create_app() -> FastAPI:
     async def local_mutations(request: Request, call_next):
         if request.method in {"POST", "DELETE", "PUT", "PATCH"}:
             origin = request.headers.get("origin")
-            if origin and origin not in {"http://localhost:5173", "http://127.0.0.1:5173", "http://localhost:8000", "http://127.0.0.1:8000"}:
+            if origin and origin not in set(allowed_origins) | {"http://localhost:8000", "http://127.0.0.1:8000"}:
                 return JSONResponse(status_code=403, content={"detail": "Cross-origin mutation denied"})
         limit = 8 * 1024 * 1024 + 4096 if request.url.path == "/api/documents/extract" else 65536
         length = request.headers.get("content-length", "0")
@@ -85,7 +90,7 @@ def create_app() -> FastAPI:
     def search(body: ResearchSearchRequest) -> dict:
         if body.collection == "itihasa":
             if not (ASSIGNMENT_RUN / "results.json").exists():
-                raise HTTPException(503, "The local Itihasa checkpoint is unavailable")
+                return itihasa_fallback.search(body.query, body.limit, body.method)
             mode = "bilingual" if body.method == "hybrid" else "chunked"
             response = itihasa.search(body.query, body.limit, "auto", mode)
             return {**response, "collection": "itihasa", "method": body.method,
@@ -103,7 +108,10 @@ def create_app() -> FastAPI:
     def answer(body: ResearchSearchRequest) -> dict:
         if body.collection == "itihasa":
             if not (ASSIGNMENT_RUN / "results.json").exists():
-                raise HTTPException(503, "The local Itihasa checkpoint is unavailable")
+                evidence = itihasa_fallback.search(body.query, body.limit, body.method)
+                return {"evidence": evidence, "interpretation": None, "citations": [],
+                        "provided_passage_ids": [], "status": "disabled",
+                        "warning": "The trained checkpoint is unavailable on this deployment. Retrieval-only BM25 evidence is available; Ollama remains local."}
             return itihasa.answer(body.query, input_script="auto", passage_mode="bilingual" if body.method == "hybrid" else "chunked")
         evidence = research.search(body.query, body.method, min(body.limit, 5))
         base = {"evidence": evidence, "interpretation": None, "citations": [], "provided_passage_ids": []}
@@ -255,13 +263,16 @@ def create_app() -> FastAPI:
     @app.post("/api/option2/search")
     def itihasa_search(body: AssignmentSearchRequest) -> dict:
         if not (ASSIGNMENT_RUN / "results.json").exists():
-            raise HTTPException(503, "Local Itihasa checkpoint is unavailable")
+            return itihasa_fallback.search(body.query, body.limit, body.passage_mode)
         return itihasa.search(body.query, body.limit, body.input_script, body.passage_mode)
 
     @app.post("/api/option2/answer")
     def itihasa_answer(body: AssignmentSearchRequest) -> dict:
         if not (ASSIGNMENT_RUN / "results.json").exists():
-            raise HTTPException(503, "Local Itihasa checkpoint is unavailable")
+            evidence = itihasa_fallback.search(body.query, body.limit, body.passage_mode)
+            return {"evidence": evidence, "interpretation": None, "citations": [],
+                    "provided_passage_ids": [], "status": "disabled",
+                    "warning": "The trained checkpoint is unavailable; BM25 fallback evidence is available."}
         return itihasa.answer(body.query, input_script=body.input_script, passage_mode=body.passage_mode)
 
     @app.delete("/api/documents/{document_id}")

@@ -57,10 +57,19 @@ def prepare(raw, output, limits=(1024, 128, 256), seed=42):
 
 
 def evaluate_vectors(query_vectors, document_vectors, rows):
-    import faiss
-    index = faiss.IndexFlatIP(document_vectors.shape[1])
-    index.add(np.asarray(document_vectors, dtype="float32"))
-    scores, positions = index.search(np.asarray(query_vectors, dtype="float32"), min(10, len(rows)))
+    query_array = np.asarray(query_vectors, dtype="float32")
+    document_array = np.asarray(document_vectors, dtype="float32")
+    try:
+        import faiss
+        index = faiss.IndexFlatIP(document_array.shape[1])
+        index.add(document_array)
+        scores, positions = index.search(query_array, min(10, len(rows)))
+    except (ImportError, OSError):
+        # FAISS native wheels can be blocked by Windows application policy.
+        # Normalized vectors have identical inner-product/cosine rankings.
+        similarity = query_array @ document_array.T
+        positions = np.argsort(-similarity, axis=1, kind="stable")[:, :min(10, len(rows))]
+        scores = np.take_along_axis(similarity, positions, axis=1)
     details = []
     for i, row in enumerate(rows):
         ids = [rows[j]["id"] for j in positions[i] if j >= 0]

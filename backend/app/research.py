@@ -23,8 +23,11 @@ class ResearchCorpus:
     def __init__(self, directory: Path = DATA / "sanskrit"):
         self.directory = directory
         raw = (directory / "corpus.jsonl").read_bytes()
+        # Git may check JSONL out with CRLF on Windows. The manifest hashes the
+        # canonical LF representation so validation remains cross-platform.
+        canonical_raw = raw.replace(b"\r\n", b"\n")
         manifest = json.loads((directory / "manifests" / "corpus.json").read_text(encoding="utf-8"))
-        if hashlib.sha256(raw).hexdigest() != manifest["sha256"]:
+        if hashlib.sha256(canonical_raw).hexdigest() != manifest["sha256"]:
             raise ValueError("Sanskrit corpus does not match its versioned manifest")
         self.manifest = manifest
         self.sources = json.loads((directory / "manifests" / "sources.json").read_text(encoding="utf-8"))

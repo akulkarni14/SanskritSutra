@@ -54,6 +54,8 @@ If the virtual environment is missing, create it with `python -m venv .venv` and
 
 ## Ollama explanations
 
+The Research results panel now includes **Connect your Ollama**. Enter the local Ollama address (default `http://localhost:11434`) and model name, test the connection, then request an explanation grounded in the displayed evidence. This browser mode keeps the model on the user's computer. It works most reliably when the frontend is run locally; an HTTPS deployment may block HTTP localhost requests. The hosted app continues to provide retrieval when local Ollama is unavailable.
+
 Retrieval works without an LLM. To enable the explanation control in the Research evidence panel:
 
 ```powershell
@@ -71,6 +73,16 @@ CROSSLINGUAL_OLLAMA_URL=http://127.0.0.1:11434
 ```
 
 Restart the backend after changing `.env`. The local provider receives the query and a small set of retrieved passages. Citation identifiers are checked against those passages.
+
+## Free Vercel + Render deployment
+
+The repository includes deployment configuration for a free public demo:
+
+1. Create a Vercel project with root directory `apps/web`. Set `VITE_API_BASE_URL` to the Render service URL.
+2. In Render, deploy the root `render.yaml` blueprint. It starts the FastAPI service from `backend/` and sets generation off by default.
+3. Set Render's `CROSSLINGUAL_CORS_ORIGINS` to the exact Vercel production URL, for example `https://your-project.vercel.app`.
+
+The public deployment provides Itihasa BM25 retrieval and source inspection through a tracked lightweight fallback. Dense and hybrid Itihasa retrieval continue to use the trained checkpoint locally. Ollama remains on the user's computer and is available through the local connection mode when the frontend can access `http://localhost:11434`. Free Render services sleep when idle and have ephemeral local files, so uploaded documents and SQLite reading progress should be treated as temporary.
 
 ## Collections
 
